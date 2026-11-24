@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Trilha 4 — Plano e Execução | INEMA Command Language</title>
-<meta content="inema-dsl" name="inema-course"/>
+<title>Trilha 4 â€” Plano e ExecuÃ§Ã£o | ARCKHÉ Command Language</title>
+<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
-{"course":"inema-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /inema","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificação","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & Análise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Análise e síntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"Crítica & Decisão","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Comparação e decisão","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & Execução","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Execução e operações","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"Negócio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negócios e monetização","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"Comunicação & Maestria","modules":[{"id":"6-1","title":"Comunicação e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHÉ-manifest="" type="application/json">
+{"course":"ARCKHÉ-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -160,32 +160,32 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/curso-inema-dsl/curso/trilha4/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/en/curso/trilha4/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/es/curso/trilha4/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha4/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha4/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">🧭</span>
-<span class="font-bold text-lg hidden sm:inline">INEMA DSL</span>
+<span class="text-2xl">ðŸ§­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://inema.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Sua jornada no curso" type="button">
-<span aria-hidden="true">◷</span><span class="hidden md:inline">Minha jornada</span>
-<span aria-hidden="true" class="inema-journey-badge hidden" data-inema-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Sua jornada no curso" type="button">
+<span aria-hidden="true">â—·</span><span class="hidden md:inline">Minha jornada</span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Pesquisa</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Crítica</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrÃ­tica</span></a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10 px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha4/index.html">Plano</a>
-<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">Negócio</a>
+<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">NegÃ³cio</a>
 <a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">Maestria</a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -199,27 +199,27 @@
 <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-yellow-400 text-xs font-semibold rounded-full mb-4">TRILHA 4</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">📐 Plano &amp; Execução</h1>
-<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-inema-block="t4-hero-p1">Transformar decisão em plano e plano em rotina que roda sem você segurando tudo — as famílias 06 (Planejamento) e 07 (Execução). <strong class="text-yellow-400">Do objetivo ao plano executável, do plano à operação diária.</strong></p>
-<p class="text-neutral-500 max-w-3xl">Ao fim da trilha você desenha arquiteturas, mapeia dependências, prioriza por impacto×risco e instala ciclos de revisão.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ“ Plano &amp; ExecuÃ§Ã£o</h1>
+<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-ARCKHÉ-block="t4-hero-p1">Transformar decisÃ£o em plano e plano em rotina que roda sem vocÃª segurando tudo â€” as famÃ­lias 06 (Planejamento) e 07 (ExecuÃ§Ã£o). <strong class="text-yellow-400">Do objetivo ao plano executÃ¡vel, do plano Ã  operaÃ§Ã£o diÃ¡ria.</strong></p>
+<p class="text-neutral-500 max-w-3xl">Ao fim da trilha vocÃª desenha arquiteturas, mapeia dependÃªncias, prioriza por impactoÃ—risco e instala ciclos de revisÃ£o.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-yellow-400">2</div><div class="text-xs text-neutral-400">Módulos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-yellow-400">16</div><div class="text-xs text-neutral-400">Tópicos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-yellow-400">~2h30</div><div class="text-xs text-neutral-400">Duração</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-yellow-400">Intermediário</div><div class="text-xs text-neutral-400">Nível</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-yellow-400">2</div><div class="text-xs text-neutral-400">MÃ³dulos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-yellow-400">16</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-yellow-400">~2h30</div><div class="text-xs text-neutral-400">DuraÃ§Ã£o</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-yellow-400">IntermediÃ¡rio</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
 </div>
-<div aria-label="Progresso da trilha 4" aria-valuemax="100" aria-valuemin="0" class="inema-meter mt-6 max-w-md" data-inema-meter="trilha:4" role="progressbar">
+<div aria-label="Progresso da trilha 4" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="trilha:4" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-yellow-400 font-bold w-12" data-inema-meter-pct="">0%</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-inema-meter-frac="">0 de 16</span>
+<span class="text-yellow-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 de 16</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 overflow-hidden">
-<svg aria-label="Escada de execução com quatro degraus subindo da esquerda para a direita: blueprint no primeiro degrau, roadmap e dependencies no segundo, execute no terceiro e review no topo, com uma seta contínua indicando o ciclo de volta do review para o roadmap" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
+<svg aria-label="Escada de execuÃ§Ã£o com quatro degraus subindo da esquerda para a direita: blueprint no primeiro degrau, roadmap e dependencies no segundo, execute no terceiro e review no topo, com uma seta contÃ­nua indicando o ciclo de volta do review para o roadmap" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
 <lineargradient id="t4-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbbf24"></stop><stop offset="1" stop-color="#f59e0b"></stop></lineargradient>
 <filter height="180%" id="t4-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -243,9 +243,9 @@
 <text fill="#fde68a" text-anchor="middle" x="845" y="80">/review /monitor</text>
 </g>
 <g fill="#d4d4d8" font-family="Inter,sans-serif" font-size="11">
-<text text-anchor="middle" x="380" y="185">sequência verificável</text><text text-anchor="middle" x="380" y="202">+ pré-requisitos</text>
-<text text-anchor="middle" x="610" y="145">plano vira ação,</text><text text-anchor="middle" x="610" y="162">ação vira rotina</text>
-<text text-anchor="middle" x="845" y="105">indicares, limiares</text><text text-anchor="middle" x="845" y="122">e revisão honesta</text>
+<text text-anchor="middle" x="380" y="185">sequÃªncia verificÃ¡vel</text><text text-anchor="middle" x="380" y="202">+ prÃ©-requisitos</text>
+<text text-anchor="middle" x="610" y="145">plano vira aÃ§Ã£o,</text><text text-anchor="middle" x="610" y="162">aÃ§Ã£o vira rotina</text>
+<text text-anchor="middle" x="845" y="105">indicares, limiares</text><text text-anchor="middle" x="845" y="122">e revisÃ£o honesta</text>
 </g>
 <g fill="none" opacity="0.65" stroke="#38bdf8" stroke-width="1.6">
 <path d="M240,175 C260,168 270,158 288,152" marker-end="url(#t4-ah)"></path>
@@ -253,9 +253,9 @@
 <path d="M700,95 C722,88 730,78 748,72" marker-end="url(#t4-ah)"></path>
 <path d="M850,50 C700,-15 350,-10 165,165" marker-end="url(#t4-ah)" stroke-dasharray="6 5"></path>
 </g>
-<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="500" y="228">o review realimenta o plano — ciclo fechado, não linha reta</text>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="500" y="228">o review realimenta o plano â€” ciclo fechado, nÃ£o linha reta</text>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">A trilha sobe em degraus; o review devolve aprendizado ao próximo ciclo.</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">A trilha sobe em degraus; o review devolve aprendizado ao prÃ³ximo ciclo.</p>
 </div>
 </div>
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 mb-12">
@@ -263,125 +263,125 @@
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-5 transition-all" href="#modulo-4-1">
 <div class="flex items-center justify-between mb-2"><span class="text-yellow-400 font-bold text-sm">4.1</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-yellow-400 transition-colors">📐 Planejamento e arquitetura</h3>
-<p class="text-xs text-neutral-400">Objetivo vira plano executável</p>
+<h3 class="font-semibold mb-1 group-hover:text-yellow-400 transition-colors">ðŸ“ Planejamento e arquitetura</h3>
+<p class="text-xs text-neutral-400">Objetivo vira plano executÃ¡vel</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-5 transition-all" href="#modulo-4-2">
 <div class="flex items-center justify-between mb-2"><span class="text-yellow-400 font-bold text-sm">4.2</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-yellow-400 transition-colors">🚀 Execução e operações</h3>
-<p class="text-xs text-neutral-400">Do plano à rotina operante</p>
+<h3 class="font-semibold mb-1 group-hover:text-yellow-400 transition-colors">ðŸš€ ExecuÃ§Ã£o e operaÃ§Ãµes</h3>
+<p class="text-xs text-neutral-400">Do plano Ã  rotina operante</p>
 </a>
 </div>
 </section>
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-6 transition-all" href="modulo-4-1.html">
-<div class="flex items-center justify-between mb-2"><span class="text-yellow-400 font-bold">4.1</span><span class="text-xs text-neutral-500">~75 min · 8 tópicos</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-yellow-400 transition-colors">📐 Planejamento e arquitetura</h3>
-<p class="text-sm text-neutral-400">De /blueprint a /checklist: roadmap, dependências, recursos, arquitetura e SOPs.</p>
+<div class="flex items-center justify-between mb-2"><span class="text-yellow-400 font-bold">4.1</span><span class="text-xs text-neutral-500">~75 min Â· 8 tÃ³picos</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-yellow-400 transition-colors">ðŸ“ Planejamento e arquitetura</h3>
+<p class="text-sm text-neutral-400">De /blueprint a /checklist: roadmap, dependÃªncias, recursos, arquitetura e SOPs.</p>
 </a>
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-6 transition-all" href="modulo-4-2.html">
-<div class="flex items-center justify-between mb-2"><span class="text-yellow-400 font-bold">4.2</span><span class="text-xs text-neutral-500">~75 min · 8 tópicos</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-yellow-400 transition-colors">🚀 Execução e operações</h3>
-<p class="text-sm text-neutral-400">De /execute a /review: próxima ação, estimativa honesta, paralelização e monitoramento.</p>
+<div class="flex items-center justify-between mb-2"><span class="text-yellow-400 font-bold">4.2</span><span class="text-xs text-neutral-500">~75 min Â· 8 tÃ³picos</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-yellow-400 transition-colors">ðŸš€ ExecuÃ§Ã£o e operaÃ§Ãµes</h3>
+<p class="text-sm text-neutral-400">De /execute a /review: prÃ³xima aÃ§Ã£o, estimativa honesta, paralelizaÃ§Ã£o e monitoramento.</p>
 </a>
 </div>
 </section>
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
-<h2 class="text-2xl font-bold mb-6">Conteúdo detalhado</h2>
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="4-1" data-inema-track="4" id="modulo-4-1">
+<h2 class="text-2xl font-bold mb-6">ConteÃºdo detalhado</h2>
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4" id="modulo-4-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-yellow-400 font-bold">4.1</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="text-2xl font-bold mb-2">📐 Planejamento e arquitetura</h3>
-<p class="text-neutral-400 text-sm">Os 10 comandos da família 06 — do objetivo executável à verificação sistemática.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ“ Planejamento e arquitetura</h3>
+<p class="text-neutral-400 text-sm">Os 10 comandos da famÃ­lia 06 â€” do objetivo executÃ¡vel Ã  verificaÃ§Ã£o sistemÃ¡tica.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="painel-4-1-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">🏗️</span>
-<div><span class="font-medium">/blueprint</span><span class="text-neutral-500 text-sm ml-2">- do objetivo ao plano executável</span></div>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">ðŸ—ï¸</span>
+<div><span class="font-medium">/blueprint</span><span class="text-neutral-500 text-sm ml-2">- do objetivo ao plano executÃ¡vel</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-1-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Converte objetivo em estrutura executável: fases, entregas e critérios de pronto por etapa.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Objetivo sem blueprint é desejo; com blueprint, é contrato com etapas verificáveis.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">fase · entrega · critério de aceite.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Converte objetivo em estrutura executÃ¡vel: fases, entregas e critÃ©rios de pronto por etapa.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Objetivo sem blueprint Ã© desejo; com blueprint, Ã© contrato com etapas verificÃ¡veis.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">fase Â· entrega Â· critÃ©rio de aceite.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-1-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">🗺️</span>
-<div><span class="font-medium">/roadmap + /milestones</span><span class="text-neutral-500 text-sm ml-2">- sequência verificável</span></div>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">ðŸ—ºï¸</span>
+<div><span class="font-medium">/roadmap + /milestones</span><span class="text-neutral-500 text-sm ml-2">- sequÃªncia verificÃ¡vel</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-1-2"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Ordenam as fases no tempo e cravam marcos verificáveis — datas com critérios objetivos de cumprimento.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Marco sem critério é aniversário; marco com critério é ponto de decisão.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">marco verificável · sequência · janela temporal.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Ordenam as fases no tempo e cravam marcos verificÃ¡veis â€” datas com critÃ©rios objetivos de cumprimento.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Marco sem critÃ©rio Ã© aniversÃ¡rio; marco com critÃ©rio Ã© ponto de decisÃ£o.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">marco verificÃ¡vel Â· sequÃªncia Â· janela temporal.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-1-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">🔗</span>
-<div><span class="font-medium">/dependencies</span><span class="text-neutral-500 text-sm ml-2">- mapeie pré-requisitos</span></div>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">ðŸ”—</span>
+<div><span class="font-medium">/dependencies</span><span class="text-neutral-500 text-sm ml-2">- mapeie prÃ©-requisitos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-1-3"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Revela o que precisa existir antes do quê — inclusive dependências externas fora do seu controle.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Caminho crítico ignorado transforma atraso pequeno em atraso total.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">caminho crítico · pré-requisito · bloqueio externo.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Revela o que precisa existir antes do quÃª â€” inclusive dependÃªncias externas fora do seu controle.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Caminho crÃ­tico ignorado transforma atraso pequeno em atraso total.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">caminho crÃ­tico Â· prÃ©-requisito Â· bloqueio externo.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-1-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">👥</span>
-<div><span class="font-medium">/resources</span><span class="text-neutral-500 text-sm ml-2">- estime pessoas, dados, orçamento</span></div>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">ðŸ‘¥</span>
+<div><span class="font-medium">/resources</span><span class="text-neutral-500 text-sm ml-2">- estime pessoas, dados, orÃ§amento</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-1-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Estima os insumos reais: gente, dados, ferramentas e dinheiro por fase.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Plano sem custo de execução é plano de marketing.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">estimativa por fase · folga · restrição de recurso.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Estima os insumos reais: gente, dados, ferramentas e dinheiro por fase.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Plano sem custo de execuÃ§Ã£o Ã© plano de marketing.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">estimativa por fase Â· folga Â· restriÃ§Ã£o de recurso.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-1-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">🧱</span>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">ðŸ§±</span>
 <div><span class="font-medium">/architecture</span><span class="text-neutral-500 text-sm ml-2">- desenhe componentes e interfaces</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-1-5"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Define componentes, responsabilidades e contratos entre eles — antes do código ou da contratação.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Define componentes, responsabilidades e contratos entre eles â€” antes do cÃ³digo ou da contrataÃ§Ã£o.</p></div>
 <div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Interface mal definida cobra juros compostos durante todo o projeto.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">componente · responsabilidade · contrato entre peças.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">componente Â· responsabilidade Â· contrato entre peÃ§as.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-1-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">🔄</span>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">ðŸ”„</span>
 <div><span class="font-medium">/workflow</span><span class="text-neutral-500 text-sm ml-2">- processo em estados e fluxos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-1-6"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Modela o processo como estados e transições — cada item sabe onde está e para onde vai.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Processo sem estados gera itens "em andamento" há três meses.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">estado · transição · condição de passagem.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Modela o processo como estados e transiÃ§Ãµes â€” cada item sabe onde estÃ¡ e para onde vai.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Processo sem estados gera itens "em andamento" hÃ¡ trÃªs meses.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">estado Â· transiÃ§Ã£o Â· condiÃ§Ã£o de passagem.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-1-7" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">📋</span>
-<div><span class="font-medium">/SOP</span><span class="text-neutral-500 text-sm ml-2">- procedimento padrão repetível</span></div>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">ðŸ“‹</span>
+<div><span class="font-medium">/SOP</span><span class="text-neutral-500 text-sm ml-2">- procedimento padrÃ£o repetÃ­vel</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-1-7"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Transforma processo recorrente em procedimento padrão escrito — executável por quem nunca fez.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">SOP é o que separa negócio que escala de negócio que depende do dono.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">passo atômico · responsável por passo · exceção tratada.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Transforma processo recorrente em procedimento padrÃ£o escrito â€” executÃ¡vel por quem nunca fez.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">SOP Ã© o que separa negÃ³cio que escala de negÃ³cio que depende do dono.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">passo atÃ´mico Â· responsÃ¡vel por passo Â· exceÃ§Ã£o tratada.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-1-8" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">✅</span>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">âœ…</span>
 <div><span class="font-medium">/checklist + /sequence</span><span class="text-neutral-500 text-sm ml-2">- verifique e otimize a ordem</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-1-8"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Geram listas de verificação para pontos de falha conhecidos e otimizam a ordem das tarefas.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Aviação usa checklist há décadas porque memória humana falha justamente na rotina.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ponto de falha · item binário · ordem ótima.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Geram listas de verificaÃ§Ã£o para pontos de falha conhecidos e otimizam a ordem das tarefas.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">AviaÃ§Ã£o usa checklist hÃ¡ dÃ©cadas porque memÃ³ria humana falha justamente na rotina.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ponto de falha Â· item binÃ¡rio Â· ordem Ã³tima.</p></div>
 </div></div>
 </div>
 </div>
@@ -390,99 +390,99 @@
 <a class="px-4 py-2 text-sm bg-amber-600 hover:bg-amber-500 text-white rounded-lg transition-colors" href="modulo-4-1.html">Ver Completo</a>
 </div>
 </div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="4-2" data-inema-track="4" id="modulo-4-2">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="4-2" data-ARCKHÉ-track="4" id="modulo-4-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-yellow-400 font-bold">4.2</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="text-2xl font-bold mb-2">🚀 Execução e operações</h3>
-<p class="text-neutral-400 text-sm">Os 10 comandos da família 07 — da conversão do plano em ações até a revisão contra critérios.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸš€ ExecuÃ§Ã£o e operaÃ§Ãµes</h3>
+<p class="text-neutral-400 text-sm">Os 10 comandos da famÃ­lia 07 â€” da conversÃ£o do plano em aÃ§Ãµes atÃ© a revisÃ£o contra critÃ©rios.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="painel-4-2-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">▶️</span>
-<div><span class="font-medium">/execute</span><span class="text-neutral-500 text-sm ml-2">- converta plano em ação</span></div>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">â–¶ï¸</span>
+<div><span class="font-medium">/execute</span><span class="text-neutral-500 text-sm ml-2">- converta plano em aÃ§Ã£o</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-2-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Transforma o plano em sequência de ações concretas, com ordem e resultado esperado por passo.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É a ponte entre a trilha de planejamento e o mundo físico onde coisas acontecem.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">passo acionável · ordem explícita · saída verificável.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Transforma o plano em sequÃªncia de aÃ§Ãµes concretas, com ordem e resultado esperado por passo.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ a ponte entre a trilha de planejamento e o mundo fÃ­sico onde coisas acontecem.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">passo acionÃ¡vel Â· ordem explÃ­cita Â· saÃ­da verificÃ¡vel.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-2-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">➡️</span>
-<div><span class="font-medium">/next</span><span class="text-neutral-500 text-sm ml-2">- a próxima melhor ação</span></div>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">âž¡ï¸</span>
+<div><span class="font-medium">/next</span><span class="text-neutral-500 text-sm ml-2">- a prÃ³xima melhor aÃ§Ã£o</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-2-2"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Diante de tudo que poderia ser feito, aponta UMA próxima ação — a de maior valor agora.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Paralisia por excesso de opções é o gargalo mais comum de quem trabalha sozinho.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ação única · justificativa de escolha · estado atual.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Diante de tudo que poderia ser feito, aponta UMA prÃ³xima aÃ§Ã£o â€” a de maior valor agora.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Paralisia por excesso de opÃ§Ãµes Ã© o gargalo mais comum de quem trabalha sozinho.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">aÃ§Ã£o Ãºnica Â· justificativa de escolha Â· estado atual.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-2-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">🧩</span>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">ðŸ§©</span>
 <div><span class="font-medium">/tasks + /owner</span><span class="text-neutral-500 text-sm ml-2">- decomponha e atribua</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-2-3"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Quebra entregas em tarefas termináveis e atribui um responsável único por cada uma.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Tarefa com dois donos não tem dono; tarefa sem fim definido não termina nunca.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">tarefa terminável · dono único · definição de feito.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Quebra entregas em tarefas terminÃ¡veis e atribui um responsÃ¡vel Ãºnico por cada uma.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Tarefa com dois donos nÃ£o tem dono; tarefa sem fim definido nÃ£o termina nunca.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">tarefa terminÃ¡vel Â· dono Ãºnico Â· definiÃ§Ã£o de feito.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-2-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">⏱️</span>
-<div><span class="font-medium">/estimate</span><span class="text-neutral-500 text-sm ml-2">- estime sem falsa precisão</span></div>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">â±ï¸</span>
+<div><span class="font-medium">/estimate</span><span class="text-neutral-500 text-sm ml-2">- estime sem falsa precisÃ£o</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-2-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Produz estimativas com faixas e premissas — "2–3 dias, se X acontecer" em vez de "terça".</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Número exato demais esconde incerteza real e quebra confiança quando falha.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">faixa · premissa declarada · margem.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Produz estimativas com faixas e premissas â€” "2â€“3 dias, se X acontecer" em vez de "terÃ§a".</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">NÃºmero exato demais esconde incerteza real e quebra confianÃ§a quando falha.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">faixa Â· premissa declarada Â· margem.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-2-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">🎯</span>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">ðŸŽ¯</span>
 <div><span class="font-medium">/priority</span><span class="text-neutral-500 text-sm ml-2">- priorize por impacto e risco</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-2-5"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Ordena a fila por impacto esperado e risco — não por quem grita mais alto.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Prioridade implícita é sempre a última urgência recebida.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">impacto × risco · fila ordenada · corte consciente.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Ordena a fila por impacto esperado e risco â€” nÃ£o por quem grita mais alto.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Prioridade implÃ­cita Ã© sempre a Ãºltima urgÃªncia recebida.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">impacto Ã— risco Â· fila ordenada Â· corte consciente.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-2-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">⚙️</span>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">âš™ï¸</span>
 <div><span class="font-medium">/parallel + /automate</span><span class="text-neutral-500 text-sm ml-2">- paralelize e automatize</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-2-6"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Identificam o que pode rodar simultaneamente e o que merece virar automação estável.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Automação de processo instável automatiza o caos — primeiro estabilizar, depois robotizar.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">paralelizável vs serial · candidato à automação · custo de manutenção.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Identificam o que pode rodar simultaneamente e o que merece virar automaÃ§Ã£o estÃ¡vel.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">AutomaÃ§Ã£o de processo instÃ¡vel automatiza o caos â€” primeiro estabilizar, depois robotizar.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">paralelizÃ¡vel vs serial Â· candidato Ã  automaÃ§Ã£o Â· custo de manutenÃ§Ã£o.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-2-7" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">📡</span>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">ðŸ“¡</span>
 <div><span class="font-medium">/monitor</span><span class="text-neutral-500 text-sm ml-2">- indicadores e limiares</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-2-7"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Define o que observar, com que frequência e qual limiar dispara alerta ou ação.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Métrica sem limiar é decoração de dashboard; limiar define quando reagir.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">indicador · limiar · cadência de checagem.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Define o que observar, com que frequÃªncia e qual limiar dispara alerta ou aÃ§Ã£o.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">MÃ©trica sem limiar Ã© decoraÃ§Ã£o de dashboard; limiar define quando reagir.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">indicador Â· limiar Â· cadÃªncia de checagem.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-4-2-8" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">🔁</span>
-<div><span class="font-medium">/review</span><span class="text-neutral-500 text-sm ml-2">- revise contra critérios e corrija</span></div>
+<span class="w-6 h-6 rounded-full bg-amber-500/20 text-yellow-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">ðŸ”</span>
+<div><span class="font-medium">/review</span><span class="text-neutral-500 text-sm ml-2">- revise contra critÃ©rios e corrija</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-4-2-8"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-yellow-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Compara o entregue com os critérios originais e produz correções — não apenas opiniões.</p></div>
-<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Review contra critérios fecha o ciclo aberto pelo /blueprint lá atrás.</p></div>
-<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">critério de aceite · lacuna · correção rastreável.</p></div>
+<div><span class="text-yellow-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Compara o entregue com os critÃ©rios originais e produz correÃ§Ãµes â€” nÃ£o apenas opiniÃµes.</p></div>
+<div><span class="text-yellow-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Review contra critÃ©rios fecha o ciclo aberto pelo /blueprint lÃ¡ atrÃ¡s.</p></div>
+<div><span class="text-yellow-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">critÃ©rio de aceite Â· lacuna Â· correÃ§Ã£o rastreÃ¡vel.</p></div>
 </div></div>
 </div>
 </div>
@@ -492,8 +492,8 @@
 </div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4 mt-12 mb-8">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha3/index.html">← Trilha anterior: Crítica &amp; Decisão</a>
-<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../trilha5/index.html">Próxima Trilha: Negócio &amp; IA →</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha3/index.html">â† Trilha anterior: CrÃ­tica &amp; DecisÃ£o</a>
+<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../trilha5/index.html">PrÃ³xima Trilha: NegÃ³cio &amp; IA â†’</a>
 </div>
 </section>
 </main>
@@ -501,23 +501,23 @@
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-yellow-400 font-bold">4.1</span><span class="font-semibold">Planejamento e arquitetura</span></div>
-<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">×</button>
+<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-4-1.html" title="Módulo 4.1"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-4-1.html" title="MÃ³dulo 4.1"></iframe>
 </div>
 </div>
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-4-2" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-yellow-400 font-bold">4.2</span><span class="font-semibold">Execução e operações</span></div>
-<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">×</button>
+<div class="flex items-center space-x-3"><span class="text-yellow-400 font-bold">4.2</span><span class="font-semibold">ExecuÃ§Ã£o e operaÃ§Ãµes</span></div>
+<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-4-2.html" title="Módulo 4.2"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-4-2.html" title="MÃ³dulo 4.2"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>🧭 INEMA Command Language · Curso interativo · 2026</p>
+<p>ðŸ§­ ARCKHÉ Command Language Â· Curso interativo Â· 2026</p>
 </div>
 </footer>
 <script>
@@ -557,7 +557,7 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>

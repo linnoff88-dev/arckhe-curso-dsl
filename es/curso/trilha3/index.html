@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Ruta 3 — Crítica y decisión | INEMA Command Language</title>
-<meta content="inema-dsl" name="inema-course"/>
+<title>Ruta 3 â€” CrÃ­tica y decisiÃ³n | ARCKHÉ Command Language</title>
+<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
-{"course":"inema-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /inema","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificação","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & Análise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Análise e síntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"Crítica & Decisão","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Comparação e decisão","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & Execução","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Execução e operações","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"Negócio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negócios e monetização","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"Comunicação & Maestria","modules":[{"id":"6-1","title":"Comunicação e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHÉ-manifest="" type="application/json">
+{"course":"ARCKHÉ-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -160,33 +160,33 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/curso-inema-dsl/curso/trilha3/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/en/curso/trilha3/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/es/curso/trilha3/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">🧭</span>
-<span class="font-bold text-lg hidden sm:inline">INEMA DSL</span>
+<span class="text-2xl">ðŸ§­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://inema.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Tu recorrido en el curso" type="button">
-<span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span aria-hidden="true" class="inema-journey-badge hidden" data-inema-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Tu recorrido en el curso" type="button">
+<span aria-hidden="true">â—·</span><span class="hidden md:inline">Mi recorrido</span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Investigación</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Crítica</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">InvestigaciÃ³n</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrÃ­tica</span></a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha4/index.html">Plan</a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">Negocio</a>
-<a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">Maestría</a>
+<a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">MaestrÃ­a</a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -199,27 +199,27 @@
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">RUTA 3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🥊 Crítica y decisión</h1>
-<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-inema-block="t3-hero-p1">Ataca tus propias ideas antes que los demás — y luego decide con <strong class="text-purple-400">criterios explícitos</strong>, no con intuición disfrazada de análisis. Son las familias 04 (Crítica y Red Team) y 05 (Comparación y Decisión).</p>
-<p class="text-neutral-500 max-w-3xl">Al final de la ruta, ejecutas un red team personal completo y transformas las decisiones difíciles en matrices, rankings y apuestas con una condición de salida.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ¥Š CrÃ­tica y decisiÃ³n</h1>
+<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-ARCKHÉ-block="t3-hero-p1">Ataca tus propias ideas antes que los demÃ¡s â€” y luego decide con <strong class="text-purple-400">criterios explÃ­citos</strong>, no con intuiciÃ³n disfrazada de anÃ¡lisis. Son las familias 04 (CrÃ­tica y Red Team) y 05 (ComparaciÃ³n y DecisiÃ³n).</p>
+<p class="text-neutral-500 max-w-3xl">Al final de la ruta, ejecutas un red team personal completo y transformas las decisiones difÃ­ciles en matrices, rankings y apuestas con una condiciÃ³n de salida.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">2</div><div class="text-xs text-neutral-400">Módulos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">2</div><div class="text-xs text-neutral-400">MÃ³dulos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">16</div><div class="text-xs text-neutral-400">Temas</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~2h30</div><div class="text-xs text-neutral-400">Duración</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~2h30</div><div class="text-xs text-neutral-400">DuraciÃ³n</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Intermedio</div><div class="text-xs text-neutral-400">Nivel</div></div>
 </div>
-<div aria-label="Progreso de la ruta 3" aria-valuemax="100" aria-valuemin="0" class="inema-meter mt-6 max-w-md" data-inema-meter="trilha:3" role="progressbar">
+<div aria-label="Progreso de la ruta 3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="trilha:3" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-purple-400 font-bold w-12" data-inema-meter-pct="">0%</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-inema-meter-frac="">0 de 16</span>
+<span class="text-purple-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 de 16</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 overflow-hidden">
-<svg aria-label="Flujo de decisión: una tesis entra y pasa por el diamante del red team, que pregunta si sobrevivió al ataque; si no sobrevivió, vuelve a robust; si sobrevivió, sigue a rank y decide" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
+<svg aria-label="Flujo de decisiÃ³n: una tesis entra y pasa por el diamante del red team, que pregunta si sobreviviÃ³ al ataque; si no sobreviviÃ³, vuelve a robust; si sobreviviÃ³, sigue a rank y decide" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
 <lineargradient id="t3-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop></lineargradient>
 <filter height="180%" id="t3-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -235,11 +235,11 @@
 <path d="M190,120 L280,120" fill="none" marker-end="url(#t3-ah)" opacity="0.6" stroke="#c084fc" stroke-width="1.8"></path>
 <g transform="translate(370,120)">
 <polygon fill="#1a1230" points="0,-62 90,0 0,62 -90,0" stroke="#c084fc" stroke-width="2"></polygon>
-<text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="0" y="-6">sobrevivió al</text>
-<text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="0" y="12">¿red team?</text>
+<text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="0" y="-6">sobreviviÃ³ al</text>
+<text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="0" y="12">Â¿red team?</text>
 </g>
 <path d="M460,120 L560,70" fill="none" marker-end="url(#t3-ahc)" opacity="0.7" stroke="#38bdf8" stroke-width="1.8"></path>
-<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11.5" font-weight="600" text-anchor="middle" x="500" y="82">sí</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11.5" font-weight="600" text-anchor="middle" x="500" y="82">sÃ­</text>
 <path d="M460,140 C520,175 560,185 610,188" fill="none" marker-end="url(#t3-ahr)" opacity="0.7" stroke="#fb7185" stroke-width="1.8"></path>
 <text fill="#fda4af" font-family="Inter,sans-serif" font-size="11.5" font-weight="600" text-anchor="middle" x="512" y="182">no</text>
 <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
@@ -248,10 +248,10 @@
 </g>
 <g fill="none" opacity="0.55" stroke="#38bdf8" stroke-width="1.8"><path d="M692,69 C760,69 770,105 806,113" marker-end="url(#t3-ahc)"></path></g>
 <g filter="url(#t3-glow)"><rect fill="#1a1230" height="68" rx="14" stroke="url(#t3-grad)" stroke-width="2" width="150" x="808" y="86"></rect></g>
-<text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="883" y="114">Decisión con</text>
+<text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="883" y="114">DecisiÃ³n con</text>
 <text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="883" y="136">criterio declarado</text>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">La regla de la ruta: una idea sin red team no llega a la mesa de decisión.</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">La regla de la ruta: una idea sin red team no llega a la mesa de decisiÃ³n.</p>
 </div>
 </div>
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 mb-12">
@@ -259,12 +259,12 @@
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-1">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.1</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🥊 Red team y robustez</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸ¥Š Red team y robustez</h3>
 <p class="text-xs text-neutral-400">Ataca tu idea primero</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-2">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.2</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🎯 Comparación y decisión</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ðŸŽ¯ ComparaciÃ³n y decisiÃ³n</h3>
 <p class="text-xs text-neutral-400">Decidir es comparar bajo incertidumbre</p>
 </a>
 </div>
@@ -272,112 +272,112 @@
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-6 transition-all" href="modulo-3-1.html">
-<div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.1</span><span class="text-xs text-neutral-500">~75 min · 8 temas</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">🥊 Red team y robustez</h3>
-<p class="text-sm text-neutral-400">De /pushback a /robust: objeción estructurada, premortem, sesgos y fortalecimiento.</p>
+<div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.1</span><span class="text-xs text-neutral-500">~75 min Â· 8 temas</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">ðŸ¥Š Red team y robustez</h3>
+<p class="text-sm text-neutral-400">De /pushback a /robust: objeciÃ³n estructurada, premortem, sesgos y fortalecimiento.</p>
 </a>
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-6 transition-all" href="modulo-3-2.html">
-<div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.2</span><span class="text-xs text-neutral-500">~75 min · 8 temas</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">🎯 Comparación y decisión</h3>
+<div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.2</span><span class="text-xs text-neutral-500">~75 min Â· 8 temas</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">ðŸŽ¯ ComparaciÃ³n y decisiÃ³n</h3>
 <p class="text-sm text-neutral-400">De /criteria a /stop: ponderaciones, ranking, matriz de trade-offs y apuestas con un punto de salida.</p>
 </a>
 </div>
 </section>
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
 <h2 class="text-2xl font-bold mb-6">Contenido detallado</h2>
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-1" data-inema-track="3" id="modulo-3-1">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" id="modulo-3-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.1</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="text-2xl font-bold mb-2">🥊 Red team y robustez</h3>
-<p class="text-neutral-400 text-sm">Los 10 comandos de la familia 04 — impugnación adversarial, simulación de fallas y fortalecimiento frente a la incertidumbre.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ¥Š Red team y robustez</h3>
+<p class="text-neutral-400 text-sm">Los 10 comandos de la familia 04 â€” impugnaciÃ³n adversarial, simulaciÃ³n de fallas y fortalecimiento frente a la incertidumbre.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="painel-3-1-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">🛑</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">ðŸ›‘</span>
 <div><span class="font-medium">/pushback</span><span class="text-neutral-500 text-sm ml-2">- cuestiona antes de recomendar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-1-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">El protocolo obliga a refutar o cuestionar la premisa antes de estar de acuerdo — primero viene el desacuerdo, y después el apoyo (si sobrevive).</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Los modelos tienden a ser complacientes; /pushback hace que la concordancia haya que ganársela.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">refutación primero · concordancia conquistada · antídoto contra la adulación.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El protocolo obliga a refutar o cuestionar la premisa antes de estar de acuerdo â€” primero viene el desacuerdo, y despuÃ©s el apoyo (si sobrevive).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Los modelos tienden a ser complacientes; /pushback hace que la concordancia haya que ganÃ¡rsela.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">refutaciÃ³n primero Â· concordancia conquistada Â· antÃ­doto contra la adulaciÃ³n.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-1-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">🗡️</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">ðŸ—¡ï¸</span>
 <div><span class="font-medium">/challenge</span><span class="text-neutral-500 text-sm ml-2">- pon a prueba la tesis central</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-1-2"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Ataca la tesis central con las objeciones más fuertes posibles y exige una defensa explícita de cada una.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Una tesis que nunca se puso en duda es una hipótesis con confianza prestada.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">objeción contundente · defensa explícita · tesis puesta a prueba.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Ataca la tesis central con las objeciones mÃ¡s fuertes posibles y exige una defensa explÃ­cita de cada una.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una tesis que nunca se puso en duda es una hipÃ³tesis con confianza prestada.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">objeciÃ³n contundente Â· defensa explÃ­cita Â· tesis puesta a prueba.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-1-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">🎭</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">ðŸŽ­</span>
 <div><span class="font-medium">/redteam</span><span class="text-neutral-500 text-sm ml-2">- ataca como adversario</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-1-3"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Simula a un adversario competente que intenta derribar un plan, sistema o argumento, explorando brechas reales.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Es más barato descubrir el fallo en el simulador que en el mercado.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">vector de ataque · brecha · mitigación.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Simula a un adversario competente que intenta derribar un plan, sistema o argumento, explorando brechas reales.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es mÃ¡s barato descubrir el fallo en el simulador que en el mercado.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">vector de ataque Â· brecha Â· mitigaciÃ³n.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-1-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">🔨</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">ðŸ”¨</span>
 <div><span class="font-medium">/stress + /failure</span><span class="text-neutral-500 text-sm ml-2">- desglosa el plan en la prueba</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-1-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Someten el plan a condiciones extremas (/stress) y mapean modos de falla con detección y mitigación (/failure).</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Todo plan tiene un límite de carga; es mejor conocerlo en una prueba que un martes difícil.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">condición extrema · modo de falla · activador de detección.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Someten el plan a condiciones extremas (/stress) y mapean modos de falla con detecciÃ³n y mitigaciÃ³n (/failure).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Todo plan tiene un lÃ­mite de carga; es mejor conocerlo en una prueba que un martes difÃ­cil.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">condiciÃ³n extrema Â· modo de falla Â· activador de detecciÃ³n.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-1-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">⏮️</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">â®ï¸</span>
 <div><span class="font-medium">/premortem</span><span class="text-neutral-500 text-sm ml-2">- simula el fracaso</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-1-5"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Da por hecho que el proyecto YA fracasó y trabaja hacia atrás: ¿cuáles fueron las causas probables?</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Pensar en el futuro como pasado libera al equipo para decir lo impensable: los riesgos se vuelven legítimos.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">retrospectiva previa · causa plausible · mitigación anticipada.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Da por hecho que el proyecto YA fracasÃ³ y trabaja hacia atrÃ¡s: Â¿cuÃ¡les fueron las causas probables?</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Pensar en el futuro como pasado libera al equipo para decir lo impensable: los riesgos se vuelven legÃ­timos.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">retrospectiva previa Â· causa plausible Â· mitigaciÃ³n anticipada.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-1-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">↩️</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">â†©ï¸</span>
 <div><span class="font-medium">/counterexample</span><span class="text-neutral-500 text-sm ml-2">- busca el contraejemplo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-1-6"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Busca activamente el caso que derriba la regla general: la excepción que la refuta o delimita.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Una excepción bien documentada vale más que cien ejemplos que la confirman.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">caso negativo · delimitación de la regla · alcance honesto.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Busca activamente el caso que derriba la regla general: la excepciÃ³n que la refuta o delimita.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una excepciÃ³n bien documentada vale mÃ¡s que cien ejemplos que la confirman.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">caso negativo Â· delimitaciÃ³n de la regla Â· alcance honesto.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-1-7" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">🕶️</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">ðŸ•¶ï¸</span>
 <div><span class="font-medium">/bias + /blindspots</span><span class="text-neutral-500 text-sm ml-2">- audita sesgos y puntos ciegos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-1-7"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Identifican los sesgos cognitivos presentes en el razonamiento (/bias) y las áreas que el análisis ni siquiera consideró (/blindspots).</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">El sesgo de confirmación y el de supervivencia distorsionan silenciosamente incluso los análisis técnicos impecables.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">sesgo de confirmación · supervivencia · área no examinada.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Identifican los sesgos cognitivos presentes en el razonamiento (/bias) y las Ã¡reas que el anÃ¡lisis ni siquiera considerÃ³ (/blindspots).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El sesgo de confirmaciÃ³n y el de supervivencia distorsionan silenciosamente incluso los anÃ¡lisis tÃ©cnicos impecables.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">sesgo de confirmaciÃ³n Â· supervivencia Â· Ã¡rea no examinada.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-1-8" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">🛡️</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">ðŸ›¡ï¸</span>
 <div><span class="font-medium">/robust</span><span class="text-neutral-500 text-sm ml-2">- fortalece ante la incertidumbre</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-1-8"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Rediseña la solución para que funcione razonablemente bien en varios escenarios — no perfectamente en uno solo.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">La robustez cambia lo óptimo frágil por lo bueno que resiste el mundo real.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">desempeño en múltiples escenarios · cobertura · margen de seguridad.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">RediseÃ±a la soluciÃ³n para que funcione razonablemente bien en varios escenarios â€” no perfectamente en uno solo.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La robustez cambia lo Ã³ptimo frÃ¡gil por lo bueno que resiste el mundo real.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">desempeÃ±o en mÃºltiples escenarios Â· cobertura Â· margen de seguridad.</p></div>
 </div></div>
 </div>
 </div>
@@ -386,99 +386,99 @@
 <a class="px-4 py-2 text-sm bg-purple-600 hover:bg-purple-500 text-white rounded-lg transition-colors" href="modulo-3-1.html">Ver completo</a>
 </div>
 </div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-2" data-inema-track="3" id="modulo-3-2">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3" id="modulo-3-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.2</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="text-2xl font-bold mb-2">🎯 Comparación y decisión</h3>
-<p class="text-neutral-400 text-sm">Los 10 comandos de la familia 05 — criterios, ponderaciones, ranking, matrices y apuestas con un punto de parada.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸŽ¯ ComparaciÃ³n y decisiÃ³n</h3>
+<p class="text-neutral-400 text-sm">Los 10 comandos de la familia 05 â€” criterios, ponderaciones, ranking, matrices y apuestas con un punto de parada.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="painel-3-2-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">📏</span>
-<div><span class="font-medium">/criteria + /weights</span><span class="text-neutral-500 text-sm ml-2">- define cómo elegir</span></div>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">ðŸ“</span>
+<div><span class="font-medium">/criteria + /weights</span><span class="text-neutral-500 text-sm ml-2">- define cÃ³mo elegir</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-2-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Fijan los criterios medibles y sus pesos ANTES de evaluar las opciones.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">El criterio elegido después de la opción favorita se ajusta mágicamente para que esta gane.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">criterio a priori · peso relativo · escala fija.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Fijan los criterios medibles y sus pesos ANTES de evaluar las opciones.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El criterio elegido despuÃ©s de la opciÃ³n favorita se ajusta mÃ¡gicamente para que esta gane.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">criterio a priori Â· peso relativo Â· escala fija.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-2-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">🥇</span>
-<div><span class="font-medium">/rank</span><span class="text-neutral-500 text-sm ml-2">- ordena alternativas con justificación</span></div>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">ðŸ¥‡</span>
+<div><span class="font-medium">/rank</span><span class="text-neutral-500 text-sm ml-2">- ordena alternativas con justificaciÃ³n</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-2-2"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Ordena las opciones según los criterios y explica cada posición: un ranking sin justificación es solo una preferencia numerada.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Es el comando de decisión más usado en el día a día; con parámetros, se convierte en un estándar de equipo.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">ordenamiento · justificación de la posición · criterios=impacto,costo,riesgo.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Ordena las opciones segÃºn los criterios y explica cada posiciÃ³n: un ranking sin justificaciÃ³n es solo una preferencia numerada.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es el comando de decisiÃ³n mÃ¡s usado en el dÃ­a a dÃ­a; con parÃ¡metros, se convierte en un estÃ¡ndar de equipo.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">ordenamiento Â· justificaciÃ³n de la posiciÃ³n Â· criterios=impacto,costo,riesgo.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-2-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">🔢</span>
-<div><span class="font-medium">/score</span><span class="text-neutral-500 text-sm ml-2">- asigna una puntuación en una escala explícita</span></div>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">ðŸ”¢</span>
+<div><span class="font-medium">/score</span><span class="text-neutral-500 text-sm ml-2">- asigna una puntuaciÃ³n en una escala explÃ­cita</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-2-3"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Asigna puntuaciones por criterio en una escala definida y muestra la composición de la puntuación total.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Una puntuación compuesta revela si la victoria se debió a un criterio dominante o a una consistencia amplia.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">escala anclada · puntuación por criterio · composición transparente.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Asigna puntuaciones por criterio en una escala definida y muestra la composiciÃ³n de la puntuaciÃ³n total.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una puntuaciÃ³n compuesta revela si la victoria se debiÃ³ a un criterio dominante o a una consistencia amplia.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">escala anclada Â· puntuaciÃ³n por criterio Â· composiciÃ³n transparente.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-2-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">⚖️</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">âš–ï¸</span>
 <div><span class="font-medium">/compare</span><span class="text-neutral-500 text-sm ml-2">- compara sin decidir demasiado pronto</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-2-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Produce una comparación lado a lado por dimensión, sin forzar un veredicto prematuro.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Separar comparar de decidir evita que la primera impresión cierre la ventana de análisis.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">dimensión comparable · suspensión del juicio.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Produce una comparaciÃ³n lado a lado por dimensiÃ³n, sin forzar un veredicto prematuro.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Separar comparar de decidir evita que la primera impresiÃ³n cierre la ventana de anÃ¡lisis.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">dimensiÃ³n comparable Â· suspensiÃ³n del juicio.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-2-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">🏁</span>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">ðŸ</span>
 <div><span class="font-medium">/decide</span><span class="text-neutral-500 text-sm ml-2">- decide con evidencia y reversibilidad</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-2-5"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Cierra el proceso: recomendación única con evidencia, grado de reversibilidad y costo de cambiar de opinión.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Las decisiones reversibles requieren velocidad; las irreversibles, profundidad. Saber cuál es cuál lo cambia todo.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">puerta de dos sentidos · costo de reversión · compromiso claro.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Cierra el proceso: recomendaciÃ³n Ãºnica con evidencia, grado de reversibilidad y costo de cambiar de opiniÃ³n.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Las decisiones reversibles requieren velocidad; las irreversibles, profundidad. Saber cuÃ¡l es cuÃ¡l lo cambia todo.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">puerta de dos sentidos Â· costo de reversiÃ³n Â· compromiso claro.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-2-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">🔲</span>
-<div><span class="font-medium">/tradeoffmatrix</span><span class="text-neutral-500 text-sm ml-2">- cruza alternativas × criterios</span></div>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">ðŸ”²</span>
+<div><span class="font-medium">/tradeoffmatrix</span><span class="text-neutral-500 text-sm ml-2">- cruza alternativas Ã— criterios</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-2-6"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Construye la matriz completa: cada alternativa evaluada según cada criterio, con los pesos aplicados.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">La matriz revela las compensaciones ocultas detrás de narrativas atractivas.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">matriz ponderada · celda justificada · sensibilidad.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Construye la matriz completa: cada alternativa evaluada segÃºn cada criterio, con los pesos aplicados.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La matriz revela las compensaciones ocultas detrÃ¡s de narrativas atractivas.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">matriz ponderada Â· celda justificada Â· sensibilidad.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-2-7" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">📈</span>
-<div><span class="font-medium">/pareto</span><span class="text-neutral-500 text-sm ml-2">- encuentra el límite dominante</span></div>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">ðŸ“ˆ</span>
+<div><span class="font-medium">/pareto</span><span class="text-neutral-500 text-sm ml-2">- encuentra el lÃ­mite dominante</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-2-7"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Elimina las opciones dominadas y presenta la frontera donde ningún criterio mejora sin empeorar otro.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">La mitad de las "opciones" de cualquier lista no debería estar ahí: dominarlas ahorra reuniones enteras.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">opción dominada · frontera de Pareto · eficiencia.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Elimina las opciones dominadas y presenta la frontera donde ningÃºn criterio mejora sin empeorar otro.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La mitad de las "opciones" de cualquier lista no deberÃ­a estar ahÃ­: dominarlas ahorra reuniones enteras.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">opciÃ³n dominada Â· frontera de Pareto Â· eficiencia.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-3-2-8" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">🎲</span>
-<div><span class="font-medium">/bet + /stop</span><span class="text-neutral-500 text-sm ml-2">- apuesta y sabe cuándo parar</span></div>
+<span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">ðŸŽ²</span>
+<div><span class="font-medium">/bet + /stop</span><span class="text-neutral-500 text-sm ml-2">- apuesta y sabe cuÃ¡ndo parar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-3-2-8"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">/bet estructura la apuesta: upside, downside, tamaño y señales de activación; /stop define la condición objetiva para terminar sin drama.</p></div>
-<div><span class="text-purple-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Una apuesta sin stop-loss se convierte en un proyecto zombi — mantenido con vida por orgullo y que cuesta caro cada mes.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">asimetría del retorno · criterios de cancelación · salida digna.</p></div>
+<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">/bet estructura la apuesta: upside, downside, tamaÃ±o y seÃ±ales de activaciÃ³n; /stop define la condiciÃ³n objetiva para terminar sin drama.</p></div>
+<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una apuesta sin stop-loss se convierte en un proyecto zombi â€” mantenido con vida por orgullo y que cuesta caro cada mes.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">asimetrÃ­a del retorno Â· criterios de cancelaciÃ³n Â· salida digna.</p></div>
 </div></div>
 </div>
 </div>
@@ -488,8 +488,8 @@
 </div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4 mt-12 mb-8">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha2/index.html">← Recorrido anterior: Investigación y análisis</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha4/index.html">Próxima Ruta: Plan y Ejecución →</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha2/index.html">â† Recorrido anterior: InvestigaciÃ³n y anÃ¡lisis</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha4/index.html">PrÃ³xima Ruta: Plan y EjecuciÃ³n â†’</a>
 </div>
 </section>
 </main>
@@ -497,23 +497,23 @@
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.1</span><span class="font-semibold">Red team y robustez</span></div>
-<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">×</button>
+<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-1.html" title="Módulo 3.1"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-1.html" title="MÃ³dulo 3.1"></iframe>
 </div>
 </div>
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-3-2" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.2</span><span class="font-semibold">Comparación y decisión</span></div>
-<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">×</button>
+<div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.2</span><span class="font-semibold">ComparaciÃ³n y decisiÃ³n</span></div>
+<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-2.html" title="Módulo 3.2"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-2.html" title="MÃ³dulo 3.2"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>🧭 INEMA Command Language · Curso interactivo · 2026</p>
+<p>ðŸ§­ ARCKHÉ Command Language Â· Curso interactivo Â· 2026</p>
 </div>
 </footer>
 <script>
@@ -553,7 +553,7 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>

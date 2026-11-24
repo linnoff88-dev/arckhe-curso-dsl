@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Module 4.2 — Execution and operations | INEMA Command Language</title>
-<meta content="inema-dsl" name="inema-course"/>
+<title>Module 4.2 â€” Execution and operations | ARCKHÉ Command Language</title>
+<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
-{"course":"inema-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /inema","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificação","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & Análise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Análise e síntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"Crítica & Decisão","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Comparação e decisão","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & Execução","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Execução e operações","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"Negócio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negócios e monetização","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"Comunicação & Maestria","modules":[{"id":"6-1","title":"Comunicação e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHÉ-manifest="" type="application/json">
+{"course":"ARCKHÉ-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -160,26 +160,26 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/curso-inema-dsl/curso/trilha4/modulo-4-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/en/curso/trilha4/modulo-4-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/es/curso/trilha4/modulo-4-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">🧭</span>
-<span class="font-bold text-lg hidden sm:inline">INEMA DSL</span>
+<span class="text-2xl">ðŸ§­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://inema.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Your course journey" type="button">
-<span aria-hidden="true">◷</span><span class="hidden md:inline">My journey</span>
-<span aria-hidden="true" class="inema-journey-badge hidden" data-inema-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Your course journey" type="button">
+<span aria-hidden="true">â—·</span><span class="hidden md:inline">My journey</span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Research</span></a>
@@ -203,23 +203,23 @@
 <span class="text-amber-400">Module 4.2</span>
 </div>
 </nav>
-<article data-inema-module="4-2" data-inema-track="4" id="modulo-4-2">
+<article data-ARCKHÉ-module="4-2" data-ARCKHÉ-track="4" id="modulo-4-2">
 <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MODULE 4.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🚀 Execution and operations</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-inema-block="m4-2-head">The commands in family 07: start with the next possible action, break it into tasks with owners, estimate without false precision, prioritize, parallelize, automate — and review against criteria.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸš€ Execution and operations</h1>
+<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHÉ-block="m4-2-head">The commands in family 07: start with the next possible action, break it into tasks with owners, estimate without false precision, prioritize, parallelize, automate â€” and review against criteria.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">8</div><div class="text-xs text-neutral-400">Topics</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">75</div><div class="text-xs text-neutral-400">Minutes</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Intermediate</div><div class="text-xs text-neutral-400">Level</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Practice</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
-<div aria-label="Module 4.2 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter mt-6 max-w-md" data-inema-meter="modulo:4-2" role="progressbar">
+<div aria-label="Module 4.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="modulo:4-2" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-amber-400 font-bold w-12" data-inema-meter-pct="">0%</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-inema-meter-frac="">0 of 8</span>
+<span class="text-amber-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 8</span>
 </div>
 </div>
 </div>
@@ -228,96 +228,96 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /execute -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">▶️ /execute — turn a plan into action</h2>
+<h2 class="text-2xl font-bold">â–¶ï¸ /execute â€” turn a plan into action</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m42-t1-p1">The command that ends planning. /execute <strong class="text-amber-400">starts with the next possible action</strong> and produces concrete artifacts or operational instructions — the email text, a file skeleton, a command to run. It doesn’t describe the work: it does the first part of it.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m42-t1-p1">The command that ends planning. /execute <strong class="text-amber-400">starts with the next possible action</strong> and produces concrete artifacts or operational instructions â€” the email text, a file skeleton, a command to run. It doesnâ€™t describe the work: it does the first part of it.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
-<h4 class="font-bold text-amber-400 mb-4">✓ /execute output</h4>
+<h4 class="font-bold text-amber-400 mb-4">âœ“ /execute output</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>The email ready to send, with a subject and recipient.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>The configuration file filled in with values from your context.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>"Done: X. Blocked on: Y (needs credential Z). Next: W."</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>The email ready to send, with a subject and recipient.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>The configuration file filled in with values from your context.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>"Done: X. Blocked on: Y (needs credential Z). Next: W."</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Disguised planning output</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Disguised planning output</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"First, you should prepare the environment, then..." — generic instruction, zero deliverable.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>A list of 14 steps without doing any of them.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"I recommend aligning expectations with stakeholders."</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"First, you should prepare the environment, then..." â€” generic instruction, zero deliverable.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>A list of 14 steps without doing any of them.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"I recommend aligning expectations with stakeholders."</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">🎯 Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/execute a partir de &lt;plano ou blueprint&gt;; comece pela próxima ação possível, produza o artefato concreto (texto, arquivo, comando) e reporte feito / bloqueado / próximo</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> you received something ready to paste or run — not a description of how it was produced.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/execute a partir de &lt;plano ou blueprint&gt;; comece pela prÃ³xima aÃ§Ã£o possÃ­vel, produza o artefato concreto (texto, arquivo, comando) e reporte feito / bloqueado / prÃ³ximo</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> you received something ready to paste or run â€” not a description of how it was produced.</p>
 </div>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-amber-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>Artifact</strong> is the tangible result of an action: a file, finished text, command, or completed table. "I analyzed the problem" produces no artifact; "here’s the table with the 5 problems and the cause of each" does.</p>
+<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>Artifact</strong> is the tangible result of an action: a file, finished text, command, or completed table. "I analyzed the problem" produces no artifact; "hereâ€™s the table with the 5 problems and the cause of each" does.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /next -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">➡️ /next — the next best action</h2>
+<h2 class="text-2xl font-bold">âž¡ï¸ /next â€” the next best action</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m42-t2-p1">Choose the step for <strong class="text-amber-400">highest expected value</strong> considering blockers and reversibility. This is the command for when there are ten possible things to do and paralysis starts to cost more than any wrong choice.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m42-t2-p1">Choose the step for <strong class="text-amber-400">highest expected value</strong> considering blockers and reversibility. This is the command for when there are ten possible things to do and paralysis starts to cost more than any wrong choice.</p>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">🧭</span> How /next decides</h3>
+<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ðŸ§­</span> How /next decides</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>Expected value:</strong> how much the step advances the goal × probability of success.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>Unblock:</strong> a step that unlocks others is worth more than an isolated step of equal value.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>Reversibility:</strong> in a tie, the easiest step to undo wins — you learn at lower cost.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Expected value:</strong> how much the step advances the goal Ã— probability of success.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Unblock:</strong> a step that unlocks others is worth more than an isolated step of equal value.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Reversibility:</strong> in a tie, the easiest step to undo wins â€” you learn at lower cost.</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">🎯 Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/next dado &lt;situação atual e opções em aberto&gt;; escolha UMA próxima ação com justificativa por valor esperado, desbloqueio e reversibilidade; diga o que NÃO fazer agora</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the response is one action, not three. And the “not now” list exists — it’s half the value.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/next dado &lt;situaÃ§Ã£o atual e opÃ§Ãµes em aberto&gt;; escolha UMA prÃ³xima aÃ§Ã£o com justificativa por valor esperado, desbloqueio e reversibilidade; diga o que NÃƒO fazer agora</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the response is one action, not three. And the â€œnot nowâ€ list exists â€” itâ€™s half the value.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Practical tip</h3>
-<p class="text-neutral-300 text-sm">Use /next at the end of every work session: "given what I did today, what’s tomorrow’s next action?" Starting the day already knowing the first step eliminates the half-hour warm-up.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
+<p class="text-neutral-300 text-sm">Use /next at the end of every work session: "given what I did today, whatâ€™s tomorrowâ€™s next action?" Starting the day already knowing the first step eliminates the half-hour warm-up.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /tasks + /owner -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🧩 /tasks + /owner — break down and assign</h2>
+<h2 class="text-2xl font-bold">ðŸ§© /tasks + /owner â€” break down and assign</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m42-t3-p1">/tasks turns an objective into units <strong class="text-amber-400">small, verifiable, and attributable</strong>. /owner defines an owner, support, approver, and dependencies for each one — because a task with two owners has none.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m42-t3-p1">/tasks turns an objective into units <strong class="text-amber-400">small, verifiable, and attributable</strong>. /owner defines an owner, support, approver, and dependencies for each one â€” because a task with two owners has none.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
@@ -328,43 +328,43 @@
 <tbody class="text-neutral-300 divide-y divide-dark-600">
 <tr><td class="py-3 px-4">Owner</td><td class="py-3 px-4">Who makes sure it happens?</td><td class="py-3 px-4">Exactly 1</td></tr>
 <tr><td class="py-3 px-4">Support</td><td class="py-3 px-4">Who helps, if called?</td><td class="py-3 px-4">0 a 2</td></tr>
-<tr><td class="py-3 px-4">Approver</td><td class="py-3 px-4">Who says, “Looks good, you can proceed”?</td><td class="py-3 px-4">0 or 1</td></tr>
-<tr><td class="py-3 px-4">Dependency</td><td class="py-3 px-4">What or whom is this waiting on?</td><td class="py-3 px-4">As many as there are—declared</td></tr>
+<tr><td class="py-3 px-4">Approver</td><td class="py-3 px-4">Who says, â€œLooks good, you can proceedâ€?</td><td class="py-3 px-4">0 or 1</td></tr>
+<tr><td class="py-3 px-4">Dependency</td><td class="py-3 px-4">What or whom is this waiting on?</td><td class="py-3 px-4">As many as there areâ€”declared</td></tr>
 </tbody>
 </table>
-<p class="text-xs text-neutral-500 mt-2">One owner per task is a rule, not a preference. "Marketing team" isn’t an owner.</p>
+<p class="text-xs text-neutral-500 mt-2">One owner per task is a rule, not a preference. "Marketing team" isnâ€™t an owner.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">🎯 Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/tasks /owner para &lt;objetivo ou etapa do blueprint&gt;; tarefas de no máximo meio dia, cada uma com critério de pronto, dono único, apoio, aprovador e dependências</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> no task has "team," "everyone," or "we" as its owner — and none takes more than half a day.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/tasks /owner para &lt;objetivo ou etapa do blueprint&gt;; tarefas de no mÃ¡ximo meio dia, cada uma com critÃ©rio de pronto, dono Ãºnico, apoio, aprovador e dependÃªncias</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> no task has "team," "everyone," or "we" as its owner â€” and none takes more than half a day.</p>
 </div>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-amber-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>Completion criterion</strong> (definition of done) is the sentence that says when the task is finished: “PR approved and merged,” “page live and responding with 200.” Without it, a task stays 90% done forever.</p>
+<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>Completion criterion</strong> (definition of done) is the sentence that says when the task is finished: â€œPR approved and merged,â€ â€œpage live and responding with 200.â€ Without it, a task stays 90% done forever.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 /estimate -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">⏱️ /estimate — estimate without false precision</h2>
+<h2 class="text-2xl font-bold">â±ï¸ /estimate â€” estimate without false precision</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m42-t4-p1">Estimates time, complexity, cost, and <strong class="text-amber-400">uncertainty</strong> — the word missing from every estimate that goes wrong. “3 days” is a polite lie; “2 to 5 days, probably 3, because we’ve never integrated with this API” is an estimate.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m42-t4-p1">Estimates time, complexity, cost, and <strong class="text-amber-400">uncertainty</strong> â€” the word missing from every estimate that goes wrong. â€œ3 daysâ€ is a polite lie; â€œ2 to 5 days, probably 3, because weâ€™ve never integrated with this APIâ€ is an estimate.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Range, not a point</h4><p class="text-sm text-neutral-400">Optimistic / probable / pessimistic. The gap between optimistic and pessimistic IS uncertainty — and that’s information.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Range, not a point</h4><p class="text-sm text-neutral-400">Optimistic / probable / pessimistic. The gap between optimistic and pessimistic IS uncertainty â€” and thatâ€™s information.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div>
@@ -376,35 +376,35 @@
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">🎯 Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/estimate para &lt;tarefa ou conjunto de tarefas&gt;; faixa otimista/provável/pessimista, fonte principal da incerteza e a ação de 2 horas que mais reduziria a faixa</pre>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/estimate para &lt;tarefa ou conjunto de tarefas&gt;; faixa otimista/provÃ¡vel/pessimista, fonte principal da incerteza e a aÃ§Ã£o de 2 horas que mais reduziria a faixa</pre>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> no estimate is a single number, and every wide range comes with a reason for being wide.</p>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">📊</span> Why ranges work</h3>
-<p class="text-neutral-300 text-sm">Whoever asks for “a number” gets the optimistic one and holds you to it as a commitment. Whoever asks for a range gets the uncertainty spelled out and can decide: accept the risk, buy information, or cut scope. The range isn’t imprecise—it’s the precision that’s possible, stated honestly.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ðŸ“Š</span> Why ranges work</h3>
+<p class="text-neutral-300 text-sm">Whoever asks for â€œa numberâ€ gets the optimistic one and holds you to it as a commitment. Whoever asks for a range gets the uncertainty spelled out and can decide: accept the risk, buy information, or cut scope. The range isnâ€™t impreciseâ€”itâ€™s the precision thatâ€™s possible, stated honestly.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 /priority -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🎯 /priority — prioritize by impact and risk</h2>
+<h2 class="text-2xl font-bold">ðŸŽ¯ /priority â€” prioritize by impact and risk</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m42-t5-p1">Sorts tasks by <strong class="text-amber-400">impact, urgency, dependencies, risk, and effort</strong>. Five axes — because prioritizing only by urgency means letting other people's inboxes decide your day.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m42-t5-p1">Sorts tasks by <strong class="text-amber-400">impact, urgency, dependencies, risk, and effort</strong>. Five axes â€” because prioritizing only by urgency means letting other people's inboxes decide your day.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Ring-shaped execution cycle: four stations in a circle—next, execute, monitor, and review—connected by clockwise arrows, with the label next action in the center and a note that review feeds back into next" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
+<svg aria-label="Ring-shaped execution cycle: four stations in a circleâ€”next, execute, monitor, and reviewâ€”connected by clockwise arrows, with the label next action in the center and a note that review feeds back into next" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
 <lineargradient id="m42-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbbf24"></stop><stop offset="1" stop-color="#f59e0b"></stop></lineargradient>
 <filter height="180%" id="m42-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -429,85 +429,85 @@
 <text fill="#a8a29e" font-family="Inter,sans-serif" font-size="12" x="800" y="60">speeds up the ring:</text>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12" x="800" y="80">/parallel /automate</text>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">Illustrative: family 07 is a ring—/review feeds back into /next, and the ring spins until the milestone lands.</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">Illustrative: family 07 is a ringâ€”/review feeds back into /next, and the ring spins until the milestone lands.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
-<h4 class="font-bold text-amber-400 mb-4">✓ Defensible priority</h4>
+<h4 class="font-bold text-amber-400 mb-4">âœ“ Defensible priority</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>"Payment integration first: high impact, unblocks 4 tasks, external risk — start today."</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>Short list: 3 priorities. The fourth is "no."</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>"Payment integration first: high impact, unblocks 4 tasks, external risk â€” start today."</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>Short list: 3 priorities. The fourth is "no."</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Noise-driven priority</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Noise-driven priority</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"First, whatever the client complained about most yesterday" — urgency without impact.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>A list with 11 priorities. Eleven priorities is none.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"First, whatever the client complained about most yesterday" â€” urgency without impact.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>A list with 11 priorities. Eleven priorities is none.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">🎯 Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/priority sobre &lt;lista de tarefas&gt;; pontue impacto, urgência, dependências, risco e esforço, entregue as 3 primeiras com justificativa e declare o que fica explicitamente para depois</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the justification for each of the 3 cites at least two dimensions — and the “for later” list isn’t empty.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/priority sobre &lt;lista de tarefas&gt;; pontue impacto, urgÃªncia, dependÃªncias, risco e esforÃ§o, entregue as 3 primeiras com justificativa e declare o que fica explicitamente para depois</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the justification for each of the 3 cites at least two dimensions â€” and the â€œfor laterâ€ list isnâ€™t empty.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 /parallel + /automate -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">⚙️ /parallel + /automate — parallelize and automate</h2>
+<h2 class="text-2xl font-bold">âš™ï¸ /parallel + /automate â€” parallelize and automate</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m42-t6-p1">/parallel separates what can run at the same time from what requires sequencing. /automate looks for <strong class="text-amber-400">repetitive tasks with clear rules, triggers, and APIs</strong> — the candidates to remove from your agenda forever.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m42-t6-p1">/parallel separates what can run at the same time from what requires sequencing. /automate looks for <strong class="text-amber-400">repetitive tasks with clear rules, triggers, and APIs</strong> â€” the candidates to remove from your agenda forever.</p>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">🤖</span> Signs it can be automated</h3>
+<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ðŸ¤–</span> Signs it can be automated</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>Repetition:</strong> the task happened 3+ times in the last month, the same way.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>Clear rule:</strong> you can explain the decision as “if X, then Y” without saying “it depends.”</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>Identifiable trigger:</strong> an event fires (an email arrives, a spreadsheet changes, the time comes).</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">•</span><span><strong>Available interface:</strong> API, webhook, export—something a machine can handle.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Repetition:</strong> the task happened 3+ times in the last month, the same way.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Clear rule:</strong> you can explain the decision as â€œif X, then Yâ€ without saying â€œit depends.â€</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Identifiable trigger:</strong> an event fires (an email arrives, a spreadsheet changes, the time comes).</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Available interface:</strong> API, webhook, exportâ€”something a machine can handle.</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">🎯 Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/parallel /automate sobre &lt;lista de tarefas ou SOP&gt;; agrupe o que roda em paralelo vs. em sequência, e para cada tarefa repetitiva diga: regra, gatilho, ferramenta candidata e o que ainda exige humano</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the “still requires a human” column exists and is honest — automation that pretends there are no exceptions becomes an incident.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/parallel /automate sobre &lt;lista de tarefas ou SOP&gt;; agrupe o que roda em paralelo vs. em sequÃªncia, e para cada tarefa repetitiva diga: regra, gatilho, ferramenta candidata e o que ainda exige humano</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the â€œstill requires a humanâ€ column exists and is honest â€” automation that pretends there are no exceptions becomes an incident.</p>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">⚠️</span> Automating a mess multiplies the mess</h3>
+<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> Automating a mess multiplies the mess</h3>
 <p class="text-neutral-300 text-sm">Only automate a process that already runs well manually (Module 4.1, /SOP). Automating a broken process produces the same error, faster, with no one watching.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 /monitor -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">7</span>
-<h2 class="text-2xl font-bold">📡 /monitor — indicators and thresholds</h2>
+<h2 class="text-2xl font-bold">ðŸ“¡ /monitor â€” indicators and thresholds</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m42-t7-p1">Specifies <strong class="text-amber-400">indicators, frequency, thresholds, and actions</strong> when something changes. Monitoring isn’t looking at a dashboard: it’s deciding in advance what will trigger what.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m42-t7-p1">Specifies <strong class="text-amber-400">indicators, frequency, thresholds, and actions</strong> when something changes. Monitoring isnâ€™t looking at a dashboard: itâ€™s deciding in advance what will trigger what.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
@@ -521,124 +521,124 @@
 <tr><td class="py-3 px-4">Automation errors</td><td class="py-3 px-4">Hourly</td><td class="py-3 px-4">&gt; 0</td><td class="py-3 px-4">Pause the workflow; open a task with an owner</td></tr>
 </tbody>
 </table>
-<p class="text-xs text-neutral-500 mt-2">Teaching example: every row is complete—an indicator without an action is curiosity, not monitoring.</p>
+<p class="text-xs text-neutral-500 mt-2">Teaching example: every row is completeâ€”an indicator without an action is curiosity, not monitoring.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">🎯 Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/monitor para &lt;projeto ou operação&gt;; 3-5 indicadores com frequência de leitura, limiar numérico e a ação exata quando o limiar for cruzado</pre>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/monitor para &lt;projeto ou operaÃ§Ã£o&gt;; 3-5 indicadores com frequÃªncia de leitura, limiar numÃ©rico e a aÃ§Ã£o exata quando o limiar for cruzado</pre>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> every threshold is a number with a unit, and every action starts with a verb. "Monitor closely" is not an action.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Practical tip</h3>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
 <p class="text-neutral-300 text-sm">One health metric and one outcome metric are enough to get started. Ten metrics without thresholds become wallpaper; two with defined actions change behavior.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 8 /review -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-8" id="topico-8">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-8" id="topico-8">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">8</span>
-<h2 class="text-2xl font-bold">🔁 /review — review against criteria and make corrections</h2>
+<h2 class="text-2xl font-bold">ðŸ” /review â€” review against criteria and make corrections</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m42-t8-p1">Compare the result with the criteria set earlier, record <strong class="text-amber-400">deviations, lessons learned, and corrections</strong>. It’s the command that closes the loop: without it, execution becomes repetition—with it, it becomes improvement.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m42-t8-p1">Compare the result with the criteria set earlier, record <strong class="text-amber-400">deviations, lessons learned, and corrections</strong>. Itâ€™s the command that closes the loop: without it, execution becomes repetitionâ€”with it, it becomes improvement.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
-<h4 class="font-bold text-amber-400 mb-4">✓ A review that teaches</h4>
+<h4 class="font-bold text-amber-400 mb-4">âœ“ A review that teaches</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>"Goal: 10 sign-ups. Result: 6. Deviation: -40%. Likely cause: link only in the story, not the feed. Fix: pin it to the profile + repost."</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>Learning recorded where the next /blueprint will read it.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>"Goal: 10 sign-ups. Result: 6. Deviation: -40%. Likely cause: link only in the story, not the feed. Fix: pin it to the profile + repost."</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>Learning recorded where the next /blueprint will read it.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Feelings-based retrospective</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Feelings-based retrospective</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"It was good, the team worked hard, next time we’ll go even stronger."</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>No numbers compared with the original criterion — because the criterion was never written down.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"It was good, the team worked hard, next time weâ€™ll go even stronger."</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>No numbers compared with the original criterion â€” because the criterion was never written down.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">🎯 Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/review de &lt;entrega ou ciclo&gt;; compare resultado com os critérios e métricas originais, liste desvios com causa provável, 3 aprendizados e as correções que entram no próximo ciclo</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> each deviation has a number and a cause — and at least one fix becomes a task with an owner (/tasks /owner).</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/review de &lt;entrega ou ciclo&gt;; compare resultado com os critÃ©rios e mÃ©tricas originais, liste desvios com causa provÃ¡vel, 3 aprendizados e as correÃ§Ãµes que entram no prÃ³ximo ciclo</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> each deviation has a number and a cause â€” and at least one fix becomes a task with an owner (/tasks /owner).</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Composite recipe</h3>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Composite recipe</h3>
 <p class="text-neutral-300 text-sm">Complete execution recipe, straight from the document: <code class="font-mono text-xs">/blueprint /dependencies /priority /parallel /execute /monitor /review</code>. Run it once per cycle, and the next blueprint is already born corrected.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="inema-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-inema-check="modulo-4-2#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHÉ-check="modulo-4-2#q1">
 <p class="font-medium mb-4">Quick self-check (optional): what's the correct output of /execute?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">A complete, ordered list of everything that needs to be done</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">The concrete artifact for the next possible action, plus a report of what’s done / blocked / next</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">A recommendation to align with stakeholders before starting</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">A complete, ordered list of everything that needs to be done</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">The concrete artifact for the next possible action, plus a report of whatâ€™s done / blocked / next</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">A recommendation to align with stakeholders before starting</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-amber-900/40 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Module Summary</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Module Summary</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Execution means producing an artifact</strong><span class="text-neutral-400"> — /execute and /next turn the plan into something done today.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">One owner, half a day, done criteria</strong><span class="text-neutral-400"> — /tasks and /owner eliminate orphaned and never-ending tasks.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Estimates are ranges; priorities are short</strong><span class="text-neutral-400"> — /estimate states uncertainty; /priority picks 3 and says no to the rest.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Closed loop</strong><span class="text-neutral-400"> — /parallel and /automate speed things up; /monitor alerts you; /review feeds into the next cycle.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Execution means producing an artifact</strong><span class="text-neutral-400"> â€” /execute and /next turn the plan into something done today.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">One owner, half a day, done criteria</strong><span class="text-neutral-400"> â€” /tasks and /owner eliminate orphaned and never-ending tasks.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Estimates are ranges; priorities are short</strong><span class="text-neutral-400"> â€” /estimate states uncertainty; /priority picks 3 and says no to the rest.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Closed loop</strong><span class="text-neutral-400"> â€” /parallel and /automate speed things up; /monitor alerts you; /review feeds into the next cycle.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-amber-400 mb-2">Next Track:</h3>
-<p class="text-neutral-300">5.1 - Product, business, and monetization — you know how to plan and execute; now apply that to the market, customer, offer, and price.</p>
+<p class="text-neutral-300">5.1 - Product, business, and monetization â€” you know how to plan and execute; now apply that to the market, customer, offer, and price.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Back to Track</a>
-<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../trilha5/modulo-5-1.html">Next Module →</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Back to Track</a>
+<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../trilha5/modulo-5-1.html">Next Module â†’</a>
 </div>
 </div>
 </section>
-<div aria-label="Track 4 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter max-w-md mb-4" data-inema-meter="trilha:4" role="progressbar">
+<div aria-label="Track 4 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-4" data-ARCKHÉ-meter="trilha:4" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Track 4:</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-inema-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter max-w-md mb-8" data-inema-meter="curso" role="progressbar">
+<div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-8" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Course:</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-inema-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">8</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">8</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. /execute</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. /next</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. /tasks + /owner</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. /estimate</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. /priority</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. /parallel + /automate</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-7">7. /monitor</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-8">8. /review</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. /execute</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. /next</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. /tasks + /owner</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. /estimate</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. /priority</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. /parallel + /automate</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-7">7. /monitor</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-8">8. /review</a></li>
 </ul>
 </nav>
 </div>
@@ -647,13 +647,13 @@
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.INEMA && INEMA.registerCheck) {
-    INEMA.registerCheck('modulo-4-2#q1', {
+  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+    ARCKHÉ.registerCheck('modulo-4-2#q1', {
       answer: 1,
       explain: {
-        0: "Lista ordenada é saída de /tasks ou /sequence — /execute produz, não planeja.",
-        1: "Exato — /execute começa a fazer: entrega o artefato e reporta onde parou.",
-        2: "\"Alinhar antes\" é adiamento; /execute existe justamente para acabar com ele."
+        0: "Lista ordenada Ã© saÃ­da de /tasks ou /sequence â€” /execute produz, nÃ£o planeja.",
+        1: "Exato â€” /execute comeÃ§a a fazer: entrega o artefato e reporta onde parou.",
+        2: "\"Alinhar antes\" Ã© adiamento; /execute existe justamente para acabar com ele."
       }
     });
   }
@@ -661,7 +661,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>🧭 INEMA Command Language · Interactive Course · 2026</p>
+<p>ðŸ§­ ARCKHÉ Command Language Â· Interactive Course Â· 2026</p>
 </div>
 </footer>
 <script>
@@ -701,7 +701,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>

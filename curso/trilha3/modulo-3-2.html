@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Módulo 3.2 — Comparação e decisão | INEMA Command Language</title>
-<meta content="inema-dsl" name="inema-course"/>
+<title>MÃ³dulo 3.2 â€” ComparaÃ§Ã£o e decisÃ£o | ARCKHÉ Command Language</title>
+<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
-{"course":"inema-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /inema","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificação","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & Análise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Análise e síntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"Crítica & Decisão","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Comparação e decisão","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & Execução","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Execução e operações","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"Negócio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negócios e monetização","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"Comunicação & Maestria","modules":[{"id":"6-1","title":"Comunicação e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHÉ-manifest="" type="application/json">
+{"course":"ARCKHÉ-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -160,32 +160,32 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/curso-inema-dsl/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">🧭</span>
-<span class="font-bold text-lg hidden sm:inline">INEMA DSL</span>
+<span class="text-2xl">ðŸ§­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://inema.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Sua jornada no curso" type="button">
-<span aria-hidden="true">◷</span><span class="hidden md:inline">Minha jornada</span>
-<span aria-hidden="true" class="inema-journey-badge hidden" data-inema-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Sua jornada no curso" type="button">
+<span aria-hidden="true">â—·</span><span class="hidden md:inline">Minha jornada</span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Pesquisa</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Crítica</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrÃ­tica</span></a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha4/index.html">Plano</a>
-<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">Negócio</a>
+<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">NegÃ³cio</a>
 <a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">Maestria</a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -198,28 +198,28 @@
 <main id="conteudo">
 <nav aria-label="Breadcrumb" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-purple-400" href="../../index.html">Início</a><span>/</span>
+<a class="hover:text-purple-400" href="../../index.html">InÃ­cio</a><span>/</span>
 <a class="hover:text-purple-400" href="index.html">Trilha 3</a><span>/</span>
-<span class="text-purple-400">Módulo 3.2</span>
+<span class="text-purple-400">MÃ³dulo 3.2</span>
 </div>
 </nav>
-<article data-inema-module="3-2" data-inema-track="3" id="modulo-3-2">
+<article data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3" id="modulo-3-2">
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MODULO 3.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🎯 Comparação e decisão</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-inema-block="m3-2-head">Os comandos da família 05: critérios antes das opções, ranking justificado, matrizes de trade-off e apostas com condição de saída.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸŽ¯ ComparaÃ§Ã£o e decisÃ£o</h1>
+<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHÉ-block="m3-2-head">Os comandos da famÃ­lia 05: critÃ©rios antes das opÃ§Ãµes, ranking justificado, matrizes de trade-off e apostas com condiÃ§Ã£o de saÃ­da.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">8</div><div class="text-xs text-neutral-400">Tópicos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">8</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">75</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Intermediário</div><div class="text-xs text-neutral-400">Nível</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Prática</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">IntermediÃ¡rio</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrÃ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do módulo 3.2" aria-valuemax="100" aria-valuemin="0" class="inema-meter mt-6 max-w-md" data-inema-meter="modulo:3-2" role="progressbar">
+<div aria-label="Progresso do mÃ³dulo 3.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="modulo:3-2" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-purple-400 font-bold w-12" data-inema-meter-pct="">0%</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-inema-meter-frac="">0 de 8</span>
+<span class="text-purple-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 de 8</span>
 </div>
 </div>
 </div>
@@ -228,154 +228,154 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /criteria + /weights -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">📏 /criteria + /weights — defina como escolher</h2>
+<h2 class="text-2xl font-bold">ðŸ“ /criteria + /weights â€” defina como escolher</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t1-p1">A regra de ouro da família 05: os critérios e seus pesos existem <strong class="text-purple-400">antes</strong> das opções serem avaliadas. Régua fixada depois é régua desenhada para a medida favorita.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p1">A regra de ouro da famÃ­lia 05: os critÃ©rios e seus pesos existem <strong class="text-purple-400">antes</strong> das opÃ§Ãµes serem avaliadas. RÃ©gua fixada depois Ã© rÃ©gua desenhada para a medida favorita.</p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">📐</span> Anatomia de um bom critério</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ“</span> Anatomia de um bom critÃ©rio</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>Mensurável:</strong> "tempo até primeiro cliente pagante", não "agilidade".</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>Ponderado:</strong> impacto 40%, custo 30%, risco 30% — pesos declarados, não implícitos.</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>Independente:</strong> critérios que duplicam o mesmo fator inflam a nota sem informar.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span><strong>MensurÃ¡vel:</strong> "tempo atÃ© primeiro cliente pagante", nÃ£o "agilidade".</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span><strong>Ponderado:</strong> impacto 40%, custo 30%, risco 30% â€” pesos declarados, nÃ£o implÃ­citos.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span><strong>Independente:</strong> critÃ©rios que duplicam o mesmo fator inflam a nota sem informar.</span></li>
 </ul>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-purple-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-purple-400">Novo aqui?</strong> <strong>Peso</strong> é o valor relativo de cada critério na nota final — a tradução numérica de "isso importa mais pra gente". Pesos não declarados não desaparecem: viram viés invisível.</p>
+<p class="text-sm text-neutral-300"><strong class="text-purple-400">Novo aqui?</strong> <strong>Peso</strong> Ã© o valor relativo de cada critÃ©rio na nota final â€” a traduÃ§Ã£o numÃ©rica de "isso importa mais pra gente". Pesos nÃ£o declarados nÃ£o desaparecem: viram viÃ©s invisÃ­vel.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">🎯 Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/criteria /weights para escolher <o decidir="" que="" vai="" você="">; proponha critérios mensuráveis e pesos com justificativa</o></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> você concorda com os pesos LENDO-os sozinho — se surpreenderem, discuta-os agora, não depois.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/criteria /weights para escolher <o decidir="" que="" vai="" vocÃª="">; proponha critÃ©rios mensurÃ¡veis e pesos com justificativa</o></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> vocÃª concorda com os pesos LENDO-os sozinho â€” se surpreenderem, discuta-os agora, nÃ£o depois.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /rank -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🥇 /rank — ordene alternativas com justificativa</h2>
+<h2 class="text-2xl font-bold">ðŸ¥‡ /rank â€” ordene alternativas com justificativa</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t2-p1">Ordena opções pelos critérios e <strong class="text-purple-400">explica cada posição</strong>. Ranking sem justificativa é preferência numerada; com parâmetros, vira padrão auditável do time.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p1">Ordena opÃ§Ãµes pelos critÃ©rios e <strong class="text-purple-400">explica cada posiÃ§Ã£o</strong>. Ranking sem justificativa Ã© preferÃªncia numerada; com parÃ¢metros, vira padrÃ£o auditÃ¡vel do time.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">🎯 Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/rank criteria=impacto,custo,risco entre <opção a="">, <opção b=""> e <opção c="">; justifique cada posição</opção></opção></opção></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> troque dois itens e veja se a justificativa continua coerente — ranking frágil desmorona no teste.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/rank criteria=impacto,custo,risco entre <opÃ§Ã£o a="">, <opÃ§Ã£o b=""> e <opÃ§Ã£o c="">; justifique cada posiÃ§Ã£o</opÃ§Ã£o></opÃ§Ã£o></opÃ§Ã£o></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> troque dois itens e veja se a justificativa continua coerente â€” ranking frÃ¡gil desmorona no teste.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Dica prática</h3>
-<p class="text-neutral-300 text-sm">Peça sensibilidade: "se peso de risco dobrar, quem vence?" Um ranking que muda totalmente com pequenas variações de peso é empate técnico disfarçado.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
+<p class="text-neutral-300 text-sm">PeÃ§a sensibilidade: "se peso de risco dobrar, quem vence?" Um ranking que muda totalmente com pequenas variaÃ§Ãµes de peso Ã© empate tÃ©cnico disfarÃ§ado.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /score -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🔢 /score — pontue em escala explícita</h2>
+<h2 class="text-2xl font-bold">ðŸ”¢ /score â€” pontue em escala explÃ­cita</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t3-p1">Notas por critério em <strong class="text-purple-400">escala com âncoras</strong> ("7 = já temos cliente piloto nessa faixa"). Sem âncora, cada avaliador usa uma régua diferente e a média vira ruído.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p1">Notas por critÃ©rio em <strong class="text-purple-400">escala com Ã¢ncoras</strong> ("7 = jÃ¡ temos cliente piloto nessa faixa"). Sem Ã¢ncora, cada avaliador usa uma rÃ©gua diferente e a mÃ©dia vira ruÃ­do.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Fixe âncoras por nível</h4><p class="text-sm text-neutral-400">Descreva o que significam 3, 6 e 9 em cada critério — exemplos concretos, não adjetivos.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Fixe Ã¢ncoras por nÃ­vel</h4><p class="text-sm text-neutral-400">Descreva o que significam 3, 6 e 9 em cada critÃ©rio â€” exemplos concretos, nÃ£o adjetivos.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Mostre a composição</h4><p class="text-sm text-neutral-400">Nota total sempre acompanhada das notas parciais — vitória por um critério dominante deve ficar visível.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Mostre a composiÃ§Ã£o</h4><p class="text-sm text-neutral-400">Nota total sempre acompanhada das notas parciais â€” vitÃ³ria por um critÃ©rio dominante deve ficar visÃ­vel.</p></div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">🎯 Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/score as opções <a>, <b>, <c> em escala 1-10 por criterio com âncoras; mostre composição da nota final</c></b></a></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> dá para reconstruir a decisão olhando só a tabela — sem ler o texto corrido.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/score as opÃ§Ãµes <a>, <b>, <c> em escala 1-10 por criterio com Ã¢ncoras; mostre composiÃ§Ã£o da nota final</c></b></a></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> dÃ¡ para reconstruir a decisÃ£o olhando sÃ³ a tabela â€” sem ler o texto corrido.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 /compare -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">⚖️ /compare — compare sem decidir cedo demais</h2>
+<h2 class="text-2xl font-bold">âš–ï¸ /compare â€” compare sem decidir cedo demais</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t4-p1">Produz comparação lado a lado por dimensão, <strong class="text-purple-400">sem forçar veredito</strong>. Separar comparar de decidir preserva a janela onde alternativas ainda podem surpreender.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p1">Produz comparaÃ§Ã£o lado a lado por dimensÃ£o, <strong class="text-purple-400">sem forÃ§ar veredito</strong>. Separar comparar de decidir preserva a janela onde alternativas ainda podem surpreender.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">✓ Comparação aberta</h4>
+<h4 class="font-bold text-purple-400 mb-4">âœ“ ComparaÃ§Ã£o aberta</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Mesmas dimensões para todas as opções — inclusive as que favorecem o azarão.</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>"Diferenças que importam" destacadas separadas de diferenças cosméticas.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Mesmas dimensÃµes para todas as opÃ§Ãµes â€” inclusive as que favorecem o azarÃ£o.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>"DiferenÃ§as que importam" destacadas separadas de diferenÃ§as cosmÃ©ticas.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Conclusão antecipada</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— ConclusÃ£o antecipada</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Comparação escrita para confirmar a opção que o chefe já escolheu.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Dimensões diferentes por opção — tabela que esconde o que incomoda.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>ComparaÃ§Ã£o escrita para confirmar a opÃ§Ã£o que o chefe jÃ¡ escolheu.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>DimensÃµes diferentes por opÃ§Ã£o â€” tabela que esconde o que incomoda.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">🎯 Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/compare <ferramenta a=""> vs <ferramenta b=""> nas dimensões: custo, curva de aprendizado, lock-in e suporte. Só compare, não decida</ferramenta></ferramenta></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> tabela simétrica, mesma grade de dimensões, zero recomendação embutida no texto.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/compare <ferramenta a=""> vs <ferramenta b=""> nas dimensÃµes: custo, curva de aprendizado, lock-in e suporte. SÃ³ compare, nÃ£o decida</ferramenta></ferramenta></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> tabela simÃ©trica, mesma grade de dimensÃµes, zero recomendaÃ§Ã£o embutida no texto.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 /decide -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🏁 /decide — decida com evidência e reversibilidade</h2>
+<h2 class="text-2xl font-bold">ðŸ /decide â€” decida com evidÃªncia e reversibilidade</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t5-p1">Fecha o processo com recomendação única, evidência e — crucialmente — o grau de <strong class="text-purple-400">reversibilidade</strong>: quanto custa voltar atrás se estiver errado?</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p1">Fecha o processo com recomendaÃ§Ã£o Ãºnica, evidÃªncia e â€” crucialmente â€” o grau de <strong class="text-purple-400">reversibilidade</strong>: quanto custa voltar atrÃ¡s se estiver errado?</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Matriz de decisão estilo duas portas: à esquerda a porta reversível com setas indo e voltando marcada como decisões rapidinhas que pedem velocidade; à direita a porta irreversível com seta só de ida marcada como decisões caras de desfazer que pedem profundidade" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
+<svg aria-label="Matriz de decisÃ£o estilo duas portas: Ã  esquerda a porta reversÃ­vel com setas indo e voltando marcada como decisÃµes rapidinhas que pedem velocidade; Ã  direita a porta irreversÃ­vel com seta sÃ³ de ida marcada como decisÃµes caras de desfazer que pedem profundidade" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
 <lineargradient id="m32-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop></lineargradient>
 <filter height="180%" id="m32-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -383,208 +383,208 @@
 <g filter="url(#m32-glow)"><rect fill="#1a1230" height="140" rx="14" stroke="#38bdf8" stroke-width="2" width="360" x="60" y="40"></rect></g>
 <rect fill="#0e1b26" height="90" rx="8" stroke="#38bdf8" stroke-width="1.5" width="80" x="90" y="65"></rect>
 <path d="M100,110 C130,80 160,140 150,105 M150,105 l-8,10 M150,105 l11,-4" fill="none" stroke="#38bdf8" stroke-width="1.6"></path>
-<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="290" y="85">Porta reversível</text>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="290" y="85">Porta reversÃ­vel</text>
 <text fill="#93c5fd" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="290" y="108">custo baixo de voltar</text>
-<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="290" y="128">→ decida rápido, aprenda rápido</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="290" y="128">â†’ decida rÃ¡pido, aprenda rÃ¡pido</text>
 <g><rect fill="#1a1230" height="140" rx="14" stroke="#fb7185" stroke-width="2" width="360" x="580" y="40"></rect>
 <rect fill="#2a0f16" height="90" rx="8" stroke="#fb7185" stroke-width="1.5" width="80" x="610" y="65"></rect>
 <path d="M622,110 H655 M648,102 l10,8 -10,8" fill="none" stroke="#fb7185" stroke-width="1.8"></path>
-<text fill="#fecdd3" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="810" y="85">Porta irreversível</text>
-<text fill="#fda4af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="810" y="108">voltar custa caro ou é impossível</text>
-<text fill="#fbb6ce" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="810" y="128">→ red team + evidência antes</text></g>
+<text fill="#fecdd3" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="810" y="85">Porta irreversÃ­vel</text>
+<text fill="#fda4af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="810" y="108">voltar custa caro ou Ã© impossÃ­vel</text>
+<text fill="#fbb6ce" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="810" y="128">â†’ red team + evidÃªncia antes</text></g>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo: a primeira pergunta de qualquer decisão é "por qual porta estou passando?"</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo: a primeira pergunta de qualquer decisÃ£o Ã© "por qual porta estou passando?"</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Dica prática</h3>
-<p class="text-neutral-300 text-sm">Cadeia completa da família: <code class="font-mono text-xs">/chain(/criteria -&gt; /rank -&gt; /decide)</code>. O decide herda os critérios fixados no início — impossíveis de ajustar retroativamente para a opção favorita.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
+<p class="text-neutral-300 text-sm">Cadeia completa da famÃ­lia: <code class="font-mono text-xs">/chain(/criteria -&gt; /rank -&gt; /decide)</code>. O decide herda os critÃ©rios fixados no inÃ­cio â€” impossÃ­veis de ajustar retroativamente para a opÃ§Ã£o favorita.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">🎯 Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/decide entre <a>, <b> e <c> usando os critérios definidos acima; declare reversibilidade e custo de mudar de ideia</c></b></a></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> uma recomendação única (não "depende"), com evidência citada e plano B declarado.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/decide entre <a>, <b> e <c> usando os critÃ©rios definidos acima; declare reversibilidade e custo de mudar de ideia</c></b></a></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> uma recomendaÃ§Ã£o Ãºnica (nÃ£o "depende"), com evidÃªncia citada e plano B declarado.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 /tradeoffmatrix -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">🔲 /tradeoffmatrix — cruze alternativas × critérios</h2>
+<h2 class="text-2xl font-bold">ðŸ”² /tradeoffmatrix â€” cruze alternativas Ã— critÃ©rios</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t6-p1">A matriz completa: cada alternativa avaliada em cada critério, com pesos aplicados e cada célula justificada. Narrativas bonitas morrem diante de uma matriz bem feita.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p1">A matriz completa: cada alternativa avaliada em cada critÃ©rio, com pesos aplicados e cada cÃ©lula justificada. Narrativas bonitas morrem diante de uma matriz bem feita.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
 <tr class="text-left text-purple-400 border-b border-dark-600">
-<th class="py-3 px-4">Critério (peso)</th><th class="py-3 px-4">Opção A</th><th class="py-3 px-4">Opção B</th><th class="py-3 px-4">Opção C</th>
+<th class="py-3 px-4">CritÃ©rio (peso)</th><th class="py-3 px-4">OpÃ§Ã£o A</th><th class="py-3 px-4">OpÃ§Ã£o B</th><th class="py-3 px-4">OpÃ§Ã£o C</th>
 </tr>
 </thead>
 <tbody class="text-neutral-300 divide-y divide-dark-600">
-<tr><td class="py-3 px-4">Impacto (40%)</td><td class="py-3 px-4">8 · alcance alto</td><td class="py-3 px-4">6 · médio prazo</td><td class="py-3 px-4">9 · mercado novo</td></tr>
-<tr><td class="py-3 px-4">Custo (30%)</td><td class="py-3 px-4">5 · equipe nova</td><td class="py-3 px-4">8 · reaproveita time</td><td class="py-3 px-4">3 · capex alto</td></tr>
-<tr><td class="py-3 px-4">Risco (30%)</td><td class="py-3 px-4">7 · tecnologia provada</td><td class="py-3 px-4">8 · dependência única</td><td class="py-3 px-4">4 · regulatório incerto</td></tr>
+<tr><td class="py-3 px-4">Impacto (40%)</td><td class="py-3 px-4">8 Â· alcance alto</td><td class="py-3 px-4">6 Â· mÃ©dio prazo</td><td class="py-3 px-4">9 Â· mercado novo</td></tr>
+<tr><td class="py-3 px-4">Custo (30%)</td><td class="py-3 px-4">5 Â· equipe nova</td><td class="py-3 px-4">8 Â· reaproveita time</td><td class="py-3 px-4">3 Â· capex alto</td></tr>
+<tr><td class="py-3 px-4">Risco (30%)</td><td class="py-3 px-4">7 Â· tecnologia provada</td><td class="py-3 px-4">8 Â· dependÃªncia Ãºnica</td><td class="py-3 px-4">4 Â· regulatÃ³rio incerto</td></tr>
 </tbody>
 </table>
-<p class="text-xs text-neutral-500 mt-2">Exemplo didático: célula = nota + motivo em uma linha. A matriz expõe que C ganha em impacto mas sangra em custo e risco.</p>
+<p class="text-xs text-neutral-500 mt-2">Exemplo didÃ¡tico: cÃ©lula = nota + motivo em uma linha. A matriz expÃµe que C ganha em impacto mas sangra em custo e risco.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">🎯 Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/tradeoffmatrix entre <opções>; linhas=critérios com pesos, colunas=opções, cada célula com nota e motivo</opções></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> nenhuma célula vazia e nenhum "ótimo" genérico — toda nota tem motivo verificável.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/tradeoffmatrix entre <opÃ§Ãµes>; linhas=critÃ©rios com pesos, colunas=opÃ§Ãµes, cada cÃ©lula com nota e motivo</opÃ§Ãµes></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> nenhuma cÃ©lula vazia e nenhum "Ã³timo" genÃ©rico â€” toda nota tem motivo verificÃ¡vel.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 /pareto -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">7</span>
-<h2 class="text-2xl font-bold">📈 /pareto — ache a fronteira dominante</h2>
+<h2 class="text-2xl font-bold">ðŸ“ˆ /pareto â€” ache a fronteira dominante</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t7-p1">Elimina as <strong class="text-purple-400">opções dominadas</strong> — aquelas que outra opção iguala ou supera em todos os critérios — e apresenta a fronteira onde melhorar um critério exige sacrificar outro.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t7-p1">Elimina as <strong class="text-purple-400">opÃ§Ãµes dominadas</strong> â€” aquelas que outra opÃ§Ã£o iguala ou supera em todos os critÃ©rios â€” e apresenta a fronteira onde melhorar um critÃ©rio exige sacrificar outro.</p>
 <div class="bg-dark-700/40 border-l-4 border-purple-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-purple-400">Novo aqui?</strong> Na <strong>fronteira de Pareto</strong> não existe almoço grátis: para ganhar em um eixo você paga em outro. Opção dominada é a que perde para alguém em TODOS os eixos — ela nunca deveria ter chegado à mesa de decisão.</p>
+<p class="text-sm text-neutral-300"><strong class="text-purple-400">Novo aqui?</strong> Na <strong>fronteira de Pareto</strong> nÃ£o existe almoÃ§o grÃ¡tis: para ganhar em um eixo vocÃª paga em outro. OpÃ§Ã£o dominada Ã© a que perde para alguÃ©m em TODOS os eixos â€” ela nunca deveria ter chegado Ã  mesa de decisÃ£o.</p>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🧹</span> O que o comando elimina</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ§¹</span> O que o comando elimina</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>O concorrente interno mais caro e mais lento que outra proposta sua.</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>A ferramenta que outra cobre em preço E funcionalidade.</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>O projeto que outro entrega igual, antes e com menos gente.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>O concorrente interno mais caro e mais lento que outra proposta sua.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>A ferramenta que outra cobre em preÃ§o E funcionalidade.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>O projeto que outro entrega igual, antes e com menos gente.</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">🎯 Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/pareto sobre as opções listadas; elimine dominadas, mostre a fronteira e diga o trade-off de cada sobrevivente</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> lista encurtada com justificativa de dominação por eliminada — não por gosto.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/pareto sobre as opÃ§Ãµes listadas; elimine dominadas, mostre a fronteira e diga o trade-off de cada sobrevivente</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> lista encurtada com justificativa de dominaÃ§Ã£o por eliminada â€” nÃ£o por gosto.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 8 /bet + /stop -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-8" id="topico-8">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-8" id="topico-8">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">8</span>
-<h2 class="text-2xl font-bold">🎲 /bet + /stop — aposte e saiba parar</h2>
+<h2 class="text-2xl font-bold">ðŸŽ² /bet + /stop â€” aposte e saiba parar</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t8-p1">Toda aposta grande tem três perguntas: quanto pode render (<strong class="text-purple-400">upside</strong>), quanto pode custar (<strong class="text-purple-400">downside</strong>) e <strong class="text-purple-400">quando paramos</strong>? /bet estrutura as duas primeiras; /stop trava a terceira antes da emoção entrar.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t8-p1">Toda aposta grande tem trÃªs perguntas: quanto pode render (<strong class="text-purple-400">upside</strong>), quanto pode custar (<strong class="text-purple-400">downside</strong>) e <strong class="text-purple-400">quando paramos</strong>? /bet estrutura as duas primeiras; /stop trava a terceira antes da emoÃ§Ã£o entrar.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">✓ Aposta adulta</h4>
+<h4 class="font-bold text-purple-400 mb-4">âœ“ Aposta adulta</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>"Se em 90 dias não tivermos 10 clientes pagantes, encerramos a linha."</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Gatilho objetivo, decidido quando ninguém está emocionalmente investido.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>"Se em 90 dias nÃ£o tivermos 10 clientes pagantes, encerramos a linha."</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Gatilho objetivo, decidido quando ninguÃ©m estÃ¡ emocionalmente investido.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Projeto zumbi</h4>
+<h4 class="font-bold text-red-400 mb-4">âœ— Projeto zumbi</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Vamos dar mais um trimestre" — o quarto seguido, sem critério novo.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Critério de parada que se move conforme os resultados ("quando ficar bom").</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Vamos dar mais um trimestre" â€” o quarto seguido, sem critÃ©rio novo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>CritÃ©rio de parada que se move conforme os resultados ("quando ficar bom").</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">🎯 Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/bet /stop para apostar em <aposta>; upside, downside, exposição máxima e kill criteria objetivos com data</aposta></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> kill criteria que um estranho conseguiria julgar sem contexto emocional — número + data.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/bet /stop para apostar em <aposta>; upside, downside, exposiÃ§Ã£o mÃ¡xima e kill criteria objetivos com data</aposta></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> kill criteria que um estranho conseguiria julgar sem contexto emocional â€” nÃºmero + data.</p>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">⚠️</span> O teste do estranho</h3>
-<p class="text-neutral-300 text-sm">Mostre seu critério de stop para alguém sem envolvimento: ele saberia dizer, olhando os números friamente, se chegou a hora? Se precisa de "contexto", o critério é decorativo.</p>
+<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> O teste do estranho</h3>
+<p class="text-neutral-300 text-sm">Mostre seu critÃ©rio de stop para alguÃ©m sem envolvimento: ele saberia dizer, olhando os nÃºmeros friamente, se chegou a hora? Se precisa de "contexto", o critÃ©rio Ã© decorativo.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="inema-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-inema-check="modulo-3-2#q1">
-<p class="font-medium mb-4">Auto-verificação rápida (opcional): por que definir critérios ANTES de ver as opções?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Para poupar tempo na reunião</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Porque critérios feitos depois se ajustam para coroar a opção favorita</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Não importa — o importante é decidir algo</button>
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHÉ-check="modulo-3-2#q1">
+<p class="font-medium mb-4">Auto-verificaÃ§Ã£o rÃ¡pida (opcional): por que definir critÃ©rios ANTES de ver as opÃ§Ãµes?</p>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Para poupar tempo na reuniÃ£o</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Porque critÃ©rios feitos depois se ajustam para coroar a opÃ§Ã£o favorita</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">NÃ£o importa â€” o importante Ã© decidir algo</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Resumo do Módulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do MÃ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Régua antes da corrida</strong><span class="text-neutral-400"> — critérios e pesos fixados antes das opções entrarem na pista.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Ranking com memória</strong><span class="text-neutral-400"> — /rank, /score e matriz justificam cada posição e célula.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Pareto encurta a fila</strong><span class="text-neutral-400"> — opções dominadas saem antes de gastarem reunião.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Aposta com saída</strong><span class="text-neutral-400"> — upside, downside e kill criteria com número e data.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">RÃ©gua antes da corrida</strong><span class="text-neutral-400"> â€” critÃ©rios e pesos fixados antes das opÃ§Ãµes entrarem na pista.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Ranking com memÃ³ria</strong><span class="text-neutral-400"> â€” /rank, /score e matriz justificam cada posiÃ§Ã£o e cÃ©lula.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Pareto encurta a fila</strong><span class="text-neutral-400"> â€” opÃ§Ãµes dominadas saem antes de gastarem reuniÃ£o.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Aposta com saÃ­da</strong><span class="text-neutral-400"> â€” upside, downside e kill criteria com nÃºmero e data.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">Próximo Módulo:</h3>
-<p class="text-neutral-300">4.1 - Planejamento e arquitetura — transforme a decisão tomada em plano executável.</p>
+<h3 class="font-semibold text-purple-400 mb-2">PrÃ³ximo MÃ³dulo:</h3>
+<p class="text-neutral-300">4.1 - Planejamento e arquitetura â€” transforme a decisÃ£o tomada em plano executÃ¡vel.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Voltar para Trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha4/modulo-4-1.html">Próximo Módulo →</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para Trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha4/modulo-4-1.html">PrÃ³ximo MÃ³dulo â†’</a>
 </div>
 </div>
 </section>
-<div aria-label="Progresso da trilha 3" aria-valuemax="100" aria-valuemin="0" class="inema-meter max-w-md mb-4" data-inema-meter="trilha:3" role="progressbar">
+<div aria-label="Progresso da trilha 3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-4" data-ARCKHÉ-meter="trilha:3" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Trilha 3:</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-inema-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="inema-meter max-w-md mb-8" data-inema-meter="curso" role="progressbar">
+<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-8" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Curso:</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-inema-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Seção <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">8</span></p>
+<nav aria-label="Ãndice da pÃ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">8</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. /criteria + /weights</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. /rank</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. /score</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. /compare</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. /decide</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. /tradeoffmatrix</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-7">7. /pareto</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-8">8. /bet + /stop</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. /criteria + /weights</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. /rank</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. /score</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. /compare</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. /decide</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. /tradeoffmatrix</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-7">7. /pareto</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-8">8. /bet + /stop</a></li>
 </ul>
 </nav>
 </div>
@@ -593,13 +593,13 @@
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.INEMA && INEMA.registerCheck) {
-    INEMA.registerCheck('modulo-3-2#q1', {
+  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+    ARCKHÉ.registerCheck('modulo-3-2#q1', {
       answer: 1,
       explain: {
-        0: 'Economia de reunião é bônus, não o motivo central.',
-        1: 'Exato — critério posterior é suspeito por definição; a régua precisa existir antes da corrida.',
-        2: 'Decidir sem régua é sortear com passos extras.'
+        0: 'Economia de reuniÃ£o Ã© bÃ´nus, nÃ£o o motivo central.',
+        1: 'Exato â€” critÃ©rio posterior Ã© suspeito por definiÃ§Ã£o; a rÃ©gua precisa existir antes da corrida.',
+        2: 'Decidir sem rÃ©gua Ã© sortear com passos extras.'
       }
     });
   }
@@ -607,7 +607,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>🧭 INEMA Command Language · Curso interativo · 2026</p>
+<p>ðŸ§­ ARCKHÉ Command Language Â· Curso interativo Â· 2026</p>
 </div>
 </footer>
 <script>
@@ -647,7 +647,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>
