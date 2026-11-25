@@ -1,196 +1,196 @@
-# COURSE PLAN â€” ARCKHÉ Command Language (formato-curso-v2)
+# COURSE PLAN ê¢â¬â ARCKHê Command Language (formato-curso-v2)
 
-Fonte-de-verdade ESTRUTURAL deste curso. Qualquer pÃ¡gina gerada deve seguir este plano EXATAMENTE.
-ConteÃºdo didÃ¡tico vem de `ref/ARCKHÉ_Command_Language_DSL_v0.1.md` (ler antes de escrever qualquer mÃ³dulo).
-Design system: skill `/work/.dsh/skills/formato-curso-v2/` â€” ler SKILL.md + references/MASTER_COMPLETO.md +
+Fonte-de-verdade ESTRUTURAL deste curso. Qualquer pêÂ¡gina gerada deve seguir este plano EXATAMENTE.
+ConteêÂºdo didêÂ¡tico vem de `ref/ARCKHê_Command_Language_DSL_v0.1.md` (ler antes de escrever qualquer mêÂ³dulo).
+Design system: skill `/work/.dsh/skills/formato-curso-v2/` ê¢â¬â ler SKILL.md + references/MASTER_COMPLETO.md +
 references/CHECKLIST_REVISAO.md + references/SVG-FUTURISTA.md + references/LEARN-LAYER.md.
-PÃ¡gina canÃ´nica de referÃªncia (copiar padrÃµes de markup daqui): `index.html` (landing).
+PêÂ¡gina canêÂ´nica de referêÂªncia (copiar padrêÂµes de markup daqui): `index.html` (landing).
 
 ## Identidade
 
 | Campo | Valor |
 |---|---|
-| Nome do curso | ARCKHÉ Command Language |
-| Logo/nav | ðŸ§­ + "ARCKHÉ DSL" (link para `../../index.html` nos internos; `index.html` na landing) |
-| Emoji do curso | ðŸ§­ |
-| courseId (`<meta name="ARCKHÉ-course">`) | `ARCKHÉ-dsl` |
+| Nome do curso | ARCKHê Command Language |
+| Logo/nav | ê°Å¸Â§Â­ + "ARCKHê DSL" (link para `../../index.html` nos internos; `index.html` na landing) |
+| Emoji do curso | ê°Å¸Â§Â­ |
+| courseId (`<meta name="ARCKHê-course">`) | `ARCKHê-dsl` |
 | Idioma | pt-BR, tom direto/concreto, brasileiro, sem coachzinho |
 | Tagline | "Uma linguagem operacional de 100 comandos para pesquisar, verificar, decidir e executar com IA." |
 
 ## Raiz e arquivos
 
 ```
-curso-ARCKHÉ-dsl/               â† raiz (esta pasta)
-â”œâ”€â”€ index.html                 â† landing (pronta, usar como template)
-â”œâ”€â”€ COURSE_PLAN.md             â† este arquivo
-â”œâ”€â”€ ref/ARCKHÉ_Command_Language_DSL_v0.1.md   â† CONTEÃšDO-FONTE
-â”œâ”€â”€ assets/learn.css           â† camada v2 (referenciar por caminho relativo)
-â”œâ”€â”€ assets/learn.js            â† camada v2 (referenciar por caminho relativo)
-â””â”€â”€ curso/
-    â”œâ”€â”€ trilha1/index.html + modulo-1-1.html + modulo-1-2.html
-    â”œâ”€â”€ trilha2/â€¦ (2-1, 2-2)
-    â”œâ”€â”€ trilha3/â€¦ (3-1, 3-2)
-    â”œâ”€â”€ trilha4/â€¦ (4-1, 4-2)
-    â”œâ”€â”€ trilha5/â€¦ (5-1, 5-2)
-    â””â”€â”€ trilha6/â€¦ (6-1, 6-2)
+curso-ARCKHê-dsl/               ê¢â Â raiz (esta pasta)
+ê¢âÅê¢ââ¬ê¢ââ¬ index.html                 ê¢â Â landing (pronta, usar como template)
+ê¢âÅê¢ââ¬ê¢ââ¬ COURSE_PLAN.md             ê¢â Â este arquivo
+ê¢âÅê¢ââ¬ê¢ââ¬ ref/ARCKHê_Command_Language_DSL_v0.1.md   ê¢â Â CONTEêÅ¡DO-FONTE
+ê¢âÅê¢ââ¬ê¢ââ¬ assets/learn.css           ê¢â Â camada v2 (referenciar por caminho relativo)
+ê¢âÅê¢ââ¬ê¢ââ¬ assets/learn.js            ê¢â Â camada v2 (referenciar por caminho relativo)
+ê¢ââê¢ââ¬ê¢ââ¬ curso/
+    ê¢âÅê¢ââ¬ê¢ââ¬ trilha1/index.html + modulo-1-1.html + modulo-1-2.html
+    ê¢âÅê¢ââ¬ê¢ââ¬ trilha2/ê¢â¬Â¦ (2-1, 2-2)
+    ê¢âÅê¢ââ¬ê¢ââ¬ trilha3/ê¢â¬Â¦ (3-1, 3-2)
+    ê¢âÅê¢ââ¬ê¢ââ¬ trilha4/ê¢â¬Â¦ (4-1, 4-2)
+    ê¢âÅê¢ââ¬ê¢ââ¬ trilha5/ê¢â¬Â¦ (5-1, 5-2)
+    ê¢ââê¢ââ¬ê¢ââ¬ trilha6/ê¢â¬Â¦ (6-1, 6-2)
 ```
 
-Caminhos relativos OBRIGATÃ“RIOS:
+Caminhos relativos OBRIGATêâRIOS:
 - Em `index.html`: `assets/learn.css`, `assets/learn.js`, trilhas em `curso/trilhaN/index.html`.
-- Em `curso/trilhaN/*.html`: assets em `../../assets/â€¦`; landing em `../../index.html`; trilha irmÃ£ em `../trilhaM/index.html`.
+- Em `curso/trilhaN/*.html`: assets em `../../assets/ê¢â¬Â¦`; landing em `../../index.html`; trilha irmêÂ£ em `../trilhaM/index.html`.
 
-## Trilhas, cores e nÃ­veis
+## Trilhas, cores e nêÂ­veis
 
-| Trilha | Cor | Nome curto (nav) | Nome completo | NÃ­vel |
+| Trilha | Cor | Nome curto (nav) | Nome completo | NêÂ­vel |
 |---|---|---|---|---|
-| T1 | Emerald | Fundamentos | Fundamentos da Linguagem | BÃ¡sico |
-| T2 | Blue | Pesquisa | Pesquisa & AnÃ¡lise | IntermediÃ¡rio |
-| T3 | Purple | CrÃ­tica | CrÃ­tica & DecisÃ£o | IntermediÃ¡rio |
-| T4 | Amber | Plano | Plano & ExecuÃ§Ã£o | IntermediÃ¡rio |
-| T5 | Teal | NegÃ³cio | NegÃ³cio & IA aplicada | AvanÃ§ado |
-| T6 | Rose | Maestria | ComunicaÃ§Ã£o & Maestria | AvanÃ§ado |
+| T1 | Emerald | Fundamentos | Fundamentos da Linguagem | BêÂ¡sico |
+| T2 | Blue | Pesquisa | Pesquisa & AnêÂ¡lise | IntermediêÂ¡rio |
+| T3 | Purple | CrêÂ­tica | CrêÂ­tica & DecisêÂ£o | IntermediêÂ¡rio |
+| T4 | Amber | Plano | Plano & ExecuêÂ§êÂ£o | IntermediêÂ¡rio |
+| T5 | Teal | NegêÂ³cio | NegêÂ³cio & IA aplicada | AvanêÂ§ado |
+| T6 | Rose | Maestria | ComunicaêÂ§êÂ£o & Maestria | AvanêÂ§ado |
 
-Light-mode accent (Parte 2 do bloco CSS): emerald `#059669` rgba(5,150,105) Â· blue `#2563eb` rgba(37,99,235) Â·
-purple `#7c3aed` rgba(124,58,237) Â· amber texto `#92400e` + bg/border rgba(217,119,6) Â· teal `#0d9488` rgba(13,148,136) Â·
+Light-mode accent (Parte 2 do bloco CSS): emerald `#059669` rgba(5,150,105) êÂ· blue `#2563eb` rgba(37,99,235) êÂ·
+purple `#7c3aed` rgba(124,58,237) êÂ· amber texto `#92400e` + bg/border rgba(217,119,6) êÂ· teal `#0d9488` rgba(13,148,136) êÂ·
 rose `#9f1239` + bg/border rgba(225,29,72). Landing inclui TODAS as 6 (+ hover/group-hover).
 
-SVG paleta (stroke primÃ¡ria / forte / fill caixa): emerald `#34d399`/`#10b981`/`#0e2018` Â· blue `#60a5fa`/`#3b82f6`/`#0e1622` Â·
-purple `#c084fc`/`#a855f7`/`#1a1230` Â· amber `#fbbf24`/`#f59e0b`/`#1f1604` Â· teal `#2dd4bf`/`#14b8a6`/`#0c1f1c` Â·
-rose `#fb7185`/`#f43f5e`/`#2a0f16`. SecundÃ¡ria sempre ciano `#38bdf8` (fill `#0e1b26`). IDs de defs prefixados `mXY-`.
+SVG paleta (stroke primêÂ¡ria / forte / fill caixa): emerald `#34d399`/`#10b981`/`#0e2018` êÂ· blue `#60a5fa`/`#3b82f6`/`#0e1622` êÂ·
+purple `#c084fc`/`#a855f7`/`#1a1230` êÂ· amber `#fbbf24`/`#f59e0b`/`#1f1604` êÂ· teal `#2dd4bf`/`#14b8a6`/`#0c1f1c` êÂ·
+rose `#fb7185`/`#f43f5e`/`#2a0f16`. SecundêÂ¡ria sempre ciano `#38bdf8` (fill `#0e1b26`). IDs de defs prefixados `mXY-`.
 
-## MÃ³dulos e tÃ³picos (CONTAGENS FIXAS â€” manifesto depende delas)
+## MêÂ³dulos e têÂ³picos (CONTAGENS FIXAS ê¢â¬â manifesto depende delas)
 
-### Trilha 1 â€” Fundamentos (Emerald)
-**1.1 âŒ¨ï¸ A linguagem /ARCKHÉ** (~65 min, 7 tÃ³picos) `modulo-1-1.html`
-1. O que Ã© a ARCKHÉ Command Language Â· 2. A sintaxe-base: `/comando [parÃ¢metros]` Â· 3. As 10 regras da linguagem Â·
-4. ComposiÃ§Ã£o em linha (`/truth /gaps /rank`) Â· 5. Encadear com `/chain` e controlar ordem Â·
-6. `/mode` e `/preset`: modo global e macros Â· 7. Runtime: registro, confianÃ§a, aceitaÃ§Ã£o e fallback
+### Trilha 1 ê¢â¬â Fundamentos (Emerald)
+**1.1 ê¢ÅÂ¨ê¯Â¸Â A linguagem /ARCKHê** (~65 min, 7 têÂ³picos) `modulo-1-1.html`
+1. O que êÂ© a ARCKHê Command Language êÂ· 2. A sintaxe-base: `/comando [parêÂ¢metros]` êÂ· 3. As 10 regras da linguagem êÂ·
+4. ComposiêÂ§êÂ£o em linha (`/truth /gaps /rank`) êÂ· 5. Encadear com `/chain` e controlar ordem êÂ·
+6. `/mode` e `/preset`: modo global e macros êÂ· 7. Runtime: registro, confianêÂ§a, aceitaêÂ§êÂ£o e fallback
 
-**1.2 ðŸ” Verdade e verificaÃ§Ã£o** (~75 min, 8 tÃ³picos) `modulo-1-2.html`
-1. `/truth` â€” separe fato de inferÃªncia Â· 2. `/verify` â€” confirme a afirmaÃ§Ã£o Â· 3. `/evidence` â€” exija base probatÃ³ria Â·
-4. `/sources` â€” priorize fontes por autoridade Â· 5. `/factcheck` â€” audite alegaÃ§Ãµes uma a uma Â·
-6. `/confidence` â€” calibre a certeza Â· 7. `/uncertainty` + `/assumptions` â€” exponha o que nÃ£o sabe Â·
-8. `/provenance` + `/freshness` â€” rastreie origem e validade
+**1.2 ê°Å¸âÂ Verdade e verificaêÂ§êÂ£o** (~75 min, 8 têÂ³picos) `modulo-1-2.html`
+1. `/truth` ê¢â¬â separe fato de inferêÂªncia êÂ· 2. `/verify` ê¢â¬â confirme a afirmaêÂ§êÂ£o êÂ· 3. `/evidence` ê¢â¬â exija base probatêÂ³ria êÂ·
+4. `/sources` ê¢â¬â priorize fontes por autoridade êÂ· 5. `/factcheck` ê¢â¬â audite alegaêÂ§êÂµes uma a uma êÂ·
+6. `/confidence` ê¢â¬â calibre a certeza êÂ· 7. `/uncertainty` + `/assumptions` ê¢â¬â exponha o que nêÂ£o sabe êÂ·
+8. `/provenance` + `/freshness` ê¢â¬â rastreie origem e validade
 
-### Trilha 2 â€” Pesquisa & AnÃ¡lise (Blue)
-**2.1 ðŸ›°ï¸ Pesquisa e descoberta** (~75 min, 8 tÃ³picos) `modulo-2-1.html`
-1. `/research` â€” investigue de forma estruturada Â· 2. `/deepresearch` â€” vÃ¡ a fundo com triangulaÃ§Ã£o Â·
-3. `/scan` â€” varra amplo sem afundar Â· 4. `/discover` â€” encontre o nÃ£o Ã³bvio Â· 5. `/gaps` â€” descubra o que falta Â·
-6. `/trends` + `/signals` â€” separe modismo de mudanÃ§a Â· 7. `/future` â€” construa cenÃ¡rios plausÃ­veis Â·
-8. `/benchmark` + `/landscape` â€” mapeie referÃªncias e ecossistema
+### Trilha 2 ê¢â¬â Pesquisa & AnêÂ¡lise (Blue)
+**2.1 ê°Å¸âºÂ°ê¯Â¸Â Pesquisa e descoberta** (~75 min, 8 têÂ³picos) `modulo-2-1.html`
+1. `/research` ê¢â¬â investigue de forma estruturada êÂ· 2. `/deepresearch` ê¢â¬â vêÂ¡ a fundo com triangulaêÂ§êÂ£o êÂ·
+3. `/scan` ê¢â¬â varra amplo sem afundar êÂ· 4. `/discover` ê¢â¬â encontre o nêÂ£o êÂ³bvio êÂ· 5. `/gaps` ê¢â¬â descubra o que falta êÂ·
+6. `/trends` + `/signals` ê¢â¬â separe modismo de mudanêÂ§a êÂ· 7. `/future` ê¢â¬â construa cenêÂ¡rios plausêÂ­veis êÂ·
+8. `/benchmark` + `/landscape` ê¢â¬â mapeie referêÂªncias e ecossistema
 
-**2.2 ðŸ§ª AnÃ¡lise e sÃ­ntese** (~75 min, 8 tÃ³picos) `modulo-2-2.html`
-1. `/analyze` â€” decomponha o problema Â· 2. `/synthesize` â€” integre sem apagar divergÃªncias Â·
-3. `/model` â€” crie o modelo mental Â· 4. `/framework` â€” construa a estrutura analÃ­tica Â·
-5. `/causes` â€” distinga correlaÃ§Ã£o de causa Â· 6. `/secondorder` â€” veja os efeitos indiretos Â·
-7. `/tradeoffs` + `/constraints` â€” torne concessÃµes visÃ­veis Â· 8. `/leverage` + `/simplify` â€” alavanque e simplifique
+**2.2 ê°Å¸Â§Âª AnêÂ¡lise e sêÂ­ntese** (~75 min, 8 têÂ³picos) `modulo-2-2.html`
+1. `/analyze` ê¢â¬â decomponha o problema êÂ· 2. `/synthesize` ê¢â¬â integre sem apagar divergêÂªncias êÂ·
+3. `/model` ê¢â¬â crie o modelo mental êÂ· 4. `/framework` ê¢â¬â construa a estrutura analêÂ­tica êÂ·
+5. `/causes` ê¢â¬â distinga correlaêÂ§êÂ£o de causa êÂ· 6. `/secondorder` ê¢â¬â veja os efeitos indiretos êÂ·
+7. `/tradeoffs` + `/constraints` ê¢â¬â torne concessêÂµes visêÂ­veis êÂ· 8. `/leverage` + `/simplify` ê¢â¬â alavanque e simplifique
 
-### Trilha 3 â€” CrÃ­tica & DecisÃ£o (Purple)
-**3.1 ðŸ¥Š Red team e robustez** (~75 min, 8 tÃ³picos) `modulo-3-1.html`
-1. `/pushback` â€” conteste antes de recomendar Â· 2. `/challenge` â€” teste a tese Â· 3. `/redteam` â€” ataque como adversÃ¡rio Â·
-4. `/stress` + `/failure` â€” quebre o plano no teste Â· 5. `/premortem` â€” simule o fracasso Â·
-6. `/counterexample` â€” busque o contraexemplo Â· 7. `/bias` + `/blindspots` â€” audite vieses e pontos cegos Â·
-8. `/robust` â€” fortaleÃ§a sob incerteza
+### Trilha 3 ê¢â¬â CrêÂ­tica & DecisêÂ£o (Purple)
+**3.1 ê°Å¸Â¥Å  Red team e robustez** (~75 min, 8 têÂ³picos) `modulo-3-1.html`
+1. `/pushback` ê¢â¬â conteste antes de recomendar êÂ· 2. `/challenge` ê¢â¬â teste a tese êÂ· 3. `/redteam` ê¢â¬â ataque como adversêÂ¡rio êÂ·
+4. `/stress` + `/failure` ê¢â¬â quebre o plano no teste êÂ· 5. `/premortem` ê¢â¬â simule o fracasso êÂ·
+6. `/counterexample` ê¢â¬â busque o contraexemplo êÂ· 7. `/bias` + `/blindspots` ê¢â¬â audite vieses e pontos cegos êÂ·
+8. `/robust` ê¢â¬â fortaleêÂ§a sob incerteza
 
-**3.2 ðŸŽ¯ ComparaÃ§Ã£o e decisÃ£o** (~75 min, 8 tÃ³picos) `modulo-3-2.html`
-1. `/criteria` + `/weights` â€” defina como escolher Â· 2. `/rank` â€” ordene com justificativa Â·
-3. `/score` â€” pontue em escala explÃ­cita Â· 4. `/compare` â€” compare sem decidir cedo demais Â·
-5. `/decide` â€” decida com evidÃªncia e reversibilidade Â· 6. `/tradeoffmatrix` â€” cruze alternativas Ã— critÃ©rios Â·
-7. `/pareto` â€” ache a fronteira dominante Â· 8. `/bet` + `/stop` â€” aposte sob incerteza e saiba parar
+**3.2 ê°Å¸Å½Â¯ ComparaêÂ§êÂ£o e decisêÂ£o** (~75 min, 8 têÂ³picos) `modulo-3-2.html`
+1. `/criteria` + `/weights` ê¢â¬â defina como escolher êÂ· 2. `/rank` ê¢â¬â ordene com justificativa êÂ·
+3. `/score` ê¢â¬â pontue em escala explêÂ­cita êÂ· 4. `/compare` ê¢â¬â compare sem decidir cedo demais êÂ·
+5. `/decide` ê¢â¬â decida com evidêÂªncia e reversibilidade êÂ· 6. `/tradeoffmatrix` ê¢â¬â cruze alternativas êâ critêÂ©rios êÂ·
+7. `/pareto` ê¢â¬â ache a fronteira dominante êÂ· 8. `/bet` + `/stop` ê¢â¬â aposte sob incerteza e saiba parar
 
-### Trilha 4 â€” Plano & ExecuÃ§Ã£o (Amber)
-**4.1 ðŸ“ Planejamento e arquitetura** (~75 min, 8 tÃ³picos) `modulo-4-1.html`
-1. `/blueprint` â€” do objetivo ao plano executÃ¡vel Â· 2. `/roadmap` + `/milestones` â€” sequÃªncia verificÃ¡vel Â·
-3. `/dependencies` â€” mapeie prÃ©-requisitos Â· 4. `/resources` â€” estime pessoas, dados e orÃ§amento Â·
-5. `/architecture` â€” desenhe componentes e interfaces Â· 6. `/workflow` â€” processo em estados e fluxos Â·
-7. `/SOP` â€” procedimento padrÃ£o repetÃ­vel Â· 8. `/checklist` + `/sequence` â€” verifique e otimize a ordem
+### Trilha 4 ê¢â¬â Plano & ExecuêÂ§êÂ£o (Amber)
+**4.1 ê°Å¸âÂ Planejamento e arquitetura** (~75 min, 8 têÂ³picos) `modulo-4-1.html`
+1. `/blueprint` ê¢â¬â do objetivo ao plano executêÂ¡vel êÂ· 2. `/roadmap` + `/milestones` ê¢â¬â sequêÂªncia verificêÂ¡vel êÂ·
+3. `/dependencies` ê¢â¬â mapeie prêÂ©-requisitos êÂ· 4. `/resources` ê¢â¬â estime pessoas, dados e orêÂ§amento êÂ·
+5. `/architecture` ê¢â¬â desenhe componentes e interfaces êÂ· 6. `/workflow` ê¢â¬â processo em estados e fluxos êÂ·
+7. `/SOP` ê¢â¬â procedimento padrêÂ£o repetêÂ­vel êÂ· 8. `/checklist` + `/sequence` ê¢â¬â verifique e otimize a ordem
 
-**4.2 ðŸš€ ExecuÃ§Ã£o e operaÃ§Ãµes** (~75 min, 8 tÃ³picos) `modulo-4-2.html`
-1. `/execute` â€” converta plano em aÃ§Ã£o Â· 2. `/next` â€” a prÃ³xima melhor aÃ§Ã£o Â· 3. `/tasks` + `/owner` â€” decomponha e atribua Â·
-4. `/estimate` â€” estime sem falsa precisÃ£o Â· 5. `/priority` â€” priorize por impacto e risco Â·
-6. `/parallel` + `/automate` â€” paralelize e automatize Â· 7. `/monitor` â€” indicadores e limiares Â·
-8. `/review` â€” revise contra critÃ©rios e corrija
+**4.2 ê°Å¸Å¡â¬ ExecuêÂ§êÂ£o e operaêÂ§êÂµes** (~75 min, 8 têÂ³picos) `modulo-4-2.html`
+1. `/execute` ê¢â¬â converta plano em aêÂ§êÂ£o êÂ· 2. `/next` ê¢â¬â a prêÂ³xima melhor aêÂ§êÂ£o êÂ· 3. `/tasks` + `/owner` ê¢â¬â decomponha e atribua êÂ·
+4. `/estimate` ê¢â¬â estime sem falsa precisêÂ£o êÂ· 5. `/priority` ê¢â¬â priorize por impacto e risco êÂ·
+6. `/parallel` + `/automate` ê¢â¬â paralelize e automatize êÂ· 7. `/monitor` ê¢â¬â indicadores e limiares êÂ·
+8. `/review` ê¢â¬â revise contra critêÂ©rios e corrija
 
-### Trilha 5 â€” NegÃ³cio & IA aplicada (Teal)
-**5.1 ðŸ’¼ Produto, negÃ³cios e monetizaÃ§Ã£o** (~75 min, 8 tÃ³picos) `modulo-5-1.html`
-1. `/market` â€” analise mercado e dinÃ¢mica Â· 2. `/customer` â€” jobs, dores e desejos Â·
-3. `/segment` + `/position` â€” segmente e posicione Â· 4. `/offer` â€” construa a oferta Â·
-5. `/pricing` â€” preÃ§o e captura de valor Â· 6. `/monetize` â€” converta ativos em receita Â·
-7. `/businessmodel` + `/moat` â€” modele e defenda Â· 8. `/growth` â€” loops de crescimento
+### Trilha 5 ê¢â¬â NegêÂ³cio & IA aplicada (Teal)
+**5.1 ê°Å¸âÂ¼ Produto, negêÂ³cios e monetizaêÂ§êÂ£o** (~75 min, 8 têÂ³picos) `modulo-5-1.html`
+1. `/market` ê¢â¬â analise mercado e dinêÂ¢mica êÂ· 2. `/customer` ê¢â¬â jobs, dores e desejos êÂ·
+3. `/segment` + `/position` ê¢â¬â segmente e posicione êÂ· 4. `/offer` ê¢â¬â construa a oferta êÂ·
+5. `/pricing` ê¢â¬â preêÂ§o e captura de valor êÂ· 6. `/monetize` ê¢â¬â converta ativos em receita êÂ·
+7. `/businessmodel` + `/moat` ê¢â¬â modele e defenda êÂ· 8. `/growth` ê¢â¬â loops de crescimento
 
-**5.2 ðŸ¤– Prototipagem e agentes de IA** (~75 min, 8 tÃ³picos) `modulo-5-2.html`
-1. `/prototype` + `/MVP` â€” o mÃ­nimo testÃ¡vel Â· 2. `/spec` â€” especifique requisitos e limites Â·
-3. `/agent` â€” projete o agente completo Â· 4. `/prompt` + `/tools` â€” prompt robusto e ferramentas Â·
-5. `/memory` â€” memÃ³ria do sistema Â· 6. `/eval` â€” avalie antes de escalar Â·
-7. `/guardrails` â€” limites, fallback, escalonamento Â· 8. `/integrate` â€” integraÃ§Ãµes e sincronizaÃ§Ã£o
+**5.2 ê°Å¸Â¤â Prototipagem e agentes de IA** (~75 min, 8 têÂ³picos) `modulo-5-2.html`
+1. `/prototype` + `/MVP` ê¢â¬â o mêÂ­nimo testêÂ¡vel êÂ· 2. `/spec` ê¢â¬â especifique requisitos e limites êÂ·
+3. `/agent` ê¢â¬â projete o agente completo êÂ· 4. `/prompt` + `/tools` ê¢â¬â prompt robusto e ferramentas êÂ·
+5. `/memory` ê¢â¬â memêÂ³ria do sistema êÂ· 6. `/eval` ê¢â¬â avalie antes de escalar êÂ·
+7. `/guardrails` ê¢â¬â limites, fallback, escalonamento êÂ· 8. `/integrate` ê¢â¬â integraêÂ§êÂµes e sincronizaêÂ§êÂ£o
 
-### Trilha 6 â€” ComunicaÃ§Ã£o & Maestria (Rose)
-**6.1 ðŸ—£ï¸ ComunicaÃ§Ã£o e aprendizado** (~70 min, 8 tÃ³picos) `modulo-6-1.html`
-1. `/brief` â€” sÃ­ntese executiva em uma tela Â· 2. `/explain` â€” explique para o nÃ­vel certo Â·
-3. `/teach` â€” ensine progressivamente Â· 4. `/translate` + `/rewrite` â€” intenÃ§Ã£o preservada Â·
-5. `/format` â€” transforme formato, nÃ£o conteÃºdo Â· 6. `/audience` â€” adapte Ã  audiÃªncia Â·
-7. Pipeline `/brief â†’ /explain â†’ /audience` Â· 8. Oficina: um email em 4 formatos
+### Trilha 6 ê¢â¬â ComunicaêÂ§êÂ£o & Maestria (Rose)
+**6.1 ê°Å¸âÂ£ê¯Â¸Â ComunicaêÂ§êÂ£o e aprendizado** (~70 min, 8 têÂ³picos) `modulo-6-1.html`
+1. `/brief` ê¢â¬â sêÂ­ntese executiva em uma tela êÂ· 2. `/explain` ê¢â¬â explique para o nêÂ­vel certo êÂ·
+3. `/teach` ê¢â¬â ensine progressivamente êÂ· 4. `/translate` + `/rewrite` ê¢â¬â intenêÂ§êÂ£o preservada êÂ·
+5. `/format` ê¢â¬â transforme formato, nêÂ£o conteêÂºdo êÂ· 6. `/audience` ê¢â¬â adapte êÂ  audiêÂªncia êÂ·
+7. Pipeline `/brief ê¢â â /explain ê¢â â /audience` êÂ· 8. Oficina: um email em 4 formatos
 
-**6.2 ðŸŽ›ï¸ Meta-comandos e maestria** (~65 min, 7 tÃ³picos) `modulo-6-2.html`
-1. `/mode` â€” perfis globais de comportamento Â· 2. `/chain` â€” encadeamento com passagem de saÃ­da Â·
-3. `/preset` â€” pacotes oficiais de comandos Â· 4. As 5 receitas compostas do documento Â·
-5. Estrutura interna YAML de um comando Â· 6. PrecedÃªncia e resoluÃ§Ã£o de conflitos Â· 7. Roadmap v0.2
+**6.2 ê°Å¸Å½âºê¯Â¸Â Meta-comandos e maestria** (~65 min, 7 têÂ³picos) `modulo-6-2.html`
+1. `/mode` ê¢â¬â perfis globais de comportamento êÂ· 2. `/chain` ê¢â¬â encadeamento com passagem de saêÂ­da êÂ·
+3. `/preset` ê¢â¬â pacotes oficiais de comandos êÂ· 4. As 5 receitas compostas do documento êÂ·
+5. Estrutura interna YAML de um comando êÂ· 6. PrecedêÂªncia e resoluêÂ§êÂ£o de conflitos êÂ· 7. Roadmap v0.2
 
-**Totais: 6 trilhas Â· 12 mÃ³dulos Â· 94 tÃ³picos Â· ~14h**
+**Totais: 6 trilhas êÂ· 12 mêÂ³dulos êÂ· 94 têÂ³picos êÂ· ~14h**
 
-## MANIFESTO (idÃªntico em TODAS as pÃ¡ginas, no `<head>`)
+## MANIFESTO (idêÂªntico em TODAS as pêÂ¡ginas, no `<head>`)
 
 ```html
-<script type="application/json" data-ARCKHÉ-manifest>
-{"course":"ARCKHÉ-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script type="application/json" data-ARCKHê-manifest>
+{"course":"ARCKHê-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegêÂ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negêÂ³cios e monetizaêÂ§êÂ£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaêÂ§êÂ£o & Maestria","modules":[{"id":"6-1","title":"ComunicaêÂ§êÂ£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 ```
 
-## SubtÃ­tulos PUNCHY (Mapa da trilha + cards)
+## SubtêÂ­tulos PUNCHY (Mapa da trilha + cards)
 
-1.1 "Uma gramÃ¡tica, cem superpoderes" Â· 1.2 "Fato nunca misturado com palpite"
-2.1 "Do sinal fraco Ã  descoberta" Â· 2.2 "Dez entradas, uma visÃ£o coerente"
-3.1 "Ataque sua ideia primeiro" Â· 3.2 "Decidir Ã© comparar sob incerteza"
-4.1 "Objetivo vira plano executÃ¡vel" Â· 4.2 "Do plano Ã  rotina operante"
-5.1 "Dor real, oferta pagante" Â· 5.2 "Do protÃ³tipo ao agente avaliado"
-6.1 "Contexto certo, audiÃªncia certa" Â· 6.2 "Cadeias que pensam por vocÃª"
+1.1 "Uma gramêÂ¡tica, cem superpoderes" êÂ· 1.2 "Fato nunca misturado com palpite"
+2.1 "Do sinal fraco êÂ  descoberta" êÂ· 2.2 "Dez entradas, uma visêÂ£o coerente"
+3.1 "Ataque sua ideia primeiro" êÂ· 3.2 "Decidir êÂ© comparar sob incerteza"
+4.1 "Objetivo vira plano executêÂ¡vel" êÂ· 4.2 "Do plano êÂ  rotina operante"
+5.1 "Dor real, oferta pagante" êÂ· 5.2 "Do protêÂ³tipo ao agente avaliado"
+6.1 "Contexto certo, audiêÂªncia certa" êÂ· 6.2 "Cadeias que pensam por vocêÂª"
 
-## Contrato tÃ©cnico de toda pÃ¡gina (resumo â€” detalhes no MASTER)
+## Contrato têÂ©cnico de toda pêÂ¡gina (resumo ê¢â¬â detalhes no MASTER)
 
-1. `<html lang="pt-BR" class="dark">`; `<head>`: charset, viewport, title, `<meta name="ARCKHÉ-course" content="ARCKHÉ-dsl">`,
-   **anti-FOUC inline PRIMEIRO** (snippet da landing, trocar sÃ³ nada â€” Ã© idÃªntico em todas), Tailwind CDN + config,
+1. `<html lang="pt-BR" class="dark">`; `<head>`: charset, viewport, title, `<meta name="ARCKHê-course" content="ARCKHê-dsl">`,
+   **anti-FOUC inline PRIMEIRO** (snippet da landing, trocar sêÂ³ nada ê¢â¬â êÂ© idêÂªntico em todas), Tailwind CDN + config,
    Inter, **manifesto**, `<link rel="stylesheet"> learn.css relativo`, `<style>` com: CSS base + `.topic-explanation`,
-   bloco light-mode COMPLETO (Partes 1-4 + acento(s) da pÃ¡gina + `html:not(.dark) svg[role="img"]{filter:saturate(.82) brightness(.96)}`),
-   bordas suavizadas dark (`border-dark-600` E `divide-dark-600` â†’ `#374151`), `scroll-margin-top:88px` em alvos,
+   bloco light-mode COMPLETO (Partes 1-4 + acento(s) da pêÂ¡gina + `html:not(.dark) svg[role="img"]{filter:saturate(.82) brightness(.96)}`),
+   bordas suavizadas dark (`border-dark-600` E `divide-dark-600` ê¢â â `#374151`), `scroll-margin-top:88px` em alvos,
    keyframes `wf-pulse` sob `prefers-reduced-motion: no-preference`.
-2. Body: `<a class="skip" href="#conteudo">` (classe .skip no CSS), nav sticky completo (logo | ARCKHÉ AI sky - PRO amber/slate,
-   6 botÃµes de trilha com ativa colorida, mobile T1..T6, botÃ£o "Minha jornada" `data-ARCKHÉ-journey-open` + badge,
-   trigger de aparÃªncia `data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]"` + painel `[data-ARCKHÉ-appearance]`
-   (markup Â§3.7 do LEARN-LAYER), theme toggle sol/lua). `<main id="conteudo">`. Footer.
-3. Fim do body: JS-nÃºcleo v1 (toggleTopic, theme-toggle, openModal/closeModal quando houver modal),
-   depois `<script src="â€¦assets/learn.js"></script>`, depois `ARCKHÉ.init()`. NUNCA outra ordem.
-4. MÃ³dulos: cada seÃ§Ã£o `<section id="topico-N" data-ARCKHÉ-topic="modulo-X-Y#topico-N">` com cÃ­rculo GRANDE w-12,
-   tÃ­tulo h2 emoji, intro com parÃ¡grafos anotÃ¡veis (`data-ARCKHÉ-block="mXY-tN-pK"`), boxes variados,
-   glossÃ¡rio-inline "Novo aqui?" para TODO termo tÃ©cnico novo, botÃ£o marcar-lido (`data-ARCKHÉ-read-toggle aria-pressed`,
-   `justify-start`, spans `.ARCKHÉ-ico-todo/.ARCKHÉ-ico-done/.ARCKHÉ-label-todo/.ARCKHÉ-label-done`),
-   dÃºvida (`data-ARCKHÉ-doubt-toggle`) no header do tÃ³pico, wrapper externo `<article id="modulo-X-Y"
-   data-ARCKHÉ-module="X-Y" data-ARCKHÉ-track="N">`, medidores (`data-ARCKHÉ-meter="modulo:X-Y"` barra + `trilha:N` + `curso`
-   compactos), TOC sticky `data-ARCKHÉ-toc` + contador, â‰¥1 SVG futurista, â‰¥1 checagem leve (`data-ARCKHÉ-check` +
-   `ARCKHÉ.registerCheck`), resumo final com checklist âœ“ + prÃ³ximo mÃ³dulo + CTAs.
-5. Index de trilha: hero SVG, header gradiente + 4 stats, **Mapa da trilha** (grid Ã¢ncoras `#modulo-X-Y`,
-   `justify-between` X.Y+duraÃ§Ã£o, emoji+punchy, SEM cÃ­rculo extra), cartÃµes simples clicÃ¡veis (grid 2 cols `<a>` sem botÃµes),
-   h2 simples "ConteÃºdo detalhado", cards completos `id="modulo-X-Y"` com tÃ³picos expansÃ­veis
-   (`<button onclick="toggleTopic(this)" aria-expanded aria-controls>`, nÃºmero em cÃ­rculo, 3 seÃ§Ãµes obrigatÃ³rias,
-   painel com `id`), botÃµes `justify-start` ("Ver em Modal" + "Ver Completo"), modais iframe por mÃ³dulo
-   (`role=dialog`-like padrÃ£o v1 + ESC), medidor `trilha:N`, navegaÃ§Ã£o trilha anterior/prÃ³xima.
-6. Erros crÃ­ticos #1-#31: zero exceÃ§Ã£o. BotÃµes `justify-start`; nunca `â–¶`; 3 seÃ§Ãµes por tÃ³pico;
-   ARCKHÉ AI `text-sky-400` + PRO ao lado; tÃ­tulo de mÃ³dulo `text-2xl`; profundidade 500-800 linhas/mÃ³dulo com variedade
-   (â‰¥2 grids âœ“/âœ—, â‰¥1 timeline, â‰¥2 tip boxes, code box copy-run com objetivo+bloco+verificaÃ§Ã£o);
-   ambar nunca texto em superfÃ­cie clara; exemplos reais colÃ¡veis com `<isto vocÃª troca>` marcado.
+2. Body: `<a class="skip" href="#conteudo">` (classe .skip no CSS), nav sticky completo (logo | ARCKHê AI sky - PRO amber/slate,
+   6 botêÂµes de trilha com ativa colorida, mobile T1..T6, botêÂ£o "Minha jornada" `data-ARCKHê-journey-open` + badge,
+   trigger de aparêÂªncia `data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]"` + painel `[data-ARCKHê-appearance]`
+   (markup êÂ§3.7 do LEARN-LAYER), theme toggle sol/lua). `<main id="conteudo">`. Footer.
+3. Fim do body: JS-nêÂºcleo v1 (toggleTopic, theme-toggle, openModal/closeModal quando houver modal),
+   depois `<script src="ê¢â¬Â¦assets/learn.js"></script>`, depois `ARCKHê.init()`. NUNCA outra ordem.
+4. MêÂ³dulos: cada seêÂ§êÂ£o `<section id="topico-N" data-ARCKHê-topic="modulo-X-Y#topico-N">` com cêÂ­rculo GRANDE w-12,
+   têÂ­tulo h2 emoji, intro com parêÂ¡grafos anotêÂ¡veis (`data-ARCKHê-block="mXY-tN-pK"`), boxes variados,
+   glossêÂ¡rio-inline "Novo aqui?" para TODO termo têÂ©cnico novo, botêÂ£o marcar-lido (`data-ARCKHê-read-toggle aria-pressed`,
+   `justify-start`, spans `.ARCKHê-ico-todo/.ARCKHê-ico-done/.ARCKHê-label-todo/.ARCKHê-label-done`),
+   dêÂºvida (`data-ARCKHê-doubt-toggle`) no header do têÂ³pico, wrapper externo `<article id="modulo-X-Y"
+   data-ARCKHê-module="X-Y" data-ARCKHê-track="N">`, medidores (`data-ARCKHê-meter="modulo:X-Y"` barra + `trilha:N` + `curso`
+   compactos), TOC sticky `data-ARCKHê-toc` + contador, ê¢â°Â¥1 SVG futurista, ê¢â°Â¥1 checagem leve (`data-ARCKHê-check` +
+   `ARCKHê.registerCheck`), resumo final com checklist ê¢Åâ + prêÂ³ximo mêÂ³dulo + CTAs.
+5. Index de trilha: hero SVG, header gradiente + 4 stats, **Mapa da trilha** (grid êÂ¢ncoras `#modulo-X-Y`,
+   `justify-between` X.Y+duraêÂ§êÂ£o, emoji+punchy, SEM cêÂ­rculo extra), cartêÂµes simples clicêÂ¡veis (grid 2 cols `<a>` sem botêÂµes),
+   h2 simples "ConteêÂºdo detalhado", cards completos `id="modulo-X-Y"` com têÂ³picos expansêÂ­veis
+   (`<button onclick="toggleTopic(this)" aria-expanded aria-controls>`, nêÂºmero em cêÂ­rculo, 3 seêÂ§êÂµes obrigatêÂ³rias,
+   painel com `id`), botêÂµes `justify-start` ("Ver em Modal" + "Ver Completo"), modais iframe por mêÂ³dulo
+   (`role=dialog`-like padrêÂ£o v1 + ESC), medidor `trilha:N`, navegaêÂ§êÂ£o trilha anterior/prêÂ³xima.
+6. Erros crêÂ­ticos #1-#31: zero exceêÂ§êÂ£o. BotêÂµes `justify-start`; nunca `ê¢âÂ¶`; 3 seêÂ§êÂµes por têÂ³pico;
+   ARCKHê AI `text-sky-400` + PRO ao lado; têÂ­tulo de mêÂ³dulo `text-2xl`; profundidade 500-800 linhas/mêÂ³dulo com variedade
+   (ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ, ê¢â°Â¥1 timeline, ê¢â°Â¥2 tip boxes, code box copy-run com objetivo+bloco+verificaêÂ§êÂ£o);
+   ambar nunca texto em superfêÂ­cie clara; exemplos reais colêÂ¡veis com `<isto vocêÂª troca>` marcado.

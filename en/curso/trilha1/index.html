@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Track 1 â€” Language Fundamentals | ARCKHÉ Command Language</title>
-<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
+<title>Track 1 ê¢â¬â Language Fundamentals | ARCKHê Command Language</title>
+<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHÉ-manifest="" type="application/json">
-{"course":"ARCKHÉ-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHê-manifest="" type="application/json">
+{"course":"ARCKHê-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegêÂ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negêÂ³cios e monetizaêÂ§êÂ£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaêÂ§êÂ£o & Maestria","modules":[{"id":"6-1","title":"ComunicaêÂ§êÂ£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -128,25 +128,25 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ§­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
+<span class="text-2xl">ê°Å¸Â§Â­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Your course journey" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">My journey</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Your course journey" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">My journey</span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
 <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span>
@@ -172,23 +172,23 @@
 <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">TRACK 1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§­ Language Fundamentals</h1>
-<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-ARCKHÉ-block="t1-hero-p1">
-          The grammar behind the 100 commands: syntax, rules, chains, and presetsâ€”and the family
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â­ Language Fundamentals</h1>
+<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-ARCKHê-block="t1-hero-p1">
+          The grammar behind the 100 commands: syntax, rules, chains, and presetsê¢â¬âand the family
           of <strong class="text-emerald-400">truth and verification</strong> that separates fact from guesswork before any decision.
         </p>
-<p class="text-neutral-500 max-w-3xl">By the end of the track, youâ€™ll write compound commands with parameters and chain protocols with <code class="font-mono text-sm text-sky-400">/chain</code> and audits any claim against the source of truth.</p>
+<p class="text-neutral-500 max-w-3xl">By the end of the track, youê¢â¬â¢ll write compound commands with parameters and chain protocols with <code class="font-mono text-sm text-sky-400">/chain</code> and audits any claim against the source of truth.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">2</div><div class="text-xs text-neutral-400">Modules</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">15</div><div class="text-xs text-neutral-400">Topics</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~2h20</div><div class="text-xs text-neutral-400">Duration</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Basic</div><div class="text-xs text-neutral-400">Level</div></div>
 </div>
-<div aria-label="Track 1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="trilha:1" role="progressbar">
+<div aria-label="Track 1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter mt-6 max-w-md" data-ARCKHê-meter="trilha:1" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-emerald-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 15</span>
+<span class="text-emerald-400 font-bold w-12" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 of 15</span>
 </div>
 </div>
 </div>
@@ -227,13 +227,13 @@
 <g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="63"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="84">/research</text></g>
 <g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="104"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="125">/analyze</text></g>
 <g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="145"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="166">/rank</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="186"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="207">/decide â€¦</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="186"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="207">/decide ê¢â¬Â¦</text></g>
 </g>
 <g filter="url(#t1-glow)"><rect fill="#0e2018" height="68" rx="14" stroke="url(#t1-grad)" stroke-width="2" width="156" x="800" y="86"></rect></g>
 <text fill="#34d399" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="878" y="114">Execution</text>
 <text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="878" y="136">controlled + confidence</text>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">The languageâ€™s promise: turn vague intent into execution with a protocol, a record, and declared confidence.</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">The languageê¢â¬â¢s promise: turn vague intent into execution with a protocol, a record, and declared confidence.</p>
 </div>
 </div>
 <!-- MAPA DA TRILHA -->
@@ -245,7 +245,7 @@
 <span class="text-emerald-400 font-bold text-sm">1.1</span>
 <span class="text-xs text-neutral-500">~65 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">âŒ¨ï¸ The /ARCKHÉ language</h3>
+<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ê¢ÅÂ¨ê¯Â¸Â The /ARCKHê language</h3>
 <p class="text-xs text-neutral-400">One grammar, a hundred superpowers</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-2">
@@ -253,141 +253,141 @@
 <span class="text-emerald-400 font-bold text-sm">1.2</span>
 <span class="text-xs text-neutral-500">~75 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ðŸ” Truth and verification</h3>
+<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ê°Å¸âÂ Truth and verification</h3>
 <p class="text-xs text-neutral-400">Facts never mixed with hunches</p>
 </a>
 </div>
 </section>
-<!-- CARTÃ•ES SIMPLES -->
+<!-- CARTêâ¢ES SIMPLES -->
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-6 transition-all" href="modulo-1-1.html">
 <div class="flex items-center justify-between mb-2">
 <span class="text-emerald-400 font-bold">1.1</span>
-<span class="text-xs text-neutral-500">~65 min Â· 7 topics</span>
+<span class="text-xs text-neutral-500">~65 min êÂ· 7 topics</span>
 </div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">âŒ¨ï¸ The /ARCKHÉ language</h3>
+<h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ê¢ÅÂ¨ê¯Â¸Â The /ARCKHê language</h3>
 <p class="text-sm text-neutral-400">Syntax, the 10 rules, composition, chains, presets, and the runtime contract.</p>
 </a>
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-6 transition-all" href="modulo-1-2.html">
 <div class="flex items-center justify-between mb-2">
 <span class="text-emerald-400 font-bold">1.2</span>
-<span class="text-xs text-neutral-500">~75 min Â· 8 topics</span>
+<span class="text-xs text-neutral-500">~75 min êÂ· 8 topics</span>
 </div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ðŸ” Truth and verification</h3>
+<h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ê°Å¸âÂ Truth and verification</h3>
 <p class="text-sm text-neutral-400">From /truth to /freshness: the 10 commands that underpin everything AI claims.</p>
 </a>
 </div>
 </section>
-<!-- CONTEÃšDO DETALHADO -->
+<!-- CONTEêÅ¡DO DETALHADO -->
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
 <h2 class="text-2xl font-bold mb-6">Detailed content</h2>
 <!-- MODULO 1.1 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1" id="modulo-1-1">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="1-1" data-ARCKHê-track="1" id="modulo-1-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2">
 <span class="text-emerald-400 font-bold">1.1</span>
 <span class="text-xs text-neutral-500">~65 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">âŒ¨ï¸ The /ARCKHÉ language</h3>
+<h3 class="text-2xl font-bold mb-2">ê¢ÅÂ¨ê¯Â¸Â The /ARCKHê language</h3>
 <p class="text-neutral-400 text-sm">From the first slash to the full runtime: how a command declares work, receives parameters, and combines into chains.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="painel-1-1-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ§ </span>
-<div><span class="font-medium">What is ARCKHÉ Command Language</span><span class="text-neutral-500 text-sm ml-2">- operational language, not secret code</span></div>
+<span class="text-lg">ê°Å¸Â§Â </span>
+<div><span class="font-medium">What is ARCKHê Command Language</span><span class="text-neutral-500 text-sm ml-2">- operational language, not secret code</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-1-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">A short DSL for controlling how models and agents research, verify, decide, and execute. Each command carries a work protocol.</p></div>
 <div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Without a language, you reuse scattered prompts. With one, the same request produces standardized, verifiable output.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">DSL Â· declarative command Â· protocol Â· reproducibility.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">DSL êÂ· declarative command êÂ· protocol êÂ· reproducibility.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-1-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">âŒ¨ï¸</span>
+<span class="text-lg">ê¢ÅÂ¨ê¯Â¸Â</span>
 <div><span class="font-medium">The base syntax</span><span class="text-neutral-500 text-sm ml-2">- /command [optional parameters]</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-1-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Slash + short name, with optional parameters in key=value format: /rank criteria=impact,cost,risk.</p></div>
-<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Syntax is the only mechanism you need to memorizeâ€”everything else is command vocabulary.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">prefix / Â· key=value parameter Â· space-separated composition.</p></div>
+<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Syntax is the only mechanism you need to memorizeê¢â¬âeverything else is command vocabulary.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">prefix / êÂ· key=value parameter êÂ· space-separated composition.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-1-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ“œ</span>
+<span class="text-lg">ê°Å¸âÅ</span>
 <div><span class="font-medium">The 10 language rules</span><span class="text-neutral-500 text-sm ml-2">- order, conflict, precedence</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-1-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">The official rules: commands are declarative instructions; order matters in an explicit chain; in a conflict, the more specific rule takes precedence, then the more recent one.</p></div>
-<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Itâ€™s what prevents unpredictable behavior when two requests collide.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">declarativeness Â· specific &gt; recent precedence Â· runtime records everything.</p></div>
+<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Itê¢â¬â¢s what prevents unpredictable behavior when two requests collide.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">declarativeness êÂ· specific &gt; recent precedence êÂ· runtime records everything.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-1-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”—</span>
+<span class="text-lg">ê°Å¸ââ</span>
 <div><span class="font-medium">Inline composition</span><span class="text-neutral-500 text-sm ml-2">- /truth /gaps /pushback /rank</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-1-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Several commands on the same line form a bundle of instructions executed together.</p></div>
 <div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">The composition covers 80% of daily use without needing an explicit /chain.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">instruction package Â· synergy between families Â· parsimony.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">instruction package êÂ· synergy between families êÂ· parsimony.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-1-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">â›“ï¸</span>
+<span class="text-lg">ê¢âºâê¯Â¸Â</span>
 <div><span class="font-medium">Chain with /chain</span><span class="text-neutral-500 text-sm ml-2">- explicit sequence, output becomes input</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-1-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">/chain(/research -&gt; /truth -&gt; /rank -&gt; /decide) sets the order and passes the relevant output from one command to the next.</p></div>
-<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Chains produce repeatable workflowsâ€”the foundation for the presets in module 6.2.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">explicit order Â· output handoff Â· pipeline.</p></div>
+<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Chains produce repeatable workflowsê¢â¬âthe foundation for the presets in module 6.2.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">explicit order êÂ· output handoff êÂ· pipeline.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-1-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸŽ›ï¸</span>
+<span class="text-lg">ê°Å¸Å½âºê¯Â¸Â</span>
 <div><span class="font-medium">/mode and /preset</span><span class="text-neutral-500 text-sm ml-2">- global mode and macros</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-1-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">/mode activates a persistent behavior profile (conservative, exploratory, executive). /preset expands a short name into a predefined chain.</p></div>
-<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Theyâ€™re the highest-level controls: they change the â€œhowâ€ of everything that follows.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">global profile Â· macro expansion Â· consistency across sessions.</p></div>
+<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Theyê¢â¬â¢re the highest-level controls: they change the ê¢â¬Åhowê¢â¬Â of everything that follows.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">global profile êÂ· macro expansion êÂ· consistency across sessions.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-1-7" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span>
-<span class="text-lg">ðŸ§¾</span>
+<span class="text-lg">ê°Å¸Â§Â¾</span>
 <div><span class="font-medium">Runtime: logging, acceptance, fallback</span><span class="text-neutral-500 text-sm ml-2">- the execution contract</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-1-7">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Every command can have acceptance criteria and a fallback; the runtime logs inputs, outputs, tools used, confidence, and failures.</p></div>
-<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Itâ€™s what makes the language auditable â€” you know what ran, how confident it was, and what to do when it fails.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">operational log Â· stated confidence Â· safe fallback.</p></div>
+<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Itê¢â¬â¢s what makes the language auditable ê¢â¬â you know what ran, how confident it was, and what to do when it fails.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">operational log êÂ· stated confidence êÂ· safe fallback.</p></div>
 </div>
 </div>
 </div>
@@ -398,110 +398,110 @@
 </div>
 </div>
 <!-- MODULO 1.2 -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1" id="modulo-1-2">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="1-2" data-ARCKHê-track="1" id="modulo-1-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2">
 <span class="text-emerald-400 font-bold">1.2</span>
 <span class="text-xs text-neutral-500">~75 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ” Truth and verification</h3>
-<p class="text-neutral-400 text-sm">The 10 commands in family 01: from /truth to /freshness â€” the antidote to hallucinations and false certainty.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸âÂ Truth and verification</h3>
+<p class="text-neutral-400 text-sm">The 10 commands in family 01: from /truth to /freshness ê¢â¬â the antidote to hallucinations and false certainty.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="painel-1-2-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ’Ž</span>
+<span class="text-lg">ê°Å¸âÅ½</span>
 <div><span class="font-medium">/truth</span><span class="text-neutral-500 text-sm ml-2">- fact, inference, hypothesis, unknown</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-2-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Separates verified facts, inferences, hypotheses, and unknowns; reports confidence levels.</p></div>
-<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Itâ€™s the languageâ€™s most commonly used command â€” the basic hygiene for any response.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">fact vs. inference Â· verified assumption Â· stated confidence.</p></div>
+<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Itê¢â¬â¢s the languageê¢â¬â¢s most commonly used command ê¢â¬â the basic hygiene for any response.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">fact vs. inference êÂ· verified assumption êÂ· stated confidence.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-2-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">âœ…</span>
+<span class="text-lg">ê¢Åâ¦</span>
 <div><span class="font-medium">/verify and /evidence</span><span class="text-neutral-500 text-sm ml-2">- verify claims and require proof</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-2-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">/verify looks for enough evidence to confirm, correct, or reject a specific claim; /evidence shows which proof supports each conclusion.</p></div>
 <div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Turn "trust me" into "check for yourself".</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">target claim Â· evidentiary basis Â· data gap.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">target claim êÂ· evidentiary basis êÂ· data gap.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-2-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ“š</span>
+<span class="text-lg">ê°Å¸âÅ¡</span>
 <div><span class="font-medium">/sources</span><span class="text-neutral-500 text-sm ml-2">- authority, recency, independence</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-2-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Organizes sources by authority, recency, proximity to the facts, and independence.</p></div>
 <div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Three independent sources are worth more than ten citing the same origin.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">source hierarchy Â· dependency between citations.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">source hierarchy êÂ· dependency between citations.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-2-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”Ž</span>
+<span class="text-lg">ê°Å¸âÅ½</span>
 <div><span class="font-medium">/factcheck</span><span class="text-neutral-500 text-sm ml-2">- confirmed, false, and opinion-based claims</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-2-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Breaks content into verifiable claims and classifies each as confirmed, inaccurate, false, inconclusive, or opinion.</p></div>
-<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Itâ€™s the standard audit before publishing or making a decision based on a text.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">verifiable claim Â· verdict taxonomy.</p></div>
+<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Itê¢â¬â¢s the standard audit before publishing or making a decision based on a text.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">verifiable claim êÂ· verdict taxonomy.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-2-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸŽšï¸</span>
+<span class="text-lg">ê°Å¸Å½Å¡ê¯Â¸Â</span>
 <div><span class="font-medium">/confidence</span><span class="text-neutral-500 text-sm ml-2">- calibrate certainty and know what would change it</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-2-5">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Assigns a confidence level to conclusions and explains which factors would increase or decrease that confidence.</p></div>
 <div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Good decisions use calibrated confidence, not a confident tone.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">calibration Â· conclusion sensitivity.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">calibration êÂ· conclusion sensitivity.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-2-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸŒ«ï¸</span>
+<span class="text-lg">ê°Å¸ÅÂ«ê¯Â¸Â</span>
 <div><span class="font-medium">/uncertainty and /assumptions</span><span class="text-neutral-500 text-sm ml-2">- explicit uncertainties and assumptions</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-2-6">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">/uncertainty surfaces missing data and plausible interpretations; /assumptions lists premises marked as verified, reasonable, or weak.</p></div>
 <div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">An unstated weak assumption is the #1 cause of polished but incorrect analysis.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">uncertainty inventory Â· assumption status.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">uncertainty inventory êÂ· assumption status.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-1-2-7" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span>
-<span class="text-lg">ðŸ§¬</span>
+<span class="text-lg">ê°Å¸Â§Â¬</span>
 <div><span class="font-medium">/provenance</span><span class="text-neutral-500 text-sm ml-2">- source for each critical piece of information</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-2-7">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">Show where each critical piece of information came from: primary data, secondary data, inference, or user-provided.</p></div>
-<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Distinguishes â€œI measured itâ€ from â€œsomeone told meâ€â€”and that changes how much weight the evidence carries.</p></div>
+<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Distinguishes ê¢â¬ÅI measured itê¢â¬Â from ê¢â¬Åsomeone told meê¢â¬Âê¢â¬âand that changes how much weight the evidence carries.</p></div>
 <div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">chain of custody for information.</p></div>
 </div>
 </div>
@@ -509,14 +509,14 @@
 <div class="topic-item">
 <button aria-controls="painel-1-2-8" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span>
-<span class="text-lg">â³</span>
+<span class="text-lg">ê¢ÂÂ³</span>
 <div><span class="font-medium">/freshness and the audit workflow</span><span class="text-neutral-500 text-sm ml-2">- temporal validity + guided practice</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-1-2-8">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
 <div><span class="text-emerald-400 font-semibold">What it is:</span><p class="text-neutral-300 text-sm">/freshness identifies what may have changed and requires an update before using time-sensitive data. It closes the module with the complete audit workflow.</p></div>
-<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Presenting an outdated statistic as current is the easiest mistake to makeâ€”and to catch with the right command.</p></div>
-<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">time validity Â· update trigger Â· layered auditing.</p></div>
+<div><span class="text-emerald-400 font-semibold">Why learn:</span><p class="text-neutral-300 text-sm">Presenting an outdated statistic as current is the easiest mistake to makeê¢â¬âand to catch with the right command.</p></div>
+<div><span class="text-emerald-400 font-semibold">Key concepts:</span><p class="text-neutral-300 text-sm">time validity êÂ· update trigger êÂ· layered auditing.</p></div>
 </div>
 </div>
 </div>
@@ -528,8 +528,8 @@
 </div>
 <!-- NAVEGACAO ENTRE TRILHAS -->
 <div class="flex flex-col sm:flex-row gap-4 mt-12 mb-8">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../../index.html">â† Back to the beginning</a>
-<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="../trilha2/index.html">Next Track: Research &amp; Analysis â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../../index.html">ê¢â Â Back to the beginning</a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="../trilha2/index.html">Next Track: Research &amp; Analysis ê¢â â</a>
 </div>
 </section>
 </main>
@@ -537,8 +537,8 @@
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-1-1" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.1</span><span class="font-semibold">The /ARCKHÉ language</span></div>
-<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.1</span><span class="font-semibold">The /ARCKHê language</span></div>
+<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
 <iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-1.html" title="Module 1.1"></iframe>
 </div>
@@ -547,14 +547,14 @@
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.2</span><span class="font-semibold">Truth and verification</span></div>
-<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
 <iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-2.html" title="Module 1.2"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ðŸ§­ ARCKHÉ Command Language â€” Track 1 Â· Fundamentals Â· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHê Command Language ê¢â¬â Track 1 êÂ· Fundamentals êÂ· 2026</p>
 </div>
 </footer>
 <script>
@@ -598,7 +598,7 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

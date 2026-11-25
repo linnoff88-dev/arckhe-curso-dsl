@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>MÃ³dulo 2.1 â€” Pesquisa e descoberta | ARCKHÉ Command Language</title>
-<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
+<title>MêÂ³dulo 2.1 ê¢â¬â Pesquisa e descoberta | ARCKHê Command Language</title>
+<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHÉ-manifest="" type="application/json">
-{"course":"ARCKHÉ-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHê-manifest="" type="application/json">
+{"course":"ARCKHê-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegêÂ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negêÂ³cios e monetizaêÂ§êÂ£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaêÂ§êÂ£o & Maestria","modules":[{"id":"6-1","title":"ComunicaêÂ§êÂ£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -161,31 +161,31 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ§­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
+<span class="text-2xl">ê°Å¸Â§Â­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Sua jornada no curso" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">Minha jornada</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Sua jornada no curso" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Minha jornada</span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Pesquisa</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrÃ­tica</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrêÂ­tica</span></a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha4/index.html">Plano</a>
-<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">NegÃ³cio</a>
+<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">NegêÂ³cio</a>
 <a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">Maestria</a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -198,28 +198,28 @@
 <main id="conteudo">
 <nav aria-label="Breadcrumb" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-blue-400" href="../../index.html">InÃ­cio</a><span>/</span>
+<a class="hover:text-blue-400" href="../../index.html">InêÂ­cio</a><span>/</span>
 <a class="hover:text-blue-400" href="index.html">Trilha 2</a><span>/</span>
-<span class="text-blue-400">MÃ³dulo 2.1</span>
+<span class="text-blue-400">MêÂ³dulo 2.1</span>
 </div>
 </nav>
-<article data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" id="modulo-2-1">
+<article data-ARCKHê-module="2-1" data-ARCKHê-track="2" id="modulo-2-1">
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULO 2.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ›°ï¸ Pesquisa e descoberta</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHÉ-block="m2-1-head">Os comandos da famÃ­lia 02: investigaÃ§Ã£o estruturada, varredura ampla, descoberta do nÃ£o Ã³bvio e leitura correta de tendÃªncias e sinais fracos.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âºÂ°ê¯Â¸Â Pesquisa e descoberta</h1>
+<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHê-block="m2-1-head">Os comandos da famêÂ­lia 02: investigaêÂ§êÂ£o estruturada, varredura ampla, descoberta do nêÂ£o êÂ³bvio e leitura correta de tendêÂªncias e sinais fracos.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">8</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">8</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">75</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">IntermediÃ¡rio</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrÃ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">IntermediêÂ¡rio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do mÃ³dulo 2.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="modulo:2-1" role="progressbar">
+<div aria-label="Progresso do mêÂ³dulo 2.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter mt-6 max-w-md" data-ARCKHê-meter="modulo:2-1" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-blue-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 de 8</span>
+<span class="text-blue-400 font-bold w-12" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 de 8</span>
 </div>
 </div>
 </div>
@@ -228,54 +228,54 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /research -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-1#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ”¬ /research â€” investigue de forma estruturada</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ¬ /research ê¢â¬â investigue de forma estruturada</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p1">O protocolo de <code class="font-mono text-sm text-sky-400">/research</code>: define perguntas, coleta evidÃªncias, sintetiza achados e encerra com lacunas e prÃ³ximos passos. A diferenÃ§a para "pesquisar na internet" Ã© o contrato de encerramento â€” a resposta sÃ³ termina quando declara o que ficou faltando.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m2-1-t1-p1">O protocolo de <code class="font-mono text-sm text-sky-400">/research</code>: define perguntas, coleta evidêÂªncias, sintetiza achados e encerra com lacunas e prêÂ³ximos passos. A diferenêÂ§a para "pesquisar na internet" êÂ© o contrato de encerramento ê¢â¬â a resposta sêÂ³ termina quando declara o que ficou faltando.</p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“‹</span> As quatro entregas obrigatÃ³rias</h3>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸ââ¹</span> As quatro entregas obrigatêÂ³rias</h3>
 <ol class="space-y-2 text-neutral-300 text-sm list-decimal list-inside">
-<li>Perguntas de pesquisa explÃ­citas (nÃ£o um tema vago)</li>
-<li>EvidÃªncias coletadas com origem identificada</li>
-<li>SÃ­ntese dos achados â€” nÃ£o uma colagem de trechos</li>
-<li>Lacunas + prÃ³ximos passos concretos</li>
+<li>Perguntas de pesquisa explêÂ­citas (nêÂ£o um tema vago)</li>
+<li>EvidêÂªncias coletadas com origem identificada</li>
+<li>SêÂ­ntese dos achados ê¢â¬â nêÂ£o uma colagem de trechos</li>
+<li>Lacunas + prêÂ³ximos passos concretos</li>
 </ol>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-<p class="text-neutral-300 text-sm">Se a resposta nÃ£o termina com lacunas, rode de novo com "/research â€¦ declare lacunas". O comando sem a cobranÃ§a do contrato tende a fingir completude.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+<p class="text-neutral-300 text-sm">Se a resposta nêÂ£o termina com lacunas, rode de novo com "/research ê¢â¬Â¦ declare lacunas". O comando sem a cobranêÂ§a do contrato tende a fingir completude.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/research sobre <tema>; perguntas-chave primeiro, depois evidÃªncias, sÃ­ntese e lacunas</tema></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> quatro blocos na ordem do contrato â€” e nenhuma pergunta-chave respondida com evasiva.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/research sobre <tema>; perguntas-chave primeiro, depois evidêÂªncias, sêÂ­ntese e lacunas</tema></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> quatro blocos na ordem do contrato ê¢â¬â e nenhuma pergunta-chave respondida com evasiva.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /deepresearch -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-1#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸ•³ï¸ /deepresearch â€” vÃ¡ a fundo com triangulaÃ§Ã£o</h2>
+<h2 class="text-2xl font-bold">ê°Å¸â¢Â³ê¯Â¸Â /deepresearch ê¢â¬â vêÂ¡ a fundo com triangulaêÂ§êÂ£o</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p1">Amplia fontes, <strong class="text-blue-400">triangula evidÃªncias</strong>, compara interpretaÃ§Ãµes e documenta conflitos relevantes entre elas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m2-1-t2-p1">Amplia fontes, <strong class="text-blue-400">triangula evidêÂªncias</strong>, compara interpretaêÂ§êÂµes e documenta conflitos relevantes entre elas.</p>
 <div class="bg-dark-700/40 border-l-4 border-blue-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-blue-400">Novo aqui?</strong> <strong>TriangulaÃ§Ã£o</strong> Ã© confirmar o mesmo achado por caminhos independentes (fonte primÃ¡ria + dado prÃ³prio + especialista). Se trÃªs fontes citam o mesmo relatÃ³rio original, nÃ£o sÃ£o trÃªs provas â€” Ã© uma.</p>
+<p class="text-sm text-neutral-300"><strong class="text-blue-400">Novo aqui?</strong> <strong>TriangulaêÂ§êÂ£o</strong> êÂ© confirmar o mesmo achado por caminhos independentes (fonte primêÂ¡ria + dado prêÂ³prio + especialista). Se trêÂªs fontes citam o mesmo relatêÂ³rio original, nêÂ£o sêÂ£o trêÂªs provas ê¢â¬â êÂ© uma.</p>
 </div>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Escada de profundidade de pesquisa: no primeiro degrau o scan cobre muita largura com pouca profundidade, no segundo o research equilibra, e no terceiro o deepresearch desce fundo em pouca largura, com a caixa do deepresearch em destaque brilhante" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
@@ -285,324 +285,324 @@
 <marker id="m21-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker>
 </defs>
 <line stroke="#475569" stroke-width="2" x1="60" x2="950" y1="200" y2="200"></line>
-<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="228">largura da cobertura â†’</text>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="228">largura da cobertura ê¢â â</text>
 <g transform="rotate(-90 60 130)">
-<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="60" y="120">profundidade â†’</text>
+<text fill="#94a3b8" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="60" y="120">profundidade ê¢â â</text>
 </g>
 <rect fill="#0e1622" height="40" rx="10" stroke="#60a5fa" stroke-width="2" width="220" x="90" y="160"></rect>
-<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="200" y="185">/scan Â· largo e raso</text>
+<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="200" y="185">/scan êÂ· largo e raso</text>
 <rect fill="#0e1622" height="90" rx="10" stroke="#60a5fa" stroke-width="2" width="220" x="360" y="110"></rect>
-<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="470" y="148">/research Â· equilÃ­brio</text>
+<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="470" y="148">/research êÂ· equilêÂ­brio</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="470" y="172">contrato de lacunas</text>
 <g filter="url(#m21-glow)"><rect fill="#0e1622" height="155" rx="10" stroke="url(#m21-grad)" stroke-width="2" width="230" x="640" y="45"></rect></g>
-<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="755" y="105">/deepresearch Â· fundo</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="755" y="128">triangulaÃ§Ã£o independente</text>
+<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="755" y="105">/deepresearch êÂ· fundo</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="755" y="128">triangulaêÂ§êÂ£o independente</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="755" y="150">conflitos documentados</text>
 <path d="M310,180 L358,155" fill="none" marker-end="url(#m21-ah)" opacity="0.6" stroke="#60a5fa" stroke-width="1.8"></path>
 <path d="M580,140 L638,122" fill="none" marker-end="url(#m21-ah)" opacity="0.6" stroke="#60a5fa" stroke-width="1.8"></path>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">Profundidade Ã— largura: cada degrau custa tempo â€” suba sÃ³ onde o valor justifica.</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">Profundidade êâ largura: cada degrau custa tempo ê¢â¬â suba sêÂ³ onde o valor justifica.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> Custo real</h3>
-<p class="text-neutral-300 text-sm">Deepresearch Ã© o comando mais caro da famÃ­lia. Use-o depois de /scan ter apontado ONDE vale afundar â€” nunca como primeira reaÃ§Ã£o a qualquer dÃºvida.</p>
+<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Custo real</h3>
+<p class="text-neutral-300 text-sm">Deepresearch êÂ© o comando mais caro da famêÂ­lia. Use-o depois de /scan ter apontado ONDE vale afundar ê¢â¬â nunca como primeira reaêÂ§êÂ£o a qualquer dêÂºvida.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/deepresearch sobre <tema caro="" decidir="" para="">; triangule fontes e documente conflitos entre interpretaÃ§Ãµes</tema></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada achado central aparece sustentado por pelo menos duas fontes independentes; divergÃªncias ficam visÃ­veis, nÃ£o dissolvidas.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/deepresearch sobre <tema caro="" decidir="" para="">; triangule fontes e documente conflitos entre interpretaêÂ§êÂµes</tema></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada achado central aparece sustentado por pelo menos duas fontes independentes; divergêÂªncias ficam visêÂ­veis, nêÂ£o dissolvidas.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /scan -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-1#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ“¡ /scan â€” varra amplo sem afundar</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ¡ /scan ê¢â¬â varra amplo sem afundar</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t3-p1">Busca sinais, atores, soluÃ§Ãµes, movimentos e temas emergentes <strong class="text-blue-400">sem aprofundar prematuramente</strong>. Ã‰ o mapa rÃ¡pido antes da expediÃ§Ã£o.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t3-p1">Busca sinais, atores, soluêÂ§êÂµes, movimentos e temas emergentes <strong class="text-blue-400">sem aprofundar prematuramente</strong>. êâ° o mapa rêÂ¡pido antes da expediêÂ§êÂ£o.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Liste atores e movimentos</h4><p class="text-sm text-neutral-400">Quem existe, quem se move, o que mudou recentemente â€” sem julgar ainda.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Liste atores e movimentos</h4><p class="text-sm text-neutral-400">Quem existe, quem se move, o que mudou recentemente ê¢â¬â sem julgar ainda.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Marque candidatos a afundo</h4><p class="text-sm text-neutral-400">O output natural do scan Ã© uma shortlist priorizada para /research ou /deepresearch.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Marque candidatos a afundo</h4><p class="text-sm text-neutral-400">O output natural do scan êÂ© uma shortlist priorizada para /research ou /deepresearch.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Resista ao afundo precoce</h4><p class="text-sm text-neutral-400">Se vocÃª jÃ¡ estÃ¡ lendo PDFs de 80 pÃ¡ginas no scan, saiu do comando â€” volte.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Resista ao afundo precoce</h4><p class="text-sm text-neutral-400">Se vocêÂª jêÂ¡ estêÂ¡ lendo PDFs de 80 pêÂ¡ginas no scan, saiu do comando ê¢â¬â volte.</p></div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
 <pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/scan sobre <mercado ou="" tema="">; liste atores, movimentos e os 3 melhores alvos para aprofundar</mercado></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> lista larga + shortlist curta justificada. Sem anÃ¡lise profunda disfarÃ§ada de varredura.</p>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> lista larga + shortlist curta justificada. Sem anêÂ¡lise profunda disfarêÂ§ada de varredura.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 /discover -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-1#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ’Ž /discover â€” encontre o nÃ£o Ã³bvio</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÅ½ /discover ê¢â¬â encontre o nêÂ£o êÂ³bvio</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t4-p1">Procura <strong class="text-blue-400">padrÃµes, adjacÃªncias, combinaÃ§Ãµes e espaÃ§os pouco explorados</strong>. Enquanto /scan olha o que jÃ¡ se move, /discover procura o que ninguÃ©m conectou ainda.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t4-p1">Procura <strong class="text-blue-400">padrêÂµes, adjacêÂªncias, combinaêÂ§êÂµes e espaêÂ§os pouco explorados</strong>. Enquanto /scan olha o que jêÂ¡ se move, /discover procura o que ninguêÂ©m conectou ainda.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4">âœ“ Perguntas de descoberta</h4>
+<h4 class="font-bold text-blue-400 mb-4">ê¢Åâ Perguntas de descoberta</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>"Quem resolve problema vizinho poderia resolver o meu?"</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>"Que combinaÃ§Ã£o de dois recursos existentes ninguÃ©m tentou?"</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>"Qual pÃºblico adjacente tem a mesma dor com mais dinheiro?"</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>"Quem resolve problema vizinho poderia resolver o meu?"</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>"Que combinaêÂ§êÂ£o de dois recursos existentes ninguêÂ©m tentou?"</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>"Qual pêÂºblico adjacente tem a mesma dor com mais dinheiro?"</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Falsas descobertas</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Falsas descobertas</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>CombinaÃ§Ã£o que todo o setor jÃ¡ testou e abandonou â€” por motivo documentado.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>EspaÃ§o "vazio" que Ã© vazio porque nÃ£o hÃ¡ demanda nem caminho atÃ© ela.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>CombinaêÂ§êÂ£o que todo o setor jêÂ¡ testou e abandonou ê¢â¬â por motivo documentado.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>EspaêÂ§o "vazio" que êÂ© vazio porque nêÂ£o hêÂ¡ demanda nem caminho atêÂ© ela.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/discover oportunidades nÃ£o Ã³bvias em <seu domÃ­nio="">; proponha combinaÃ§Ãµes improvÃ¡veis com evidÃªncia de viabilidade</seu></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada oportunidade vem com o motivo de estar inexplorada â€” e o teste barato que refutaria a hipÃ³tese.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/discover oportunidades nêÂ£o êÂ³bvias em <seu domêÂ­nio="">; proponha combinaêÂ§êÂµes improvêÂ¡veis com evidêÂªncia de viabilidade</seu></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada oportunidade vem com o motivo de estar inexplorada ê¢â¬â e o teste barato que refutaria a hipêÂ³tese.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 /gaps -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-1#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ§© /gaps â€” descubra o que estÃ¡ faltando</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â© /gaps ê¢â¬â descubra o que estêÂ¡ faltando</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t5-p1">Identifica <strong class="text-blue-400">perguntas ausentes, dados necessÃ¡rios, riscos, exceÃ§Ãµes e oportunidades ignoradas</strong>. Ã‰ o comando cÃ©tico da famÃ­lia: ele assume que todo material tem buracos â€” e vai procurÃ¡-los.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t5-p1">Identifica <strong class="text-blue-400">perguntas ausentes, dados necessêÂ¡rios, riscos, exceêÂ§êÂµes e oportunidades ignoradas</strong>. êâ° o comando cêÂ©tico da famêÂ­lia: ele assume que todo material tem buracos ê¢â¬â e vai procurêÂ¡-los.</p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ”</span> As cinco caÃ§adas de /gaps</h3>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ</span> As cinco caêÂ§adas de /gaps</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span><strong>Pergunta ausente</strong> â€” o que ninguÃ©m perguntou e mudaria a conclusÃ£o.</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span><strong>Dado necessÃ¡rio</strong> â€” a informaÃ§Ã£o sem a qual tudo Ã© chute educado.</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span><strong>Risco nÃ£o mencionado</strong> â€” o que o material prefere nÃ£o ver.</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span><strong>ExceÃ§Ã£o silenciada</strong> â€” casos onde a regra falhou e sumiram do texto.</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span><strong>Oportunidade ignorada</strong> â€” o uso alternativo Ã³bvio que ninguÃ©m propÃ´s.</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span><strong>Pergunta ausente</strong> ê¢â¬â o que ninguêÂ©m perguntou e mudaria a conclusêÂ£o.</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span><strong>Dado necessêÂ¡rio</strong> ê¢â¬â a informaêÂ§êÂ£o sem a qual tudo êÂ© chute educado.</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span><strong>Risco nêÂ£o mencionado</strong> ê¢â¬â o que o material prefere nêÂ£o ver.</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span><strong>ExceêÂ§êÂ£o silenciada</strong> ê¢â¬â casos onde a regra falhou e sumiram do texto.</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span><strong>Oportunidade ignorada</strong> ê¢â¬â o uso alternativo êÂ³bvio que ninguêÂ©m propêÂ´s.</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/gaps em <documento ou="" plano="">; priorize as 3 lacunas que mais ameaÃ§am a conclusÃ£o</documento></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> lacunas ranqueadas por impacto na conclusÃ£o â€” nÃ£o por facilidade de resolver.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/gaps em <documento ou="" plano="">; priorize as 3 lacunas que mais ameaêÂ§am a conclusêÂ£o</documento></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> lacunas ranqueadas por impacto na conclusêÂ£o ê¢â¬â nêÂ£o por facilidade de resolver.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 /trends + /signals -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-1#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ“ˆ /trends + /signals â€” modismo vs mudanÃ§a</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âË /trends + /signals ê¢â¬â modismo vs mudanêÂ§a</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t6-p1">A dupla de horizonte: <code class="font-mono text-sm text-sky-400">/trends</code> classifica o movimento atual em quatro tipos; <code class="font-mono text-sm text-sky-400">/signals</code> caÃ§a indÃ­cios iniciais que antecipam mudanÃ§as maiores.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t6-p1">A dupla de horizonte: <code class="font-mono text-sm text-sky-400">/trends</code> classifica o movimento atual em quatro tipos; <code class="font-mono text-sm text-sky-400">/signals</code> caêÂ§a indêÂ­cios iniciais que antecipam mudanêÂ§as maiores.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ðŸ“Š</span> A taxonomia de /trends</h3>
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> A taxonomia de /trends</h3>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div><div class="text-base font-bold text-red-400">Modismo</div><p class="text-xs text-neutral-400 mt-1">Hype sem base econÃ´mica. Morre sozinho.</p></div>
+<div><div class="text-base font-bold text-red-400">Modismo</div><p class="text-xs text-neutral-400 mt-1">Hype sem base econêÂ´mica. Morre sozinho.</p></div>
 <div><div class="text-base font-bold text-teal-400">Crescimento sustentado</div><p class="text-xs text-neutral-400 mt-1">Curva real com unit economics que fecham.</p></div>
 <div><div class="text-base font-bold text-yellow-400">Sinal emergente</div><p class="text-xs text-neutral-400 mt-1">Pequeno hoje, com mecanismo para crescer.</p></div>
-<div><div class="text-base font-bold text-blue-400">MudanÃ§a estrutural</div><p class="text-xs text-neutral-400 mt-1">Alterou regras do jogo permanentemente.</p></div>
+<div><div class="text-base font-bold text-blue-400">MudanêÂ§a estrutural</div><p class="text-xs text-neutral-400 mt-1">Alterou regras do jogo permanentemente.</p></div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-<p class="text-neutral-300 text-sm">Antes de apostar num trend, exija do comando a resposta: "o que faria isso ser sÃ³ modismo?" Se a resposta for convincente, vocÃª acabou de economizar um ano.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+<p class="text-neutral-300 text-sm">Antes de apostar num trend, exija do comando a resposta: "o que faria isso ser sêÂ³ modismo?" Se a resposta for convincente, vocêÂª acabou de economizar um ano.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/trends /signals sobre <movimento do="" setor="" seu="">; classe em modismo/crescimento/sinal/estrutural com evidÃªncia</movimento></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada tendÃªncia classificada COM o critÃ©rio que a colocou ali â€” nÃ£o por sensaÃ§Ã£o de mercado.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/trends /signals sobre <movimento do="" setor="" seu="">; classe em modismo/crescimento/sinal/estrutural com evidêÂªncia</movimento></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada tendêÂªncia classificada COM o critêÂ©rio que a colocou ali ê¢â¬â nêÂ£o por sensaêÂ§êÂ£o de mercado.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 /future -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-1#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">7</span>
-<h2 class="text-2xl font-bold">ðŸ”® /future â€” construa cenÃ¡rios plausÃ­veis</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ® /future ê¢â¬â construa cenêÂ¡rios plausêÂ­veis</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t7-p1">Projeta cenÃ¡rios alternativos para testar se seus planos sobrevivem fora do mundo otimista. Um cenÃ¡rio nÃ£o Ã© previsÃ£o: Ã© um <strong class="text-blue-400">laboratÃ³rio de robustez</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t7-p1">Projeta cenêÂ¡rios alternativos para testar se seus planos sobrevivem fora do mundo otimista. Um cenêÂ¡rio nêÂ£o êÂ© previsêÂ£o: êÂ© um <strong class="text-blue-400">laboratêÂ³rio de robustez</strong>.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Escolha as incertezas-chave</h4><p class="text-sm text-neutral-400">Duas variÃ¡veis que realmente mudam o jogo â€” nÃ£o dez decorativas.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Escolha as incertezas-chave</h4><p class="text-sm text-neutral-400">Duas variêÂ¡veis que realmente mudam o jogo ê¢â¬â nêÂ£o dez decorativas.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Descreva 3â€“4 cenÃ¡rios coerentes</h4><p class="text-sm text-neutral-400">Cada um com gatilhos observÃ¡veis: "se X acontecer, estamos neste cenÃ¡rio".</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Descreva 3ê¢â¬â4 cenêÂ¡rios coerentes</h4><p class="text-sm text-neutral-400">Cada um com gatilhos observêÂ¡veis: "se X acontecer, estamos neste cenêÂ¡rio".</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Teste o plano em todos</h4><p class="text-sm text-neutral-400">Plano que morre em dois cenÃ¡rios de quatro precisa de hedge â€” nÃ£o de fÃ©.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Teste o plano em todos</h4><p class="text-sm text-neutral-400">Plano que morre em dois cenêÂ¡rios de quatro precisa de hedge ê¢â¬â nêÂ£o de fêÂ©.</p></div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/future cenÃ¡rios para <negÃ³cio projeto=""> em 24 meses; marque gatilhos observÃ¡veis de cada cenÃ¡rio</negÃ³cio></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cenÃ¡rios distintos (nÃ£o variaÃ§Ãµes do mesmo), cada um com indicador antecedente claro.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/future cenêÂ¡rios para <negêÂ³cio projeto=""> em 24 meses; marque gatilhos observêÂ¡veis de cada cenêÂ¡rio</negêÂ³cio></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cenêÂ¡rios distintos (nêÂ£o variaêÂ§êÂµes do mesmo), cada um com indicador antecedente claro.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 8 /benchmark + /landscape -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-8" id="topico-8">
+<section class="mb-16" data-ARCKHê-topic="modulo-2-1#topico-8" id="topico-8">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">8</span>
-<h2 class="text-2xl font-bold">ðŸ—ºï¸ /benchmark + /landscape â€” referÃªncias e ecossistema</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂºê¯Â¸Â /benchmark + /landscape ê¢â¬â referêÂªncias e ecossistema</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t8-p1">Fecha o mÃ³dulo com a visÃ£o de entorno: <code class="font-mono text-sm text-sky-400">/benchmark</code> compara seu desempenho contra referÃªncias reais; <code class="font-mono text-sm text-sky-400">/landscape</code> desenha o mapa completo do ecossistema â€” players, substitutos, fornecedores e forÃ§as.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t8-p1">Fecha o mêÂ³dulo com a visêÂ£o de entorno: <code class="font-mono text-sm text-sky-400">/benchmark</code> compara seu desempenho contra referêÂªncias reais; <code class="font-mono text-sm text-sky-400">/landscape</code> desenha o mapa completo do ecossistema ê¢â¬â players, substitutos, fornecedores e forêÂ§as.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4">âœ“ Benchmark honesto</h4>
+<h4 class="font-bold text-blue-400 mb-4">ê¢Åâ Benchmark honesto</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>MÃ©tricas comparÃ¡veis (mesma definiÃ§Ã£o de "ativo" ou "churn").</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">âœ“</span><span>ReferÃªncia escolhida pela relevÃ¢ncia, nÃ£o pela flattering.</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>MêÂ©tricas comparêÂ¡veis (mesma definiêÂ§êÂ£o de "ativo" ou "churn").</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>ReferêÂªncia escolhida pela relevêÂ¢ncia, nêÂ£o pela flattering.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Benchmark vaidoso</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Benchmark vaidoso</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Comparar com o pior concorrente disponÃ­vel para parecer bem.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Misturar mÃ©tricas com definiÃ§Ãµes diferentes na mesma tabela.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Comparar com o pior concorrente disponêÂ­vel para parecer bem.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Misturar mêÂ©tricas com definiêÂ§êÂµes diferentes na mesma tabela.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-blue-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
 <pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/benchmark /landscape para <seu produto="">; inclua substitutos indiretos e diga onde estamos posicionados</seu></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> mapa com players diretos E substitutos, e sua posiÃ§Ã£o declarada com critÃ©rio â€” nÃ£o no centro por conveniÃªncia.</p>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> mapa com players diretos E substitutos, e sua posiêÂ§êÂ£o declarada com critêÂ©rio ê¢â¬â nêÂ£o no centro por conveniêÂªncia.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHÉ-check="modulo-2-1#q1">
-<p class="font-medium mb-4">Auto-verificaÃ§Ã£o rÃ¡pida (opcional): antes de gastar horas de /deepresearch, qual comando deveria vir primeiro?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">/decide â€” decida logo e poupe a pesquisa</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">/scan â€” varredura ampla para achar ONDE vale afundar</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">/brief â€” resumir o que ainda nÃ£o pesquisamos</button>
+<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHê-check="modulo-2-1#q1">
+<p class="font-medium mb-4">Auto-verificaêÂ§êÂ£o rêÂ¡pida (opcional): antes de gastar horas de /deepresearch, qual comando deveria vir primeiro?</p>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">/decide ê¢â¬â decida logo e poupe a pesquisa</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">/scan ê¢â¬â varredura ampla para achar ONDE vale afundar</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">/brief ê¢â¬â resumir o que ainda nêÂ£o pesquisamos</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do MÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do MêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">Largura antes de profundidade</strong><span class="text-neutral-400"> â€” /scan mapeia, /research estrutura, /deepresearch triangula.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">Contrato de lacunas</strong><span class="text-neutral-400"> â€” pesquisa que nÃ£o declara o que falta nÃ£o terminou.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">Taxonomia de tendÃªncia</strong><span class="text-neutral-400"> â€” modismo, crescimento, sinal e estrutural exigem apostas diferentes.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">Mapa do entorno</strong><span class="text-neutral-400"> â€” benchmark honesto + landscape completo, substitutos incluÃ­dos.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Largura antes de profundidade</strong><span class="text-neutral-400"> ê¢â¬â /scan mapeia, /research estrutura, /deepresearch triangula.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Contrato de lacunas</strong><span class="text-neutral-400"> ê¢â¬â pesquisa que nêÂ£o declara o que falta nêÂ£o terminou.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Taxonomia de tendêÂªncia</strong><span class="text-neutral-400"> ê¢â¬â modismo, crescimento, sinal e estrutural exigem apostas diferentes.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Mapa do entorno</strong><span class="text-neutral-400"> ê¢â¬â benchmark honesto + landscape completo, substitutos incluêÂ­dos.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">PrÃ³ximo MÃ³dulo:</h3>
-<p class="text-neutral-300">2.2 - AnÃ¡lise e sÃ­ntese â€” transforme os achados desta pesquisa em modelos, causas e decisÃµes simplificadas.</p>
+<h3 class="font-semibold text-blue-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3>
+<p class="text-neutral-300">2.2 - AnêÂ¡lise e sêÂ­ntese ê¢â¬â transforme os achados desta pesquisa em modelos, causas e decisêÂµes simplificadas.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para Trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-2.html">PrÃ³ximo MÃ³dulo â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para Trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-2.html">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
 </div>
 </div>
 </section>
-<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-4" data-ARCKHÉ-meter="trilha:2" role="progressbar">
+<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-4" data-ARCKHê-meter="trilha:2" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Trilha 2:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-8" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-8" data-ARCKHê-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Curso:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="Ãndice da pÃ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-2">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">8</span></p>
+<nav aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-2">SeêÂ§êÂ£o <span class="ARCKHê-toc-pos">1</span> de <span class="ARCKHê-toc-total">8</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-1">1. /research</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-2">2. /deepresearch</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-3">3. /scan</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-4">4. /discover</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-5">5. /gaps</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-6">6. /trends + /signals</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-7">7. /future</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-8">8. /benchmark + /landscape</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-1">1. /research</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-2">2. /deepresearch</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-3">3. /scan</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-4">4. /discover</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-5">5. /gaps</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-6">6. /trends + /signals</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-7">7. /future</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-8">8. /benchmark + /landscape</a></li>
 </ul>
 </nav>
 </div>
@@ -611,13 +611,13 @@
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-    ARCKHÉ.registerCheck('modulo-2-1#q1', {
+  if (window.ARCKHê && ARCKHê.registerCheck) {
+    ARCKHê.registerCheck('modulo-2-1#q1', {
       answer: 1,
       explain: {
-        0: 'Decidir antes de pesquisar Ã© apostar com passos extras.',
-        1: 'Exato â€” o scan mostra onde a profundidade paga; deepresearch sem scan Ã© tiro no escuro caro.',
-        2: 'Resumir o vazio nÃ£o adiciona informaÃ§Ã£o.'
+        0: 'Decidir antes de pesquisar êÂ© apostar com passos extras.',
+        1: 'Exato ê¢â¬â o scan mostra onde a profundidade paga; deepresearch sem scan êÂ© tiro no escuro caro.',
+        2: 'Resumir o vazio nêÂ£o adiciona informaêÂ§êÂ£o.'
       }
     });
   }
@@ -625,7 +625,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ðŸ§­ ARCKHÉ Command Language Â· Curso interativo Â· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHê Command Language êÂ· Curso interativo êÂ· 2026</p>
 </div>
 </footer>
 <script>
@@ -665,7 +665,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

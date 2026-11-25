@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Ruta 2 â€” InvestigaciÃ³n y anÃ¡lisis | ARCKHÉ Command Language</title>
-<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
+<title>Ruta 2 ê¢â¬â InvestigaciêÂ³n y anêÂ¡lisis | ARCKHê Command Language</title>
+<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHÉ-manifest="" type="application/json">
-{"course":"ARCKHÉ-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHê-manifest="" type="application/json">
+{"course":"ARCKHê-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegêÂ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negêÂ³cios e monetizaêÂ§êÂ£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaêÂ§êÂ£o & Maestria","modules":[{"id":"6-1","title":"ComunicaêÂ§êÂ£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -161,32 +161,32 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ§­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
+<span class="text-2xl">ê°Å¸Â§Â­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Tu recorrido en el curso" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">Mi recorrido</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Tu recorrido en el curso" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Mi recorrido</span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">InvestigaciÃ³n</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrÃ­tica</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">InvestigaciêÂ³n</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrêÂ­tica</span></a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha4/index.html">Plan</a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">Negocio</a>
-<a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">MaestrÃ­a</a>
+<a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">MaestrêÂ­a</a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -199,27 +199,27 @@
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">RUTA 2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ›°ï¸ InvestigaciÃ³n y anÃ¡lisis</h1>
-<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-ARCKHÉ-block="t2-hero-p1">Investigar sin perderse, detectar quÃ© todavÃ­a es una seÃ±al dÃ©bil y transformar informaciÃ³n en bruto en <strong class="text-blue-400">visiÃ³n coherente</strong>. Son las familias 02 (InvestigaciÃ³n y Descubrimiento) y 03 (AnÃ¡lisis y SÃ­ntesis).</p>
-<p class="text-neutral-500 max-w-3xl">Al final de la ruta, conduces desde un escaneo rÃ¡pido (/scan) hasta una investigaciÃ³n profunda triangulada (/deepresearch) â€” y conviertes los hallazgos en modelos, causas y concesiones explÃ­citas.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âºÂ°ê¯Â¸Â InvestigaciêÂ³n y anêÂ¡lisis</h1>
+<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-ARCKHê-block="t2-hero-p1">Investigar sin perderse, detectar quêÂ© todavêÂ­a es una seêÂ±al dêÂ©bil y transformar informaciêÂ³n en bruto en <strong class="text-blue-400">visiêÂ³n coherente</strong>. Son las familias 02 (InvestigaciêÂ³n y Descubrimiento) y 03 (AnêÂ¡lisis y SêÂ­ntesis).</p>
+<p class="text-neutral-500 max-w-3xl">Al final de la ruta, conduces desde un escaneo rêÂ¡pido (/scan) hasta una investigaciêÂ³n profunda triangulada (/deepresearch) ê¢â¬â y conviertes los hallazgos en modelos, causas y concesiones explêÂ­citas.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">2</div><div class="text-xs text-neutral-400">MÃ³dulos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">2</div><div class="text-xs text-neutral-400">MêÂ³dulos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">16</div><div class="text-xs text-neutral-400">Temas</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~2h30</div><div class="text-xs text-neutral-400">DuraciÃ³n</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~2h30</div><div class="text-xs text-neutral-400">DuraciêÂ³n</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Intermedio</div><div class="text-xs text-neutral-400">Nivel</div></div>
 </div>
-<div aria-label="Progreso de la ruta 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="trilha:2" role="progressbar">
+<div aria-label="Progreso de la ruta 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter mt-6 max-w-md" data-ARCKHê-meter="trilha:2" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-blue-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 de 16</span>
+<span class="text-blue-400 font-bold w-12" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 de 16</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 overflow-hidden">
-<svg aria-label="Un radar central rastrea el entorno y activa cuatro comandos de investigaciÃ³n en paralelo â€”scan, discover, gaps y trendsâ€”, cuyos hallazgos convergen en una sÃ­ntesis a la derecha" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
+<svg aria-label="Un radar central rastrea el entorno y activa cuatro comandos de investigaciêÂ³n en paralelo ê¢â¬âscan, discover, gaps y trendsê¢â¬â, cuyos hallazgos convergen en una sêÂ­ntesis a la derecha" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
 <lineargradient id="t2-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
 <filter height="180%" id="t2-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -257,7 +257,7 @@
 <path d="M588,202 C700,202 720,120 800,120" marker-end="url(#t2-ahc)"></path>
 </g>
 <g filter="url(#t2-glow)"><rect fill="#0e1622" height="68" rx="14" stroke="url(#t2-grad)" stroke-width="2" width="156" x="800" y="86"></rect></g>
-<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="878" y="114">SÃ­ntesis</text>
+<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="878" y="114">SêÂ­ntesis</text>
 <text fill="#dbeafe" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="878" y="136">con brechas declaradas</text>
 </svg>
 <p class="text-xs text-neutral-500 mt-2 text-center">Primero barre ampliamente (/scan), profundiza donde importa (/deepresearch) y declara lo que falta (/gaps).</p>
@@ -268,125 +268,125 @@
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-1">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.1</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ›°ï¸ InvestigaciÃ³n y descubrimiento</h3>
-<p class="text-xs text-neutral-400">De la seÃ±al dÃ©bil al descubrimiento</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸âºÂ°ê¯Â¸Â InvestigaciêÂ³n y descubrimiento</h3>
+<p class="text-xs text-neutral-400">De la seêÂ±al dêÂ©bil al descubrimiento</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-2">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.2</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ§ª AnÃ¡lisis y sÃ­ntesis</h3>
-<p class="text-xs text-neutral-400">Diez entradas, una visiÃ³n coherente</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Â§Âª AnêÂ¡lisis y sêÂ­ntesis</h3>
+<p class="text-xs text-neutral-400">Diez entradas, una visiêÂ³n coherente</p>
 </a>
 </div>
 </section>
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-6 transition-all" href="modulo-2-1.html">
-<div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.1</span><span class="text-xs text-neutral-500">~75 min Â· 8 temas</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ðŸ›°ï¸ InvestigaciÃ³n y descubrimiento</h3>
-<p class="text-sm text-neutral-400">De /research a /landscape: los comandos de exploraciÃ³n, descubrimiento y horizonte.</p>
+<div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.1</span><span class="text-xs text-neutral-500">~75 min êÂ· 8 temas</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ê°Å¸âºÂ°ê¯Â¸Â InvestigaciêÂ³n y descubrimiento</h3>
+<p class="text-sm text-neutral-400">De /research a /landscape: los comandos de exploraciêÂ³n, descubrimiento y horizonte.</p>
 </a>
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-6 transition-all" href="modulo-2-2.html">
-<div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.2</span><span class="text-xs text-neutral-500">~75 min Â· 8 temas</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ðŸ§ª AnÃ¡lisis y sÃ­ntesis</h3>
+<div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.2</span><span class="text-xs text-neutral-500">~75 min êÂ· 8 temas</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ê°Å¸Â§Âª AnêÂ¡lisis y sêÂ­ntesis</h3>
 <p class="text-sm text-neutral-400">De /analyze a /simplify: descomponer, modelar, separar la causa y simplificar.</p>
 </a>
 </div>
 </section>
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
 <h2 class="text-2xl font-bold mb-6">Contenido detallado</h2>
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" id="modulo-2-1">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="2-1" data-ARCKHê-track="2" id="modulo-2-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.1</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ðŸ›°ï¸ InvestigaciÃ³n y descubrimiento</h3>
-<p class="text-neutral-400 text-sm">Los 10 comandos de la familia 02 â€” investigaciÃ³n estructurada, exploraciÃ³n, descubrimiento y lectura de tendencias.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸âºÂ°ê¯Â¸Â InvestigaciêÂ³n y descubrimiento</h3>
+<p class="text-neutral-400 text-sm">Los 10 comandos de la familia 02 ê¢â¬â investigaciêÂ³n estructurada, exploraciêÂ³n, descubrimiento y lectura de tendencias.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="painel-2-1-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">ðŸ”¬</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">ê°Å¸âÂ¬</span>
 <div><span class="font-medium">/research</span><span class="text-neutral-500 text-sm ml-2">- investiga de forma estructurada</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-1-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">InvestigaciÃ³n con preguntas definidas, recopilaciÃ³n de evidencias, sÃ­ntesis de hallazgos y cierre con brechas y prÃ³ximos pasos.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es el comando estÃ¡ndar para cualquier tema nuevo: reemplaza diez bÃºsquedas aisladas por un proceso.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">pregunta de investigaciÃ³n Â· evidencia Â· brecha declarada.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">InvestigaciêÂ³n con preguntas definidas, recopilaciêÂ³n de evidencias, sêÂ­ntesis de hallazgos y cierre con brechas y prêÂ³ximos pasos.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es el comando estêÂ¡ndar para cualquier tema nuevo: reemplaza diez bêÂºsquedas aisladas por un proceso.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">pregunta de investigaciêÂ³n êÂ· evidencia êÂ· brecha declarada.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-1-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">ðŸ•³ï¸</span>
-<div><span class="font-medium">/deepresearch</span><span class="text-neutral-500 text-sm ml-2">- profundiza mediante triangulaciÃ³n</span></div>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">ê°Å¸â¢Â³ê¯Â¸Â</span>
+<div><span class="font-medium">/deepresearch</span><span class="text-neutral-500 text-sm ml-2">- profundiza mediante triangulaciêÂ³n</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-1-2"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">AmplÃ­a las fuentes, triangula evidencias, compara interpretaciones y documenta los conflictos relevantes entre ellas.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Las decisiones costosas requieren profundidad paga: la triangulaciÃ³n es lo que distingue la investigaciÃ³n de la opiniÃ³n informada.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">triangulaciÃ³n Â· conflicto documentado Â· costo de profundidad.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">AmplêÂ­a las fuentes, triangula evidencias, compara interpretaciones y documenta los conflictos relevantes entre ellas.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Las decisiones costosas requieren profundidad paga: la triangulaciêÂ³n es lo que distingue la investigaciêÂ³n de la opiniêÂ³n informada.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">triangulaciêÂ³n êÂ· conflicto documentado êÂ· costo de profundidad.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-1-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">ðŸ“¡</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">ê°Å¸âÂ¡</span>
 <div><span class="font-medium">/scan</span><span class="text-neutral-500 text-sm ml-2">- explora ampliamente sin profundizar demasiado</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-1-3"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Busca seÃ±ales, actores, soluciones y movimientos emergentes con amplitud, sin profundizar prematuramente.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Evita el error clÃ¡sico de profundizar en el lugar equivocado porque la primera hipÃ³tesis parecÃ­a buena.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">amplitud antes que profundidad Â· seÃ±al Â· candidato a profundizar.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Busca seêÂ±ales, actores, soluciones y movimientos emergentes con amplitud, sin profundizar prematuramente.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Evita el error clêÂ¡sico de profundizar en el lugar equivocado porque la primera hipêÂ³tesis parecêÂ­a buena.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">amplitud antes que profundidad êÂ· seêÂ±al êÂ· candidato a profundizar.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-1-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">ðŸ’Ž</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">ê°Å¸âÅ½</span>
 <div><span class="font-medium">/discover</span><span class="text-neutral-500 text-sm ml-2">- encuentra lo no obvio</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-1-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Busca patrones, adyacencias, combinaciones y espacios poco explorados que la bÃºsqueda convencional no muestra.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La ventaja competitiva estÃ¡ en lo obvio para unos pocos; descubrir combinaciones es una habilidad que se puede entrenar.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">adyacencia Â· combinaciÃ³n inusual Â· espacio en blanco.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Busca patrones, adyacencias, combinaciones y espacios poco explorados que la bêÂºsqueda convencional no muestra.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La ventaja competitiva estêÂ¡ en lo obvio para unos pocos; descubrir combinaciones es una habilidad que se puede entrenar.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">adyacencia êÂ· combinaciêÂ³n inusual êÂ· espacio en blanco.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-1-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">ðŸ§©</span>
-<div><span class="font-medium">/gaps</span><span class="text-neutral-500 text-sm ml-2">- descubre quÃ© falta</span></div>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">ê°Å¸Â§Â©</span>
+<div><span class="font-medium">/gaps</span><span class="text-neutral-500 text-sm ml-2">- descubre quêÂ© falta</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-1-5"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Identifica preguntas faltantes, datos necesarios, riesgos, excepciones y oportunidades ignoradas.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La pregunta que nadie hizo suele valer mÃ¡s que las respuestas de todos los demÃ¡s.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">pregunta ausente Â· excepciÃ³n Â· oportunidad ignorada.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Identifica preguntas faltantes, datos necesarios, riesgos, excepciones y oportunidades ignoradas.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La pregunta que nadie hizo suele valer mêÂ¡s que las respuestas de todos los demêÂ¡s.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">pregunta ausente êÂ· excepciêÂ³n êÂ· oportunidad ignorada.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-1-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">ðŸ“ˆ</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">ê°Å¸âË</span>
 <div><span class="font-medium">/trends + /signals</span><span class="text-neutral-500 text-sm ml-2">- separa la moda del cambio</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-1-6"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">/trends distingue entre moda pasajera, crecimiento sostenido, seÃ±al emergente y cambio estructural; /signals busca indicios tempranos que anticipan cambios.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Apostar por una moda pasajera como si fuera un cambio estructural es el error de estrategia mÃ¡s costoso.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">taxonomÃ­a de tendencias Â· seÃ±al dÃ©bil Â· horizonte temporal.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">/trends distingue entre moda pasajera, crecimiento sostenido, seêÂ±al emergente y cambio estructural; /signals busca indicios tempranos que anticipan cambios.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Apostar por una moda pasajera como si fuera un cambio estructural es el error de estrategia mêÂ¡s costoso.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">taxonomêÂ­a de tendencias êÂ· seêÂ±al dêÂ©bil êÂ· horizonte temporal.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-1-7" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">ðŸ”®</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">ê°Å¸âÂ®</span>
 <div><span class="font-medium">/future</span><span class="text-neutral-500 text-sm ml-2">- construye escenarios plausibles</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-1-7"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">DiseÃ±a escenarios futuros alternativos para probar la solidez de planes y apuestas.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Un plan que solo funciona en el escenario optimista no es un plan: es un deseo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">escenario Â· incertidumbre clave Â· prueba de robustez.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">DiseêÂ±a escenarios futuros alternativos para probar la solidez de planes y apuestas.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Un plan que solo funciona en el escenario optimista no es un plan: es un deseo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">escenario êÂ· incertidumbre clave êÂ· prueba de robustez.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-1-8" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">ðŸ—ºï¸</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">ê°Å¸âÂºê¯Â¸Â</span>
 <div><span class="font-medium">/benchmark + /landscape</span><span class="text-neutral-500 text-sm ml-2">- mapea referencias y ecosistema</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-1-8"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">/benchmark compara el desempeÃ±o con referentes del mercado; /landscape mapea el ecosistema completo de actores, fuerzas y movimientos.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Sin un mapa del entorno, compites contra tu propia suposiciÃ³n sobre la competencia.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">referencia Â· ecosistema Â· posiciÃ³n relativa.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">/benchmark compara el desempeêÂ±o con referentes del mercado; /landscape mapea el ecosistema completo de actores, fuerzas y movimientos.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Sin un mapa del entorno, compites contra tu propia suposiciêÂ³n sobre la competencia.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">referencia êÂ· ecosistema êÂ· posiciêÂ³n relativa.</p></div>
 </div></div>
 </div>
 </div>
@@ -395,99 +395,99 @@
 <a class="px-4 py-2 text-sm bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-colors" href="modulo-2-1.html">Ver completo</a>
 </div>
 </div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2" id="modulo-2-2">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="2-2" data-ARCKHê-track="2" id="modulo-2-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold">2.2</span><span class="text-xs text-neutral-500">~75 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ðŸ§ª AnÃ¡lisis y sÃ­ntesis</h3>
-<p class="text-neutral-400 text-sm">Los 10 comandos de la familia 03 â€” descomponer, modelar, separar causa de correlaciÃ³n y simplificar sin perder la esencia.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Âª AnêÂ¡lisis y sêÂ­ntesis</h3>
+<p class="text-neutral-400 text-sm">Los 10 comandos de la familia 03 ê¢â¬â descomponer, modelar, separar causa de correlaciêÂ³n y simplificar sin perder la esencia.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="painel-2-2-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">ðŸ”¬</span>
-<div><span class="font-medium">/analyze</span><span class="text-neutral-500 text-sm ml-2">- descompÃ³n el problema</span></div>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-lg">ê°Å¸âÂ¬</span>
+<div><span class="font-medium">/analyze</span><span class="text-neutral-500 text-sm ml-2">- descompêÂ³n el problema</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-2-1"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Divide el problema en partes analizables con un mÃ©todo explÃ­cito.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Un problema mal descompuesto genera una respuesta bien escrita a la pregunta equivocada.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">descomposiciÃ³n Â· mÃ©todo explÃ­cito Â· subproblema.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Divide el problema en partes analizables con un mêÂ©todo explêÂ­cito.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Un problema mal descompuesto genera una respuesta bien escrita a la pregunta equivocada.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">descomposiciêÂ³n êÂ· mêÂ©todo explêÂ­cito êÂ· subproblema.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-2-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">ðŸª¢</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span><span class="text-lg">ê°Å¸ÂªÂ¢</span>
 <div><span class="font-medium">/synthesize</span><span class="text-neutral-500 text-sm ml-2">- integra sin borrar las divergencias</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-2-2"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Integra mÃºltiples hallazgos en una visiÃ³n coherente, manteniendo visibles los conflictos en vez de disolverlos en el promedio.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una mala sÃ­ntesis borra exactamente la informaciÃ³n que importaba: las discrepancias entre fuentes.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">integraciÃ³n Â· tensiÃ³n mantenida Â· visiÃ³n Ãºnica.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Integra mêÂºltiples hallazgos en una visiêÂ³n coherente, manteniendo visibles los conflictos en vez de disolverlos en el promedio.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Una mala sêÂ­ntesis borra exactamente la informaciêÂ³n que importaba: las discrepancias entre fuentes.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">integraciêÂ³n êÂ· tensiêÂ³n mantenida êÂ· visiêÂ³n êÂºnica.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-2-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">ðŸ§ </span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span><span class="text-lg">ê°Å¸Â§Â </span>
 <div><span class="font-medium">/model</span><span class="text-neutral-500 text-sm ml-2">- crea el modelo mental</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-2-3"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Construye un modelo explicativo del funcionamiento del sistema estudiado â€” variables, relaciones y dinÃ¡mica.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Un buen modelo predice quÃ© sucede cuando modificas una variable; una lista de hechos no predice nada.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">variable Â· relaciÃ³n causal propuesta Â· poder predictivo.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Construye un modelo explicativo del funcionamiento del sistema estudiado ê¢â¬â variables, relaciones y dinêÂ¡mica.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Un buen modelo predice quêÂ© sucede cuando modificas una variable; una lista de hechos no predice nada.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">variable êÂ· relaciêÂ³n causal propuesta êÂ· poder predictivo.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-2-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">ðŸ—ï¸</span>
-<div><span class="font-medium">/framework</span><span class="text-neutral-500 text-sm ml-2">- construye la estructura analÃ­tica</span></div>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span><span class="text-lg">ê°Å¸Ââê¯Â¸Â</span>
+<div><span class="font-medium">/framework</span><span class="text-neutral-500 text-sm ml-2">- construye la estructura analêÂ­tica</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-2-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Crea una estructura reutilizable para analizar casos de la misma familia (dimensiones, ejes, criterios).</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El framework transforma un anÃ¡lisis puntual en una capacidad permanente del equipo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">dimensiÃ³n Â· eje Â· reutilizaciÃ³n analÃ­tica.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Crea una estructura reutilizable para analizar casos de la misma familia (dimensiones, ejes, criterios).</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El framework transforma un anêÂ¡lisis puntual en una capacidad permanente del equipo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">dimensiêÂ³n êÂ· eje êÂ· reutilizaciêÂ³n analêÂ­tica.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-2-5" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">ðŸŽ¯</span>
-<div><span class="font-medium">/causes</span><span class="text-neutral-500 text-sm ml-2">- distingue correlaciÃ³n de causa</span></div>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span><span class="text-lg">ê°Å¸Å½Â¯</span>
+<div><span class="font-medium">/causes</span><span class="text-neutral-500 text-sm ml-2">- distingue correlaciêÂ³n de causa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-2-5"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Separa correlaciÃ³n de causalidad, propone mecanismos causales y prueba explicaciones alternativas.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Actuar sobre una correlaciÃ³n sin un mecanismo causal es apostar con presupuesto empresarial.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">mecanismo Â· factor de confusiÃ³n Â· explicaciÃ³n rival.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Separa correlaciêÂ³n de causalidad, propone mecanismos causales y prueba explicaciones alternativas.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Actuar sobre una correlaciêÂ³n sin un mecanismo causal es apostar con presupuesto empresarial.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">mecanismo êÂ· factor de confusiêÂ³n êÂ· explicaciêÂ³n rival.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-2-6" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">ðŸŒŠ</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span><span class="text-lg">ê°Å¸ÅÅ </span>
 <div><span class="font-medium">/secondorder</span><span class="text-neutral-500 text-sm ml-2">- observa los efectos indirectos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-2-6"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Rastrea las consecuencias de las consecuencias â€” los efectos de segundo orden que llegan tarde y son mayores.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Todo incentivo crea un contraincentivo; a quien ignora el efecto de segundo orden, este lo toma por sorpresa.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">efecto indirecto Â· retraso Â· feedback.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Rastrea las consecuencias de las consecuencias ê¢â¬â los efectos de segundo orden que llegan tarde y son mayores.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Todo incentivo crea un contraincentivo; a quien ignora el efecto de segundo orden, este lo toma por sorpresa.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">efecto indirecto êÂ· retraso êÂ· feedback.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-2-7" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">âš–ï¸</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">7</span><span class="text-lg">ê¢Å¡âê¯Â¸Â</span>
 <div><span class="font-medium">/tradeoffs + /constraints</span><span class="text-neutral-500 text-sm ml-2">- haz visibles las concesiones</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-2-7"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">/tradeoffs explicita quÃ© se gana y a quÃ© se renuncia en cada opciÃ³n; /constraints mapea las restricciones reales (tiempo, dinero, regulaciÃ³n, personas).</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Una propuesta sin un tradeoff declarado esconde el precio en algÃºn lugar, generalmente en el futuro.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">concesiÃ³n Â· restricciÃ³n estricta Â· lÃ­mite posible.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">/tradeoffs explicita quêÂ© se gana y a quêÂ© se renuncia en cada opciêÂ³n; /constraints mapea las restricciones reales (tiempo, dinero, regulaciêÂ³n, personas).</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Una propuesta sin un tradeoff declarado esconde el precio en algêÂºn lugar, generalmente en el futuro.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">concesiêÂ³n êÂ· restricciêÂ³n estricta êÂ· lêÂ­mite posible.</p></div>
 </div></div>
 </div>
 <div class="topic-item">
 <button aria-controls="painel-2-2-8" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
-<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">âœ‚ï¸</span>
+<span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">8</span><span class="text-lg">ê¢Åâê¯Â¸Â</span>
 <div><span class="font-medium">/leverage + /simplify</span><span class="text-neutral-500 text-sm ml-2">- aprovecha y simplifica</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="painel-2-2-8"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">/leverage encuentra los puntos donde poco esfuerzo genera un cambio desproporcionado; /simplify reduce la complejidad y preserva la funciÃ³n esencial.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La simplificaciÃ³n es la forma mÃ¡s elegante de ganar rendimiento, y la mÃ¡s descuidada.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">punto de apalancamiento Â· funciÃ³n esencial Â· recorte consciente.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">/leverage encuentra los puntos donde poco esfuerzo genera un cambio desproporcionado; /simplify reduce la complejidad y preserva la funciêÂ³n esencial.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La simplificaciêÂ³n es la forma mêÂ¡s elegante de ganar rendimiento, y la mêÂ¡s descuidada.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">punto de apalancamiento êÂ· funciêÂ³n esencial êÂ· recorte consciente.</p></div>
 </div></div>
 </div>
 </div>
@@ -497,32 +497,32 @@
 </div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4 mt-12 mb-8">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha1/index.html">â† Recorrido anterior: Fundamentos</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="../trilha3/index.html">PrÃ³xima Ruta: CrÃ­tica y DecisiÃ³n â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha1/index.html">ê¢â Â Recorrido anterior: Fundamentos</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="../trilha3/index.html">PrêÂ³xima Ruta: CrêÂ­tica y DecisiêÂ³n ê¢â â</a>
 </div>
 </section>
 </main>
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-2-1" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.1</span><span class="font-semibold">InvestigaciÃ³n y descubrimiento</span></div>
-<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.1</span><span class="font-semibold">InvestigaciêÂ³n y descubrimiento</span></div>
+<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-1.html" title="MÃ³dulo 2.1"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-1.html" title="MêÂ³dulo 2.1"></iframe>
 </div>
 </div>
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-2-2" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span class="font-semibold">AnÃ¡lisis y sÃ­ntesis</span></div>
-<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span class="font-semibold">AnêÂ¡lisis y sêÂ­ntesis</span></div>
+<button class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-2.html" title="MÃ³dulo 2.2"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-2.html" title="MêÂ³dulo 2.2"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ðŸ§­ ARCKHÉ Command Language Â· Curso interactivo Â· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHê Command Language êÂ· Curso interactivo êÂ· 2026</p>
 </div>
 </footer>
 <script>
@@ -562,7 +562,7 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

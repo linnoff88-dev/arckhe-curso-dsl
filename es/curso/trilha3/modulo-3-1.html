@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>MÃ³dulo 3.1 â€” Red team y robustez | ARCKHÉ Command Language</title>
-<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
+<title>MêÂ³dulo 3.1 ê¢â¬â Red team y robustez | ARCKHê Command Language</title>
+<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHÉ-manifest="" type="application/json">
-{"course":"ARCKHÉ-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHê-manifest="" type="application/json">
+{"course":"ARCKHê-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegêÂ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negêÂ³cios e monetizaêÂ§êÂ£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaêÂ§êÂ£o & Maestria","modules":[{"id":"6-1","title":"ComunicaêÂ§êÂ£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -161,32 +161,32 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ§­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
+<span class="text-2xl">ê°Å¸Â§Â­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Tu recorrido en el curso" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">Mi recorrido</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Tu recorrido en el curso" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Mi recorrido</span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">InvestigaciÃ³n</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrÃ­tica</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">InvestigaciêÂ³n</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrêÂ­tica</span></a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha4/index.html">Plan</a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">Negocio</a>
-<a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">MaestrÃ­a</a>
+<a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">MaestrêÂ­a</a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -196,30 +196,30 @@
 </div>
 </nav>
 <main id="conteudo">
-<nav aria-label="Ruta de navegaciÃ³n" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Ruta de navegaciêÂ³n" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-purple-400" href="../../index.html">Inicio</a><span>/</span>
 <a class="hover:text-purple-400" href="index.html">Ruta 3</a><span>/</span>
-<span class="text-purple-400">MÃ³dulo 3.1</span>
+<span class="text-purple-400">MêÂ³dulo 3.1</span>
 </div>
 </nav>
-<article data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" id="modulo-3-1">
+<article data-ARCKHê-module="3-1" data-ARCKHê-track="3" id="modulo-3-1">
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ¥Š Red team y robustez</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHÉ-block="m3-1-head">Los comandos de la familia 04: impugnaciÃ³n estructurada, simulaciÃ³n de fallas, auditorÃ­a de sesgos y fortalecimiento frente a la incertidumbre.</p>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.1</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â¥Å  Red team y robustez</h1>
+<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHê-block="m3-1-head">Los comandos de la familia 04: impugnaciêÂ³n estructurada, simulaciêÂ³n de fallas, auditorêÂ­a de sesgos y fortalecimiento frente a la incertidumbre.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">8</div><div class="text-xs text-neutral-400">Temas</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">75</div><div class="text-xs text-neutral-400">Minutos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Intermedio</div><div class="text-xs text-neutral-400">Nivel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">TeorÃ­a+PrÃ¡ctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">TeorêÂ­a+PrêÂ¡ctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progreso del mÃ³dulo 3.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="modulo:3-1" role="progressbar">
+<div aria-label="Progreso del mêÂ³dulo 3.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter mt-6 max-w-md" data-ARCKHê-meter="modulo:3-1" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-purple-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 de 8</span>
+<span class="text-purple-400 font-bold w-12" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 de 8</span>
 </div>
 </div>
 </div>
@@ -228,113 +228,113 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /pushback -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ›‘ /pushback â€” cuestiona antes de recomendar</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âºâ /pushback ê¢â¬â cuestiona antes de recomendar</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p1">El protocolo de <code class="font-mono text-sm text-sky-400">/pushback</code> exige refutar o poner a prueba la premisa <strong class="text-purple-400">antes</strong> de cualquier recomendaciÃ³n. Es el antÃ­doto mÃ¡s barato contra el problema nÂº 1 de los asistentes de IA: estar de acuerdo con todo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t1-p1">El protocolo de <code class="font-mono text-sm text-sky-400">/pushback</code> exige refutar o poner a prueba la premisa <strong class="text-purple-400">antes</strong> de cualquier recomendaciêÂ³n. Es el antêÂ­doto mêÂ¡s barato contra el problema nêÂº 1 de los asistentes de IA: estar de acuerdo con todo.</p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ§²</span> Por quÃ© los modelos adulan</h3>
-<p class="text-neutral-300 text-sm mb-2">Los asistentes tienden a optimizar para parecer Ãºtiles y agradables. Resultado: tu idea vuelve validada con un nuevo envoltorio, incluso cuando es frÃ¡gil.</p>
+<h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â²</span> Por quêÂ© los modelos adulan</h3>
+<p class="text-neutral-300 text-sm mb-2">Los asistentes tienden a optimizar para parecer êÂºtiles y agradables. Resultado: tu idea vuelve validada con un nuevo envoltorio, incluso cuando es frêÂ¡gil.</p>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>/pushback invierte el flujo: la respuesta debe <strong>sobrevivir a la crÃ­tica interna</strong> antes de que llegue a ti.</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">â€¢</span><span>Ãšsalo solo o como vÃ¡lvula en cadenas: <code class="font-mono text-xs">/chain(/research -&gt; /pushback -&gt; /rank)</code>.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span>/pushback invierte el flujo: la respuesta debe <strong>sobrevivir a la crêÂ­tica interna</strong> antes de que llegue a ti.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span>êÅ¡salo solo o como vêÂ¡lvula en cadenas: <code class="font-mono text-xs">/chain(/research -&gt; /pushback -&gt; /rank)</code>.</span></li>
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Consejo prÃ¡ctico</h3>
-<p class="text-neutral-300 text-sm">Pide explÃ­citamente: "refuta antes de recomendar". Si la objeciÃ³n es genÃ©rica ("puede haber riesgosâ€¦"), exige una versiÃ³n especÃ­fica: quÃ© premisa exacta es frÃ¡gil.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Consejo prêÂ¡ctico</h3>
+<p class="text-neutral-300 text-sm">Pide explêÂ­citamente: "refuta antes de recomendar". Si la objeciêÂ³n es genêÂ©rica ("puede haber riesgosê¢â¬Â¦"), exige una versiêÂ³n especêÂ­fica: quêÂ© premisa exacta es frêÂ¡gil.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copia y ejecuta</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ê°Å¸Å½Â¯ Copia y ejecuta</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/pushback sobre <sua ideia="">; refuta as premissas antes de recomendar e diga o que te faria mudar de opiniÃ£o</sua></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CÃ³mo verificar:</strong> la respuesta empieza con objeciones especÃ­ficas a TUS premisas, no con un elogio seguido de "pero".</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/pushback sobre <sua ideia="">; refuta as premissas antes de recomendar e diga o que te faria mudar de opiniêÂ£o</sua></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CêÂ³mo verificar:</strong> la respuesta empieza con objeciones especêÂ­ficas a TUS premisas, no con un elogio seguido de "pero".</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done hidden">LeÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /challenge -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸ—¡ï¸ /challenge â€” pon a prueba la tesis central</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ¡ê¯Â¸Â /challenge ê¢â¬â pon a prueba la tesis central</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t2-p1">Mientras /pushback cuestiona premisas puntuales, <code class="font-mono text-sm text-sky-400">/challenge</code> apunta a <strong class="text-purple-400">tesis central</strong>: plantea las objeciones mÃ¡s fuertes posibles y exige una defensa explÃ­cita de cada una.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t2-p1">Mientras /pushback cuestiona premisas puntuales, <code class="font-mono text-sm text-sky-400">/challenge</code> apunta a <strong class="text-purple-400">tesis central</strong>: plantea las objeciones mêÂ¡s fuertes posibles y exige una defensa explêÂ­cita de cada una.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">âœ“ DesafÃ­o bien planteado</h4>
+<h4 class="font-bold text-purple-400 mb-4">ê¢Åâ DesafêÂ­o bien planteado</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Cada objeciÃ³n en su versiÃ³n mÃ¡s sÃ³lida (steelman): la mejor forma del argumento contrario.</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>La tesis sale de la prueba O reformulada con un alcance honesto.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Cada objeciêÂ³n en su versiêÂ³n mêÂ¡s sêÂ³lida (steelman): la mejor forma del argumento contrario.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>La tesis sale de la prueba O reformulada con un alcance honesto.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— DesafÃ­o de paja</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ DesafêÂ­o de paja</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Refutar la versiÃ³n dÃ©bil de la objeciÃ³n y declarar la victoria.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Cuestionar solo detalles perifÃ©ricos para nunca tocar el nÃºcleo arriesgado.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Refutar la versiêÂ³n dêÂ©bil de la objeciêÂ³n y declarar la victoria.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Cuestionar solo detalles perifêÂ©ricos para nunca tocar el nêÂºcleo arriesgado.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-purple-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-purple-400">Â¿Nuevo por aquÃ­?</strong> <strong>Steelman</strong> es presentar el argumento contrario en su forma mÃ¡s sÃ³lida posible antes de responderlo. Lo opuesto a <em>strawman</em> (derribar una versiÃ³n debilitada). /challenge siempre trabaja en modo steelman.</p>
+<p class="text-sm text-neutral-300"><strong class="text-purple-400">êÂ¿Nuevo por aquêÂ­?</strong> <strong>Steelman</strong> es presentar el argumento contrario en su forma mêÂ¡s sêÂ³lida posible antes de responderlo. Lo opuesto a <em>strawman</em> (derribar una versiêÂ³n debilitada). /challenge siempre trabaja en modo steelman.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copia y ejecuta</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ê°Å¸Å½Â¯ Copia y ejecuta</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/challenge a tese: <sua 1="" central="" em="" frase="" tese="">; monte as 3 objeÃ§Ãµes mais fortes e exija defesa de cada uma</sua></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CÃ³mo verificar:</strong> objeciones que reconoces como las MISMAS que plantearÃ­a un inversionista escÃ©ptico â€” no caricaturas.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/challenge a tese: <sua 1="" central="" em="" frase="" tese="">; monte as 3 objeêÂ§êÂµes mais fortes e exija defesa de cada uma</sua></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CêÂ³mo verificar:</strong> objeciones que reconoces como las MISMAS que plantearêÂ­a un inversionista escêÂ©ptico ê¢â¬â no caricaturas.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done hidden">LeÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /redteam -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸŽ­ /redteam â€” ataca como adversario</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Å½Â­ /redteam ê¢â¬â ataca como adversario</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p1">Simula un <strong class="text-purple-400">adversario competente</strong> intentando derribar tu plan â€” explorando brechas reales, no haciendo crÃ­ticas educadas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-1-t3-p1">Simula un <strong class="text-purple-400">adversario competente</strong> intentando derribar tu plan ê¢â¬â explorando brechas reales, no haciendo crêÂ­ticas educadas.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="ComparaciÃ³n: malla frente a suelo: a la izquierda, una cÃ¡mara de eco donde todos los nodos estÃ¡n de acuerdo entre sÃ­ y no entra informaciÃ³n nueva; a la derecha, una red red team donde nodos independientes atacan la idea central con flechas de objeciÃ³n y la idea sale fortalecida" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
+<svg aria-label="ComparaciêÂ³n: malla frente a suelo: a la izquierda, una cêÂ¡mara de eco donde todos los nodos estêÂ¡n de acuerdo entre sêÂ­ y no entra informaciêÂ³n nueva; a la derecha, una red red team donde nodos independientes atacan la idea central con flechas de objeciêÂ³n y la idea sale fortalecida" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
 <marker id="m31-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fb7185"></path></marker>
 <marker id="m31-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
 <filter height="180%" id="m31-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 </defs>
 <rect fill="#26201a" height="190" rx="16" stroke="#9ca3af" stroke-width="1.5" width="450" x="20" y="20"></rect>
-<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" x="245" y="48">sin red team Â· cÃ¡mara de eco</text>
+<text fill="#d1d5db" font-family="Inter,sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" x="245" y="48">sin red team êÂ· cêÂ¡mara de eco</text>
 <g fill="none" opacity="0.7" stroke="#9ca3af" stroke-width="1.5">
 <circle cx="150" cy="110" r="24"></circle><circle cx="330" cy="95" r="24"></circle><circle cx="255" cy="160" r="24"></circle><circle cx="120" cy="175" r="18"></circle>
 </g>
 <g fill="#9ca3af" font-family="Inter,sans-serif" font-size="10.5">
-<text text-anchor="middle" x="150" y="114">estoy de acuerdo</text><text text-anchor="middle" x="330" y="99">Â¡Excelente!</text><text text-anchor="middle" x="255" y="164">estoy de acuerdo</text><text text-anchor="middle" x="120" y="179">ðŸ‘</text>
+<text text-anchor="middle" x="150" y="114">estoy de acuerdo</text><text text-anchor="middle" x="330" y="99">êÂ¡Excelente!</text><text text-anchor="middle" x="255" y="164">estoy de acuerdo</text><text text-anchor="middle" x="120" y="179">ê°Å¸âÂ</text>
 </g>
 <g fill="none" opacity="0.55" stroke="#9ca3af" stroke-width="1.5"><line x1="174" x2="306" y1="110" y2="97"></line><line x1="165" x2="238" y1="128" y2="148"></line><line x1="310" x2="272" y1="113" y2="143"></line></g>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="245" y="200">no se incorpora ninguna objeciÃ³n nueva</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="245" y="200">no se incorpora ninguna objeciêÂ³n nueva</text>
 <rect fill="#1a1230" height="190" rx="16" stroke="#c084fc" stroke-width="1.5" width="450" x="520" y="20"></rect>
-<text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" x="745" y="48">con red team Â· ataque independiente</text>
+<text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" x="745" y="48">con red team êÂ· ataque independiente</text>
 <g filter="url(#m31-glow)"><rect fill="#1f1230" height="52" rx="11" stroke="#c084fc" stroke-width="2" width="130" x="680" y="90"></rect></g>
 <text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="745" y="112">tu idea</text>
 <text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="10.5" text-anchor="middle" x="745" y="130">bajo prueba</text>
@@ -348,268 +348,268 @@
 <path d="M635,154 L678,134" marker-end="url(#m31-ah)"></path>
 <path d="M848,119 L812,117" marker-end="url(#m31-ah)"></path>
 </g>
-<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="745" y="200">las fallas encontradas se convierten en mitigaciÃ³n documentada</text>
+<text fill="#c4b5fd" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="745" y="200">las fallas encontradas se convierten en mitigaciêÂ³n documentada</text>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo: la cÃ¡mara de eco valida; el red team fortalece â€”o lo mata antes de que lo haga el mercado.</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo: la cêÂ¡mara de eco valida; el red team fortalece ê¢â¬âo lo mata antes de que lo haga el mercado.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copia y ejecuta</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ê°Å¸Å½Â¯ Copia y ejecuta</h3></div>
 <div class="p-4">
 <pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/redteam no plano abaixo; aja como concorrente disposto a tudo para nos derrubar: <cole o="" plano=""></cole></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CÃ³mo verificar:</strong> vectores de ataque concretos con impacto estimado â€” cada uno acompaÃ±ado de la mitigaciÃ³n propuesta.</p>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CêÂ³mo verificar:</strong> vectores de ataque concretos con impacto estimado ê¢â¬â cada uno acompaêÂ±ado de la mitigaciêÂ³n propuesta.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done hidden">LeÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 /stress + /failure -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ”¨ /stress + /failure â€” pon el plan a prueba hasta romperlo</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ¨ /stress + /failure ê¢â¬â pon el plan a prueba hasta romperlo</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t4-p1"><code class="font-mono text-sm text-sky-400">/stress</code> somete el plan a condiciones extremas; <code class="font-mono text-sm text-sky-400">/failure</code> mapea los modos de falla â€” cÃ³mo falla, cÃ³mo detectarla temprano y cÃ³mo mitigarla.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t4-p1"><code class="font-mono text-sm text-sky-400">/stress</code> somete el plan a condiciones extremas; <code class="font-mono text-sm text-sky-400">/failure</code> mapea los modos de falla ê¢â¬â cêÂ³mo falla, cêÂ³mo detectarla temprano y cêÂ³mo mitigarla.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">âœ“ Prueba honesta</h4>
+<h4 class="font-bold text-purple-400 mb-4">ê¢Åâ Prueba honesta</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>"Â¿Y si el proveedor principal desaparece maÃ±ana?" â€” escenario extremo, pero plausible.</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Cada modo de falla tiene un disparador de detecciÃ³n (Â¿cÃ³mo sabremos que estÃ¡ empezando?).</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>"êÂ¿Y si el proveedor principal desaparece maêÂ±ana?" ê¢â¬â escenario extremo, pero plausible.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Cada modo de falla tiene un disparador de detecciêÂ³n (êÂ¿cêÂ³mo sabremos que estêÂ¡ empezando?).</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Prueba cosmÃ©tica</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Prueba cosmêÂ©tica</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Solo escenarios leves: Â«Â¿y si vendemos un 5% menos?Â»</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Mapear fallas sin responsables ni plan: riesgo decorativo de diapositiva.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Solo escenarios leves: êÂ«êÂ¿y si vendemos un 5% menos?êÂ»</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Mapear fallas sin responsables ni plan: riesgo decorativo de diapositiva.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copia y ejecuta</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ê°Å¸Å½Â¯ Copia y ejecuta</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/stress /failure no plano de lanÃ§amento anexo; onde ele quebra primeiro, como detectar cedo e mitigaÃ§Ã£o por falha</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CÃ³mo verificar:</strong> tabla falla â†’ seÃ±al temprana â†’ mitigaciÃ³n â†’ responsable. Cero fallas Â«imposibles de ocurrirÂ».</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/stress /failure no plano de lanêÂ§amento anexo; onde ele quebra primeiro, como detectar cedo e mitigaêÂ§êÂ£o por falha</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CêÂ³mo verificar:</strong> tabla falla ê¢â â seêÂ±al temprana ê¢â â mitigaciêÂ³n ê¢â â responsable. Cero fallas êÂ«imposibles de ocurrirêÂ».</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done hidden">LeÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 /premortem -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">â®ï¸ /premortem â€” simula el fracaso</h2>
+<h2 class="text-2xl font-bold">ê¢ÂÂ®ê¯Â¸Â /premortem ê¢â¬â simula el fracaso</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p1">La tÃ©cnica favorita de los equipos maduros: asume que el proyecto <strong class="text-purple-400">ya fracasÃ³</strong> y reconstruye el pasado: Â¿cuÃ¡les fueron las causas? Trabajar de atrÃ¡s hacia adelante permite que el equipo identifique riesgos que el optimismo oficial oculta.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t5-p1">La têÂ©cnica favorita de los equipos maduros: asume que el proyecto <strong class="text-purple-400">ya fracasêÂ³</strong> y reconstruye el pasado: êÂ¿cuêÂ¡les fueron las causas? Trabajar de atrêÂ¡s hacia adelante permite que el equipo identifique riesgos que el optimismo oficial oculta.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">El fracaso es un hecho (en el ejercicio)</h4><p class="text-sm text-neutral-400">"Estamos en 12 meses y saliÃ³ mal." Nadie discute SI â€” solo POR QUÃ‰.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">El fracaso es un hecho (en el ejercicio)</h4><p class="text-sm text-neutral-400">"Estamos en 12 meses y saliêÂ³ mal." Nadie discute SI ê¢â¬â solo POR QUêâ°.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Enumera causas plausibles</h4><p class="text-sm text-neutral-400">Cada participante escribe por su cuenta antes de compartir â€” evita anclarse en la primera causa mencionada.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Enumera causas plausibles</h4><p class="text-sm text-neutral-400">Cada participante escribe por su cuenta antes de compartir ê¢â¬â evita anclarse en la primera causa mencionada.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Mitiga las 3 principales</h4><p class="text-sm text-neutral-400">Una causa probable sin mitigaciÃ³n se convierte en un elemento de riesgo con responsable y seÃ±al â€” no en una conversaciÃ³n para una retrospectiva futura.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Mitiga las 3 principales</h4><p class="text-sm text-neutral-400">Una causa probable sin mitigaciêÂ³n se convierte en un elemento de riesgo con responsable y seêÂ±al ê¢â¬â no en una conversaciêÂ³n para una retrospectiva futura.</p></div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copia y ejecuta</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ê°Å¸Å½Â¯ Copia y ejecuta</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/premortem do projeto <projeto>; estamos em 12 meses e fracassou: liste as 5 causas provÃ¡veis e mitigaÃ§Ãµes para as top 3</projeto></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CÃ³mo verificar:</strong> causas especÃ­ficas de TU contexto (no genÃ©ricas) y mitigaciones aplicables desde esta semana.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/premortem do projeto <projeto>; estamos em 12 meses e fracassou: liste as 5 causas provêÂ¡veis e mitigaêÂ§êÂµes para as top 3</projeto></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CêÂ³mo verificar:</strong> causas especêÂ­ficas de TU contexto (no genêÂ©ricas) y mitigaciones aplicables desde esta semana.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done hidden">LeÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 /counterexample -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">â†©ï¸ /counterexample â€” busca el contraejemplo</h2>
+<h2 class="text-2xl font-bold">ê¢â Â©ê¯Â¸Â /counterexample ê¢â¬â busca el contraejemplo</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t6-p1">Busca el caso que <strong class="text-purple-400">refuta o delimita</strong> la regla general. Una excepciÃ³n bien documentada enseÃ±a mÃ¡s que cien confirmaciones: muestra dÃ³nde se aplica la regla y dÃ³nde deja de hacerlo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t6-p1">Busca el caso que <strong class="text-purple-400">refuta o delimita</strong> la regla general. Una excepciêÂ³n bien documentada enseêÂ±a mêÂ¡s que cien confirmaciones: muestra dêÂ³nde se aplica la regla y dêÂ³nde deja de hacerlo.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
-<h4 class="font-bold text-purple-400 mb-4">âœ“ ExcepciÃ³n como dato</h4>
+<h4 class="font-bold text-purple-400 mb-4">ê¢Åâ ExcepciêÂ³n como dato</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>"Nuestra regla fallÃ³ en el caso X â€” vamos a entender por quÃ©."</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">âœ“</span><span>Regla reformulada con alcance: Â«funciona cuando A y B; falla bajo CÂ».</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>"Nuestra regla fallêÂ³ en el caso X ê¢â¬â vamos a entender por quêÂ©."</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">ê¢Åâ</span><span>Regla reformulada con alcance: êÂ«funciona cuando A y B; falla bajo CêÂ».</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— ExcepciÃ³n descartada</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ ExcepciêÂ³n descartada</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Fue un caso aislado", dicho tres veces seguidas â€” ya es un patrÃ³n, no una excepciÃ³n.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Buscar contraejemplos solo del lado que incomoda al competidor.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Fue un caso aislado", dicho tres veces seguidas ê¢â¬â ya es un patrêÂ³n, no una excepciêÂ³n.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Buscar contraejemplos solo del lado que incomoda al competidor.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copia y ejecuta</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ê°Å¸Å½Â¯ Copia y ejecuta</h3></div>
 <div class="p-4">
 <pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/counterexample para a regra "<sua geral="" regra="">"; encontre casos reais que a quebram e diga o que isso delimita</sua></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CÃ³mo verificar:</strong> contraejemplos verificables y la regla reescrita con condiciones de validez explÃ­citas.</p>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CêÂ³mo verificar:</strong> contraejemplos verificables y la regla reescrita con condiciones de validez explêÂ­citas.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done hidden">LeÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 /bias + /blindspots -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">7</span>
-<h2 class="text-2xl font-bold">ðŸ•¶ï¸ /bias + /blindspots â€” sesgos y puntos ciegos</h2>
+<h2 class="text-2xl font-bold">ê°Å¸â¢Â¶ê¯Â¸Â /bias + /blindspots ê¢â¬â sesgos y puntos ciegos</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-1-t7-p1">AuditorÃ­a interna: <code class="font-mono text-sm text-sky-400">/bias</code> identifica distorsiones cognitivas en el razonamiento actual; <code class="font-mono text-sm text-sky-400">/blindspots</code> seÃ±ala las Ã¡reas que el anÃ¡lisis <em>ni siquiera mirÃ³</em>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-1-t7-p1">AuditorêÂ­a interna: <code class="font-mono text-sm text-sky-400">/bias</code> identifica distorsiones cognitivas en el razonamiento actual; <code class="font-mono text-sm text-sky-400">/blindspots</code> seêÂ±ala las êÂ¡reas que el anêÂ¡lisis <em>ni siquiera mirêÂ³</em>.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ðŸ“Š</span> Los sesgos que mÃ¡s cuestan en los negocios</h3>
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Los sesgos que mêÂ¡s cuestan en los negocios</h3>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-<div><div class="text-base font-bold text-blue-400">ConfirmaciÃ³n</div><p class="text-xs text-neutral-400 mt-1">Recopilamos pruebas de lo que ya creemos y lo llamamos investigaciÃ³n.</p></div>
+<div><div class="text-base font-bold text-blue-400">ConfirmaciêÂ³n</div><p class="text-xs text-neutral-400 mt-1">Recopilamos pruebas de lo que ya creemos y lo llamamos investigaciêÂ³n.</p></div>
 <div><div class="text-base font-bold text-teal-400">Supervivencia</div><p class="text-xs text-neutral-400 mt-1">Copiamos a los ganadores e ignoramos a quienes hicieron lo mismo y fracasaron.</p></div>
-<div><div class="text-base font-bold text-yellow-400">Anclaje</div><p class="text-xs text-neutral-400 mt-1">El primer nÃºmero de la reuniÃ³n define el rango de toda negociaciÃ³n.</p></div>
+<div><div class="text-base font-bold text-yellow-400">Anclaje</div><p class="text-xs text-neutral-400 mt-1">El primer nêÂºmero de la reuniêÂ³n define el rango de toda negociaciêÂ³n.</p></div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Consejo prÃ¡ctico</h3>
-<p class="text-neutral-300 text-sm">Ejecuta <code class="font-mono text-xs">/bias /blindspots</code> sobre el propio anÃ¡lisis antes de presentarlo. La autocrÃ­tica anticipada cuesta minutos; quedar en evidencia en una reuniÃ³n cuesta credibilidad.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Consejo prêÂ¡ctico</h3>
+<p class="text-neutral-300 text-sm">Ejecuta <code class="font-mono text-xs">/bias /blindspots</code> sobre el propio anêÂ¡lisis antes de presentarlo. La autocrêÂ­tica anticipada cuesta minutos; quedar en evidencia en una reuniêÂ³n cuesta credibilidad.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copia y ejecuta</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ê°Å¸Å½Â¯ Copia y ejecuta</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/bias /blindspots na anÃ¡lise anexada; quais vieses distorcem o raciocÃ­nio e quais Ã¡reas ninguÃ©m examinou?</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CÃ³mo verificar:</strong> sesgo seÃ±alado CON el fragmento donde aparece; punto ciego con la pregunta que cerrarÃ­a la brecha.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/bias /blindspots na anêÂ¡lise anexada; quais vieses distorcem o raciocêÂ­nio e quais êÂ¡reas ninguêÂ©m examinou?</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CêÂ³mo verificar:</strong> sesgo seêÂ±alado CON el fragmento donde aparece; punto ciego con la pregunta que cerrarêÂ­a la brecha.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done hidden">LeÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 8 /robust -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-8" id="topico-8">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-8" id="topico-8">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">8</span>
-<h2 class="text-2xl font-bold">ðŸ›¡ï¸ /robust â€” fortalece ante la incertidumbre</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âºÂ¡ê¯Â¸Â /robust ê¢â¬â fortalece ante la incertidumbre</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t8-p1">Cierra el ciclo: rediseÃ±a la soluciÃ³n para que funcione <strong class="text-purple-400">razonablemente bien en varios escenarios</strong>, en lugar de hacerlo perfectamente en uno solo. La robustez consiste en cambiar el Ã³ptimo frÃ¡gil por algo bueno que resista el contacto con la realidad.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t8-p1">Cierra el ciclo: rediseêÂ±a la soluciêÂ³n para que funcione <strong class="text-purple-400">razonablemente bien en varios escenarios</strong>, en lugar de hacerlo perfectamente en uno solo. La robustez consiste en cambiar el êÂ³ptimo frêÂ¡gil por algo bueno que resista el contacto con la realidad.</p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ—ï¸</span> Los tres movimientos para ganar solidez</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Ââê¯Â¸Â</span> Los tres movimientos para ganar solidez</h3>
 <ol class="space-y-2 text-neutral-300 text-sm list-decimal list-inside">
-<li><strong>Cobertura:</strong> cobertura econÃ³mica para el escenario adverso (plan B definido de antemano).</li>
+<li><strong>Cobertura:</strong> cobertura econêÂ³mica para el escenario adverso (plan B definido de antemano).</li>
 <li><strong>Margen de seguridad:</strong> dimensionar para una carga mayor que la esperada.</li>
 <li><strong>Reversibilidad:</strong> preferir caminos de los que se pueda volver.</li>
 </ol>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ðŸŽ¯ Copia y ejecuta</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-purple-400">ê°Å¸Å½Â¯ Copia y ejecuta</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/robust para <plano soluÃ§Ã£o="">; redesenhe para sobreviver aos 3 cenÃ¡rios alternativos com custo mÃ­nimo de performance no bom cenÃ¡rio</plano></pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CÃ³mo verificar:</strong> desempeÃ±o estimado en CADA escenario + precio pagado por la cobertura â€” una decisiÃ³n consciente, no un acto de fe.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/robust para <plano soluêÂ§êÂ£o="">; redesenhe para sobreviver aos 3 cenêÂ¡rios alternativos com custo mêÂ­nimo de performance no bom cenêÂ¡rio</plano></pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">CêÂ³mo verificar:</strong> desempeêÂ±o estimado en CADA escenario + precio pagado por la cobertura ê¢â¬â una decisiêÂ³n consciente, no un acto de fe.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Consejo prÃ¡ctico</h3>
-<p class="text-neutral-300 text-sm">Secuencia completa de la familia con un solo comando: <code class="font-mono text-xs">/chain(/pushback -&gt; /redteam -&gt; /premortem -&gt; /robust)</code>. Cuatro ataques y un refuerzo â€” antes del primer real invertido.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Consejo prêÂ¡ctico</h3>
+<p class="text-neutral-300 text-sm">Secuencia completa de la familia con un solo comando: <code class="font-mono text-xs">/chain(/pushback -&gt; /redteam -&gt; /premortem -&gt; /robust)</code>. Cuatro ataques y un refuerzo ê¢â¬â antes del primer real invertido.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como leÃ­do</span><span class="ARCKHÉ-label-done hidden">LeÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHÉ-check="modulo-3-1#q1">
-<p class="font-medium mb-4">AutoverificaciÃ³n rÃ¡pida (opcional): Â¿cuÃ¡l es el objetivo de un /premortem?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Predecir con precisiÃ³n si el proyecto va a fracasar</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Dar por hecho el fracaso, encontrar causas plausibles y mitigarlas de antemano</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Convencer al equipo de que el plan es seguro</button>
+<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHê-check="modulo-3-1#q1">
+<p class="font-medium mb-4">AutoverificaciêÂ³n rêÂ¡pida (opcional): êÂ¿cuêÂ¡l es el objetivo de un /premortem?</p>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Predecir con precisiêÂ³n si el proyecto va a fracasar</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Dar por hecho el fracaso, encontrar causas plausibles y mitigarlas de antemano</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Convencer al equipo de que el plan es seguro</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumen del mÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumen del mêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Primero vienen las objeciones</strong><span class="text-neutral-400"> â€” /pushback y /challenge hacen que el acuerdo haya que ganÃ¡rselo.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Falla en el simulador</strong><span class="text-neutral-400"> â€” /redteam, /stress y /failure encuentran el fallo antes de llegar al mercado.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">El premortem libera la verdad</strong><span class="text-neutral-400"> â€” asumir el fracaso convierte un riesgo tabÃº en una tarea.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-white">Sal robusto</strong><span class="text-neutral-400"> â€” la cobertura, el margen y la reversibilidad valen mÃ¡s que un Ã³ptimo frÃ¡gil.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Primero vienen las objeciones</strong><span class="text-neutral-400"> ê¢â¬â /pushback y /challenge hacen que el acuerdo haya que ganêÂ¡rselo.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Falla en el simulador</strong><span class="text-neutral-400"> ê¢â¬â /redteam, /stress y /failure encuentran el fallo antes de llegar al mercado.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">El premortem libera la verdad</strong><span class="text-neutral-400"> ê¢â¬â asumir el fracaso convierte un riesgo tabêÂº en una tarea.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Sal robusto</strong><span class="text-neutral-400"> ê¢â¬â la cobertura, el margen y la reversibilidad valen mêÂ¡s que un êÂ³ptimo frêÂ¡gil.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">PrÃ³ximo MÃ³dulo:</h3>
-<p class="text-neutral-300">3.2 - ComparaciÃ³n y decisiÃ³n â€” criterios, ponderaciones, matrices y apuestas con un punto de parada.</p>
+<h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3>
+<p class="text-neutral-300">3.2 - ComparaciêÂ³n y decisiêÂ³n ê¢â¬â criterios, ponderaciones, matrices y apuestas con un punto de parada.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Volver al recorrido</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-2.html">PrÃ³ximo MÃ³dulo â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Volver al recorrido</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-2.html">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
 </div>
 </div>
 </section>
-<div aria-label="Progreso de la ruta 3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-4" data-ARCKHÉ-meter="trilha:3" role="progressbar">
+<div aria-label="Progreso de la ruta 3" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-4" data-ARCKHê-meter="trilha:3" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Ruta 3:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Progreso del curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-8" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Progreso del curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-8" data-ARCKHê-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Curso:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="Ãndice de la pÃ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-2">SecciÃ³n <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">8</span></p>
+<nav aria-label="êÂndice de la pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHê-toc-pos">1</span> de <span class="ARCKHê-toc-total">8</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. /pushback</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. /challenge</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. /redteam</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. /stress + /failure</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. /premortem</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. /counterexample</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-7">7. /bias + /blindspots</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-8">8. /robust</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. /pushback</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. /challenge</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. /redteam</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. /stress + /failure</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. /premortem</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. /counterexample</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-7">7. /bias + /blindspots</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-8">8. /robust</a></li>
 </ul>
 </nav>
 </div>
@@ -618,13 +618,13 @@
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-    ARCKHÉ.registerCheck('modulo-3-1#q1', {
+  if (window.ARCKHê && ARCKHê.registerCheck) {
+    ARCKHê.registerCheck('modulo-3-1#q1', {
       answer: 1,
       explain: {
-        0: 'PrecisÃ£o preditiva nÃ£o Ã© o ponto â€” o valor estÃ¡ nas causas e mitigaÃ§Ãµes.',
-        1: 'Exato â€” o fracasso hipotÃ©tico libera o time para nomear riscos reais e tratÃ¡-los antes.',
-        2: 'Esse Ã© o efeito colateral indesejado de anÃ¡lises de palha.'
+        0: 'PrecisêÂ£o preditiva nêÂ£o êÂ© o ponto ê¢â¬â o valor estêÂ¡ nas causas e mitigaêÂ§êÂµes.',
+        1: 'Exato ê¢â¬â o fracasso hipotêÂ©tico libera o time para nomear riscos reais e tratêÂ¡-los antes.',
+        2: 'Esse êÂ© o efeito colateral indesejado de anêÂ¡lises de palha.'
       }
     });
   }
@@ -632,7 +632,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ðŸ§­ ARCKHÉ Command Language Â· Curso interactivo Â· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHê Command Language êÂ· Curso interactivo êÂ· 2026</p>
 </div>
 </footer>
 <script>
@@ -672,7 +672,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

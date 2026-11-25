@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>MÃ³dulo 5.1 â€” Produto, negÃ³cios e monetizaÃ§Ã£o | ARCKHÉ Command Language</title>
-<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
+<title>MêÂ³dulo 5.1 ê¢â¬â Produto, negêÂ³cios e monetizaêÂ§êÂ£o | ARCKHê Command Language</title>
+<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHÉ-manifest="" type="application/json">
-{"course":"ARCKHÉ-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHê-manifest="" type="application/json">
+{"course":"ARCKHê-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegêÂ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negêÂ³cios e monetizaêÂ§êÂ£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaêÂ§êÂ£o & Maestria","modules":[{"id":"6-1","title":"ComunicaêÂ§êÂ£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -161,31 +161,31 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha5/modulo-5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha5/modulo-5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha5/modulo-5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha5/modulo-5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ§­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
+<span class="text-2xl">ê°Å¸Â§Â­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Sua jornada no curso" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">Minha jornada</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Sua jornada no curso" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Minha jornada</span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Pesquisa</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrÃ­tica</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrêÂ­tica</span></a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha4/index.html">Plano</a>
-<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10 px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">NegÃ³cio</a>
+<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10 px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">NegêÂ³cio</a>
 <a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">Maestria</a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -198,28 +198,28 @@
 <main id="conteudo">
 <nav aria-label="Breadcrumb" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-teal-400" href="../../index.html">InÃ­cio</a><span>/</span>
+<a class="hover:text-teal-400" href="../../index.html">InêÂ­cio</a><span>/</span>
 <a class="hover:text-teal-400" href="index.html">Trilha 5</a><span>/</span>
-<span class="text-teal-400">MÃ³dulo 5.1</span>
+<span class="text-teal-400">MêÂ³dulo 5.1</span>
 </div>
 </nav>
-<article data-ARCKHÉ-module="5-1" data-ARCKHÉ-track="5" id="modulo-5-1">
+<article data-ARCKHê-module="5-1" data-ARCKHê-track="5" id="modulo-5-1">
 <header class="bg-gradient-to-br from-teal-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-teal-500/20 text-teal-400 text-xs font-semibold rounded-full mb-4">MODULO 5.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ’¼ Produto, negÃ³cios e monetizaÃ§Ã£o</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHÉ-block="m5-1-head">Os comandos da famÃ­lia 08: analisar mercado e cliente, segmentar e posicionar, construir a oferta, definir preÃ§o, modelar o negÃ³cio e desenhar o crescimento â€” na ordem certa.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ¼ Produto, negêÂ³cios e monetizaêÂ§êÂ£o</h1>
+<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHê-block="m5-1-head">Os comandos da famêÂ­lia 08: analisar mercado e cliente, segmentar e posicionar, construir a oferta, definir preêÂ§o, modelar o negêÂ³cio e desenhar o crescimento ê¢â¬â na ordem certa.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">8</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">8</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">75</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">AvanÃ§ado</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">PrÃ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">AvanêÂ§ado</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do mÃ³dulo 5.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="modulo:5-1" role="progressbar">
+<div aria-label="Progresso do mêÂ³dulo 5.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter mt-6 max-w-md" data-ARCKHê-meter="modulo:5-1" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-teal-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 de 8</span>
+<span class="text-teal-400 font-bold w-12" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 de 8</span>
 </div>
 </div>
 </div>
@@ -228,158 +228,158 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /market -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-1#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸŒ /market â€” analise mercado e dinÃ¢mica</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ÅÂ /market ê¢â¬â analise mercado e dinêÂ¢mica</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m51-t1-p1">Avalia <strong class="text-teal-400">problema, demanda, segmentos, concorrÃªncia, dinÃ¢mica e barreiras</strong>. Ã‰ o comando que se roda antes de se apaixonar pela soluÃ§Ã£o â€” porque mercado nÃ£o se convence, se descobre.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m51-t1-p1">Avalia <strong class="text-teal-400">problema, demanda, segmentos, concorrêÂªncia, dinêÂ¢mica e barreiras</strong>. êâ° o comando que se roda antes de se apaixonar pela soluêÂ§êÂ£o ê¢â¬â porque mercado nêÂ£o se convence, se descobre.</p>
 <div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ðŸ”­</span> Seis perguntas do /market</h3>
+<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ­</span> Seis perguntas do /market</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Problema:</strong> quem sofre com isso hoje e o que faz a respeito?</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Demanda:</strong> alguÃ©m jÃ¡ paga por alguma soluÃ§Ã£o (mesmo ruim)? Quanto?</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>ConcorrÃªncia:</strong> quem atende, como cobra, onde falha?</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>DinÃ¢mica:</strong> o mercado cresce, encolhe ou estÃ¡ mudando de forma?</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Barreiras:</strong> o que impede um novo entrante â€” regulaÃ§Ã£o, capital, distribuiÃ§Ã£o, confianÃ§a?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Problema:</strong> quem sofre com isso hoje e o que faz a respeito?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Demanda:</strong> alguêÂ©m jêÂ¡ paga por alguma soluêÂ§êÂ£o (mesmo ruim)? Quanto?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>ConcorrêÂªncia:</strong> quem atende, como cobra, onde falha?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>DinêÂ¢mica:</strong> o mercado cresce, encolhe ou estêÂ¡ mudando de forma?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Barreiras:</strong> o que impede um novo entrante ê¢â¬â regulaêÂ§êÂ£o, capital, distribuiêÂ§êÂ£o, confianêÂ§a?</span></li>
 </ul>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-teal-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>DinÃ¢mica de mercado</strong> Ã© a direÃ§Ã£o do movimento: quem estÃ¡ ganhando poder, que canal estÃ¡ saturando, que tecnologia estÃ¡ barateando o que era caro. Um mercado grande em dinÃ¢mica ruim Ã© pior que um mercado pequeno em dinÃ¢mica boa.</p>
+<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>DinêÂ¢mica de mercado</strong> êÂ© a direêÂ§êÂ£o do movimento: quem estêÂ¡ ganhando poder, que canal estêÂ¡ saturando, que tecnologia estêÂ¡ barateando o que era caro. Um mercado grande em dinêÂ¢mica ruim êÂ© pior que um mercado pequeno em dinêÂ¢mica boa.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/market para &lt;ideia ou segmento&gt;; responda problema, demanda com evidÃªncia de pagamento, 3-5 concorrentes com preÃ§o e ponto fraco, dinÃ¢mica dos Ãºltimos 2 anos e barreiras de entrada</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a seÃ§Ã£o "demanda" cita alguÃ©m pagando por algo â€” se sÃ³ cita "potencial", o mercado ainda Ã© hipÃ³tese.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/market para &lt;ideia ou segmento&gt;; responda problema, demanda com evidêÂªncia de pagamento, 3-5 concorrentes com preêÂ§o e ponto fraco, dinêÂ¢mica dos êÂºltimos 2 anos e barreiras de entrada</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a seêÂ§êÂ£o "demanda" cita alguêÂ©m pagando por algo ê¢â¬â se sêÂ³ cita "potencial", o mercado ainda êÂ© hipêÂ³tese.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-<p class="text-neutral-300 text-sm">Combine com a Trilha 1: <code class="font-mono text-xs">/truth /market</code>. NÃºmeros de "tamanho de mercado" vindos de relatÃ³rios de consultoria sÃ£o inferÃªncia vestida de fato â€” o /truth separa.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+<p class="text-neutral-300 text-sm">Combine com a Trilha 1: <code class="font-mono text-xs">/truth /market</code>. NêÂºmeros de "tamanho de mercado" vindos de relatêÂ³rios de consultoria sêÂ£o inferêÂªncia vestida de fato ê¢â¬â o /truth separa.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /customer -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-1#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸ§‘â€ðŸ’¼ /customer â€” jobs, dores e desejos</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§âê¢â¬Âê°Å¸âÂ¼ /customer ê¢â¬â jobs, dores e desejos</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m51-t2-p1">Define <strong class="text-teal-400">jobs, dores, desejos, contexto, alternativas atuais e critÃ©rios de compra</strong>. A pergunta central: para que trabalho essa pessoa "contrataria" o seu produto â€” e o que ela usa hoje no lugar dele?</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m51-t2-p1">Define <strong class="text-teal-400">jobs, dores, desejos, contexto, alternativas atuais e critêÂ©rios de compra</strong>. A pergunta central: para que trabalho essa pessoa "contrataria" o seu produto ê¢â¬â e o que ela usa hoje no lugar dele?</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6">
-<h4 class="font-bold text-teal-400 mb-4">âœ“ Cliente descrito por job</h4>
+<h4 class="font-bold text-teal-400 mb-4">ê¢Åâ Cliente descrito por job</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-teal-400">âœ“</span><span>"Consultor solo que precisa mandar proposta em 24h para nÃ£o perder o lead; hoje adapta um Word antigo e perde 2h por proposta."</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400">âœ“</span><span>Alternativa atual nomeada: o Word antigo. Ã‰ dele que vocÃª tira o cliente.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400">ê¢Åâ</span><span>"Consultor solo que precisa mandar proposta em 24h para nêÂ£o perder o lead; hoje adapta um Word antigo e perde 2h por proposta."</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400">ê¢Åâ</span><span>Alternativa atual nomeada: o Word antigo. êâ° dele que vocêÂª tira o cliente.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Cliente descrito por demografia</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Cliente descrito por demografia</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Homens e mulheres de 25 a 45 anos, classe B, interessados em produtividade."</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Nenhuma dor, nenhuma alternativa, nenhum critÃ©rio de compra â€” persona de slide.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Homens e mulheres de 25 a 45 anos, classe B, interessados em produtividade."</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Nenhuma dor, nenhuma alternativa, nenhum critêÂ©rio de compra ê¢â¬â persona de slide.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-teal-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Job to be done</strong> (trabalho a ser feito) Ã© o progresso que a pessoa quer alcanÃ§ar em determinada situaÃ§Ã£o â€” nÃ£o a tarefa tÃ©cnica. NinguÃ©m quer "um CRM"; quer "nÃ£o esquecer de ligar de volta para quem quase comprou".</p>
+<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Job to be done</strong> (trabalho a ser feito) êÂ© o progresso que a pessoa quer alcanêÂ§ar em determinada situaêÂ§êÂ£o ê¢â¬â nêÂ£o a tarefa têÂ©cnica. NinguêÂ©m quer "um CRM"; quer "nêÂ£o esquecer de ligar de volta para quem quase comprou".</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/customer para &lt;produto ou ideia&gt;; descreva o cliente por job principal, 3 dores com situaÃ§Ã£o concreta, desejos, contexto de uso, o que usa hoje no lugar e os 3 critÃ©rios que fariam ele trocar</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a coluna "o que usa hoje" tem nome de produto ou de gambiarra â€” nunca estÃ¡ vazia. Se estÃ¡, o problema nÃ£o dÃ³i o suficiente.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/customer para &lt;produto ou ideia&gt;; descreva o cliente por job principal, 3 dores com situaêÂ§êÂ£o concreta, desejos, contexto de uso, o que usa hoje no lugar e os 3 critêÂ©rios que fariam ele trocar</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a coluna "o que usa hoje" tem nome de produto ou de gambiarra ê¢â¬â nunca estêÂ¡ vazia. Se estêÂ¡, o problema nêÂ£o dêÂ³i o suficiente.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /segment + /position -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-1#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸŽ¯ /segment + /position â€” segmente e posicione</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ /segment + /position ê¢â¬â segmente e posicione</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m51-t3-p1">/segment cria segmentos <strong class="text-teal-400">Ãºteis</strong> â€” por necessidade, comportamento, valor ou contexto de uso, nÃ£o por idade. /position responde em uma frase: para quem, qual problema, em que categoria, qual a diferenÃ§a e <strong class="text-teal-400">qual a prova</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m51-t3-p1">/segment cria segmentos <strong class="text-teal-400">êÂºteis</strong> ê¢â¬â por necessidade, comportamento, valor ou contexto de uso, nêÂ£o por idade. /position responde em uma frase: para quem, qual problema, em que categoria, qual a diferenêÂ§a e <strong class="text-teal-400">qual a prova</strong>.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Escada de posicionamento em quatro degraus subindo da esquerda para a direita: para quem, qual problema, qual categoria e por que nÃ³s, com uma placa de prova no topo; ao lado, uma seta caindo marcada como oferta genÃ©rica que pula os degraus" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
+<svg aria-label="Escada de posicionamento em quatro degraus subindo da esquerda para a direita: para quem, qual problema, qual categoria e por que nêÂ³s, com uma placa de prova no topo; ao lado, uma seta caindo marcada como oferta genêÂ©rica que pula os degraus" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
 <lineargradient id="m51-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2dd4bf"></stop><stop offset="1" stop-color="#14b8a6"></stop></lineargradient>
 <filter height="180%" id="m51-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <marker id="m51-ahr" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fb7185"></path></marker>
 </defs>
 <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-<rect fill="#0c1f1c" height="40" rx="8" stroke="#2dd4bf" stroke-width="2" width="150" x="60" y="150"></rect><text fill="#99f6e4" text-anchor="middle" x="135" y="175">1 Â· para quem?</text>
-<rect fill="#0c1f1c" height="75" rx="8" stroke="#2dd4bf" stroke-width="2" width="150" x="210" y="115"></rect><text fill="#99f6e4" text-anchor="middle" x="285" y="140">2 Â· qual problema?</text>
-<rect fill="#0c1f1c" height="110" rx="8" stroke="#2dd4bf" stroke-width="2" width="150" x="360" y="80"></rect><text fill="#99f6e4" text-anchor="middle" x="435" y="105">3 Â· qual categoria?</text>
-<rect fill="#0c1f1c" height="145" rx="8" stroke="#2dd4bf" stroke-width="2" width="150" x="510" y="45"></rect><text fill="#99f6e4" text-anchor="middle" x="585" y="70">4 Â· por que nÃ³s?</text>
+<rect fill="#0c1f1c" height="40" rx="8" stroke="#2dd4bf" stroke-width="2" width="150" x="60" y="150"></rect><text fill="#99f6e4" text-anchor="middle" x="135" y="175">1 êÂ· para quem?</text>
+<rect fill="#0c1f1c" height="75" rx="8" stroke="#2dd4bf" stroke-width="2" width="150" x="210" y="115"></rect><text fill="#99f6e4" text-anchor="middle" x="285" y="140">2 êÂ· qual problema?</text>
+<rect fill="#0c1f1c" height="110" rx="8" stroke="#2dd4bf" stroke-width="2" width="150" x="360" y="80"></rect><text fill="#99f6e4" text-anchor="middle" x="435" y="105">3 êÂ· qual categoria?</text>
+<rect fill="#0c1f1c" height="145" rx="8" stroke="#2dd4bf" stroke-width="2" width="150" x="510" y="45"></rect><text fill="#99f6e4" text-anchor="middle" x="585" y="70">4 êÂ· por que nêÂ³s?</text>
 </g>
 <g filter="url(#m51-glow)"><rect fill="#0e1b26" height="28" rx="8" stroke="#38bdf8" stroke-width="1.5" width="110" x="530" y="8"></rect></g>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="585" y="27">prova</text>
 <path d="M760,40 C790,90 810,140 830,185" fill="none" marker-end="url(#m51-ahr)" stroke="#fb7185" stroke-dasharray="6 5" stroke-width="2"></path>
-<text fill="#fda4af" font-family="Inter,sans-serif" font-size="12" font-weight="600" x="770" y="30">oferta genÃ©rica</text>
-<text fill="#fda4af" font-family="Inter,sans-serif" font-size="11.5" x="770" y="205">"para todo mundo" = para ninguÃ©m</text>
+<text fill="#fda4af" font-family="Inter,sans-serif" font-size="12" font-weight="600" x="770" y="30">oferta genêÂ©rica</text>
+<text fill="#fda4af" font-family="Inter,sans-serif" font-size="11.5" x="770" y="205">"para todo mundo" = para ninguêÂ©m</text>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo: posicionamento Ã© escada â€” quem pula degrau cai na "oferta para todo mundo".</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo: posicionamento êÂ© escada ê¢â¬â quem pula degrau cai na "oferta para todo mundo".</p>
 </div>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Segmente pelo que muda a compra</h4><p class="text-sm text-neutral-400">Dois clientes com a mesma idade e renda podem ter jobs opostos. Segmente por urgÃªncia, contexto ou alternativa atual.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Segmente pelo que muda a compra</h4><p class="text-sm text-neutral-400">Dois clientes com a mesma idade e renda podem ter jobs opostos. Segmente por urgêÂªncia, contexto ou alternativa atual.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Escolha um segmento para comeÃ§ar</h4><p class="text-sm text-neutral-400">O que tem dor mais aguda e alcance mais fÃ¡cil â€” nÃ£o o maior. Grande demais Ã© "todo mundo" disfarÃ§ado.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Escolha um segmento para comeêÂ§ar</h4><p class="text-sm text-neutral-400">O que tem dor mais aguda e alcance mais fêÂ¡cil ê¢â¬â nêÂ£o o maior. Grande demais êÂ© "todo mundo" disfarêÂ§ado.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Escreva a frase de posicionamento</h4><p class="text-sm text-neutral-400">"Para <segmento> que <problema>, <produto> Ã© <categoria> que <diferenÃ§a>, provado por <prova>."</prova></diferenÃ§a></categoria></produto></problema></segmento></p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Escreva a frase de posicionamento</h4><p class="text-sm text-neutral-400">"Para <segmento> que <problema>, <produto> êÂ© <categoria> que <diferenêÂ§a>, provado por <prova>."</prova></diferenêÂ§a></categoria></produto></problema></segmento></p></div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
 <pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/segment /position para &lt;produto&gt;; 3-4 segmentos por necessidade/contexto com tamanho estimado e dor, escolha um segmento inicial com justificativa e escreva a frase de posicionamento com prova</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a frase de posicionamento tem uma prova verificÃ¡vel ("usado por 40 clÃ­nicas", "reduz 2h por proposta") â€” nÃ£o um adjetivo ("inovador").</p>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a frase de posicionamento tem uma prova verificêÂ¡vel ("usado por 40 clêÂ­nicas", "reduz 2h por proposta") ê¢â¬â nêÂ£o um adjetivo ("inovador").</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 /offer -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-1#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸŽ /offer â€” construa a oferta</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Å½Â /offer ê¢â¬â construa a oferta</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m51-t4-p1">Organiza <strong class="text-teal-400">promessa, entregÃ¡veis, preÃ§o, prova, risco percebido e chamada Ã  aÃ§Ã£o</strong>. Oferta Ã© a embalagem que faz o cliente entender em 10 segundos o que ganha, o que paga e por que confiar.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m51-t4-p1">Organiza <strong class="text-teal-400">promessa, entregêÂ¡veis, preêÂ§o, prova, risco percebido e chamada êÂ  aêÂ§êÂ£o</strong>. Oferta êÂ© a embalagem que faz o cliente entender em 10 segundos o que ganha, o que paga e por que confiar.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
@@ -389,258 +389,258 @@
 </thead>
 <tbody class="text-neutral-300 divide-y divide-dark-600">
 <tr><td class="py-3 px-4">Promessa</td><td class="py-3 px-4">O que muda na minha vida?</td><td class="py-3 px-4">"Proposta comercial pronta em 15 minutos"</td></tr>
-<tr><td class="py-3 px-4">EntregÃ¡veis</td><td class="py-3 px-4">O que exatamente recebo?</td><td class="py-3 px-4">Template + gerador + 3 revisÃµes por mÃªs</td></tr>
-<tr><td class="py-3 px-4">Prova</td><td class="py-3 px-4">Por que devo acreditar?</td><td class="py-3 px-4">"38 consultores usam; mÃ©dia de 1h47 economizada"</td></tr>
-<tr><td class="py-3 px-4">Risco percebido</td><td class="py-3 px-4">E se nÃ£o funcionar para mim?</td><td class="py-3 px-4">Garantia de 14 dias ou primeira proposta grÃ¡tis</td></tr>
-<tr><td class="py-3 px-4">CTA</td><td class="py-3 px-4">O que faÃ§o agora?</td><td class="py-3 px-4">"Gere sua primeira proposta" (um botÃ£o, um verbo)</td></tr>
+<tr><td class="py-3 px-4">EntregêÂ¡veis</td><td class="py-3 px-4">O que exatamente recebo?</td><td class="py-3 px-4">Template + gerador + 3 revisêÂµes por mêÂªs</td></tr>
+<tr><td class="py-3 px-4">Prova</td><td class="py-3 px-4">Por que devo acreditar?</td><td class="py-3 px-4">"38 consultores usam; mêÂ©dia de 1h47 economizada"</td></tr>
+<tr><td class="py-3 px-4">Risco percebido</td><td class="py-3 px-4">E se nêÂ£o funcionar para mim?</td><td class="py-3 px-4">Garantia de 14 dias ou primeira proposta grêÂ¡tis</td></tr>
+<tr><td class="py-3 px-4">CTA</td><td class="py-3 px-4">O que faêÂ§o agora?</td><td class="py-3 px-4">"Gere sua primeira proposta" (um botêÂ£o, um verbo)</td></tr>
 </tbody>
 </table>
-<p class="text-xs text-neutral-500 mt-2">Uma oferta completa responde Ã s cinco perguntas sem que o cliente precise perguntar.</p>
+<p class="text-xs text-neutral-500 mt-2">Uma oferta completa responde êÂ s cinco perguntas sem que o cliente precise perguntar.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/offer para &lt;produto&gt; e &lt;segmento escolhido&gt;; promessa em uma frase, entregÃ¡veis listados, preÃ§o, prova concreta, mecanismo de reversÃ£o de risco e chamada Ã  aÃ§Ã£o Ãºnica</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> vocÃª consegue ler a oferta em voz alta em 30 segundos e uma pessoa fora do projeto sabe dizer o que compraria e por quanto.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/offer para &lt;produto&gt; e &lt;segmento escolhido&gt;; promessa em uma frase, entregêÂ¡veis listados, preêÂ§o, prova concreta, mecanismo de reversêÂ£o de risco e chamada êÂ  aêÂ§êÂ£o êÂºnica</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> vocêÂª consegue ler a oferta em voz alta em 30 segundos e uma pessoa fora do projeto sabe dizer o que compraria e por quanto.</p>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> Oferta que promete demais</h3>
-<p class="text-neutral-300 text-sm">A promessa tem que ser cumprida pela entrega em 100% dos casos comuns. Promessa que depende do cliente "se dedicar" Ã© promessa que gera reembolso e mÃ¡ fama. Prometa o que o produto faz sozinho.</p>
+<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Oferta que promete demais</h3>
+<p class="text-neutral-300 text-sm">A promessa tem que ser cumprida pela entrega em 100% dos casos comuns. Promessa que depende do cliente "se dedicar" êÂ© promessa que gera reembolso e mêÂ¡ fama. Prometa o que o produto faz sozinho.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 /pricing -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-1#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ’° /pricing â€” preÃ§o e captura de valor</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ° /pricing ê¢â¬â preêÂ§o e captura de valor</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m51-t5-p1">Compara <strong class="text-teal-400">modelos de captura de valor, disposiÃ§Ã£o a pagar, unidade econÃ´mica e simplicidade comercial</strong>. PreÃ§o nÃ£o Ã© custo mais margem: Ã© a fraÃ§Ã£o do valor gerado que vocÃª consegue capturar sem travar a venda.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m51-t5-p1">Compara <strong class="text-teal-400">modelos de captura de valor, disposiêÂ§êÂ£o a pagar, unidade econêÂ´mica e simplicidade comercial</strong>. PreêÂ§o nêÂ£o êÂ© custo mais margem: êÂ© a fraêÂ§êÂ£o do valor gerado que vocêÂª consegue capturar sem travar a venda.</p>
 <div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">âš–ï¸</span> Quatro eixos do /pricing</h3>
+<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ê¢Å¡âê¯Â¸Â</span> Quatro eixos do /pricing</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Modelo:</strong> assinatura, por uso, por resultado, licenÃ§a Ãºnica â€” cada um muda quem assume o risco.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>DisposiÃ§Ã£o a pagar:</strong> quanto o problema custa hoje ao cliente (em dinheiro ou horas)? O preÃ§o mora abaixo disso.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Unidade econÃ´mica:</strong> quanto custa servir um cliente vs. quanto ele paga ao longo do tempo.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Simplicidade:</strong> se o cliente precisa de calculadora para entender o preÃ§o, ele nÃ£o compra.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Modelo:</strong> assinatura, por uso, por resultado, licenêÂ§a êÂºnica ê¢â¬â cada um muda quem assume o risco.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>DisposiêÂ§êÂ£o a pagar:</strong> quanto o problema custa hoje ao cliente (em dinheiro ou horas)? O preêÂ§o mora abaixo disso.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Unidade econêÂ´mica:</strong> quanto custa servir um cliente vs. quanto ele paga ao longo do tempo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Simplicidade:</strong> se o cliente precisa de calculadora para entender o preêÂ§o, ele nêÂ£o compra.</span></li>
 </ul>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-teal-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Unidade econÃ´mica</strong> (unit economics) Ã© a conta de um cliente sÃ³: receita que ele traz ao longo da relaÃ§Ã£o menos o custo de conquistÃ¡-lo e servi-lo. Se a unidade dÃ¡ prejuÃ­zo, escalar sÃ³ multiplica o prejuÃ­zo.</p>
+<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Unidade econêÂ´mica</strong> (unit economics) êÂ© a conta de um cliente sêÂ³: receita que ele traz ao longo da relaêÂ§êÂ£o menos o custo de conquistêÂ¡-lo e servi-lo. Se a unidade dêÂ¡ prejuêÂ­zo, escalar sêÂ³ multiplica o prejuêÂ­zo.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/pricing para &lt;oferta&gt;; compare 3 modelos de cobranÃ§a com prÃ³s e contras, estime disposiÃ§Ã£o a pagar a partir do custo atual do problema, mostre a unidade econÃ´mica de cada modelo e recomende o mais simples que fecha a conta</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a recomendaÃ§Ã£o vem com a unidade econÃ´mica aberta (receita por cliente, custo de servir, margem) â€” nÃ£o sÃ³ com o nÃºmero do preÃ§o.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/pricing para &lt;oferta&gt;; compare 3 modelos de cobranêÂ§a com prêÂ³s e contras, estime disposiêÂ§êÂ£o a pagar a partir do custo atual do problema, mostre a unidade econêÂ´mica de cada modelo e recomende o mais simples que fecha a conta</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a recomendaêÂ§êÂ£o vem com a unidade econêÂ´mica aberta (receita por cliente, custo de servir, margem) ê¢â¬â nêÂ£o sêÂ³ com o nêÂºmero do preêÂ§o.</p>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ðŸ“Š</span> Ã‚ncora pelo custo do problema</h3>
-<p class="text-neutral-300 text-sm">Se o cliente perde 2 horas por proposta e faz 10 por mÃªs, o problema custa ~20h/mÃªs. A 100 R$/h, sÃ£o R$ 2.000. Um preÃ§o de R$ 200/mÃªs captura 10% do valor gerado â€” fÃ¡cil de justificar. Calcular isso antes de olhar o preÃ§o do concorrente evita copiar o erro dele.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> êâncora pelo custo do problema</h3>
+<p class="text-neutral-300 text-sm">Se o cliente perde 2 horas por proposta e faz 10 por mêÂªs, o problema custa ~20h/mêÂªs. A 100 R$/h, sêÂ£o R$ 2.000. Um preêÂ§o de R$ 200/mêÂªs captura 10% do valor gerado ê¢â¬â fêÂ¡cil de justificar. Calcular isso antes de olhar o preêÂ§o do concorrente evita copiar o erro dele.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 /monetize -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-1#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ’Ž /monetize â€” converta ativos em receita</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÅ½ /monetize ê¢â¬â converta ativos em receita</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m51-t6-p1">Converte <strong class="text-teal-400">ativos, audiÃªncia, dados, software, conhecimento ou distribuiÃ§Ã£o</strong> em modelos de receita. A pergunta nÃ£o Ã© "o que posso criar para vender", mas "o que jÃ¡ tenho que alguÃ©m pagaria para acessar".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m51-t6-p1">Converte <strong class="text-teal-400">ativos, audiêÂªncia, dados, software, conhecimento ou distribuiêÂ§êÂ£o</strong> em modelos de receita. A pergunta nêÂ£o êÂ© "o que posso criar para vender", mas "o que jêÂ¡ tenho que alguêÂ©m pagaria para acessar".</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6">
-<h4 class="font-bold text-teal-400 mb-4">âœ“ Ativo monetizado</h4>
+<h4 class="font-bold text-teal-400 mb-4">ê¢Åâ Ativo monetizado</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-teal-400">âœ“</span><span>Comunidade de 800 pessoas â†’ plano premium com encontro mensal e material exclusivo.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400">âœ“</span><span>Planilha interna de precificaÃ§Ã£o usada hÃ¡ 3 anos â†’ template vendido + oficina de 2h.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400">âœ“</span><span>Base de dados de fornecedores â†’ relatÃ³rio trimestral pago para o setor.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400">ê¢Åâ</span><span>Comunidade de 800 pessoas ê¢â â plano premium com encontro mensal e material exclusivo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400">ê¢Åâ</span><span>Planilha interna de precificaêÂ§êÂ£o usada hêÂ¡ 3 anos ê¢â â template vendido + oficina de 2h.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400">ê¢Åâ</span><span>Base de dados de fornecedores ê¢â â relatêÂ³rio trimestral pago para o setor.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Ativo desperdiÃ§ado</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Ativo desperdiêÂ§ado</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>AudiÃªncia tratada sÃ³ como alcance para vender produto de terceiro.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Know-how de 10 anos entregue de graÃ§a em call de "bater um papo".</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Software interno que resolveria a dor de 50 concorrentes, mantido em segredo por reflexo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>AudiêÂªncia tratada sêÂ³ como alcance para vender produto de terceiro.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Know-how de 10 anos entregue de graêÂ§a em call de "bater um papo".</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Software interno que resolveria a dor de 50 concorrentes, mantido em segredo por reflexo.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/monetize a partir de &lt;lista dos meus ativos: audiÃªncia, conteÃºdo, dados, ferramentas, relacionamentos&gt;; para cada ativo, 2 formatos de receita possÃ­veis, quem pagaria, esforÃ§o para lanÃ§ar e o mais rÃ¡pido de testar</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> pelo menos uma opÃ§Ã£o pode ser testada em 2 semanas com o que jÃ¡ existe â€” sem construir nada novo.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/monetize a partir de &lt;lista dos meus ativos: audiêÂªncia, conteêÂºdo, dados, ferramentas, relacionamentos&gt;; para cada ativo, 2 formatos de receita possêÂ­veis, quem pagaria, esforêÂ§o para lanêÂ§ar e o mais rêÂ¡pido de testar</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> pelo menos uma opêÂ§êÂ£o pode ser testada em 2 semanas com o que jêÂ¡ existe ê¢â¬â sem construir nada novo.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-<p class="text-neutral-300 text-sm">Rode /monetize uma vez por semestre. Ativos acumulam sem vocÃª perceber â€” a lista de "coisas que jÃ¡ tenho" cresce mais rÃ¡pido que a de "coisas que cobro".</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+<p class="text-neutral-300 text-sm">Rode /monetize uma vez por semestre. Ativos acumulam sem vocêÂª perceber ê¢â¬â a lista de "coisas que jêÂ¡ tenho" cresce mais rêÂ¡pido que a de "coisas que cobro".</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 /businessmodel + /moat -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-1#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">7</span>
-<h2 class="text-2xl font-bold">ðŸ° /businessmodel + /moat â€” modele e defenda</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ÂÂ° /businessmodel + /moat ê¢â¬â modele e defenda</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m51-t7-p1">/businessmodel mapeia <strong class="text-teal-400">como o valor Ã© criado, entregue e capturado</strong>, com custos, canais e vantagens. /moat pergunta o que acontece quando alguÃ©m copiar â€” e quais das oito fontes de defesa vocÃª realmente tem.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m51-t7-p1">/businessmodel mapeia <strong class="text-teal-400">como o valor êÂ© criado, entregue e capturado</strong>, com custos, canais e vantagens. /moat pergunta o que acontece quando alguêÂ©m copiar ê¢â¬â e quais das oito fontes de defesa vocêÂª realmente tem.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
 <tr class="text-left text-teal-400 border-b border-dark-600">
-<th class="py-3 px-4">Fonte de fosso</th><th class="py-3 px-4">Pergunta-teste</th><th class="py-3 px-4">Sinal de que Ã© real</th>
+<th class="py-3 px-4">Fonte de fosso</th><th class="py-3 px-4">Pergunta-teste</th><th class="py-3 px-4">Sinal de que êÂ© real</th>
 </tr>
 </thead>
 <tbody class="text-neutral-300 divide-y divide-dark-600">
-<tr><td class="py-3 px-4">Marca</td><td class="py-3 px-4">O cliente pede pelo nome?</td><td class="py-3 px-4">Busca direta pelo nome &gt; busca genÃ©rica</td></tr>
+<tr><td class="py-3 px-4">Marca</td><td class="py-3 px-4">O cliente pede pelo nome?</td><td class="py-3 px-4">Busca direta pelo nome &gt; busca genêÂ©rica</td></tr>
 <tr><td class="py-3 px-4">Dados</td><td class="py-3 px-4">Cada uso melhora o produto?</td><td class="py-3 px-4">Cliente antigo tem resultado melhor que novo</td></tr>
-<tr><td class="py-3 px-4">Rede</td><td class="py-3 px-4">Cada novo usuÃ¡rio aumenta o valor para os demais?</td><td class="py-3 px-4">Churn cai conforme a base cresce</td></tr>
-<tr><td class="py-3 px-4">Custo de troca</td><td class="py-3 px-4">Sair dÃ³i?</td><td class="py-3 px-4">MigraÃ§Ã£o exige retrabalho, treinamento ou perda de histÃ³rico</td></tr>
-<tr><td class="py-3 px-4">DistribuiÃ§Ã£o / velocidade</td><td class="py-3 px-4">VocÃª chega antes e mais barato?</td><td class="py-3 px-4">CAC menor que o do concorrente, ciclo de release mais curto</td></tr>
+<tr><td class="py-3 px-4">Rede</td><td class="py-3 px-4">Cada novo usuêÂ¡rio aumenta o valor para os demais?</td><td class="py-3 px-4">Churn cai conforme a base cresce</td></tr>
+<tr><td class="py-3 px-4">Custo de troca</td><td class="py-3 px-4">Sair dêÂ³i?</td><td class="py-3 px-4">MigraêÂ§êÂ£o exige retrabalho, treinamento ou perda de histêÂ³rico</td></tr>
+<tr><td class="py-3 px-4">DistribuiêÂ§êÂ£o / velocidade</td><td class="py-3 px-4">VocêÂª chega antes e mais barato?</td><td class="py-3 px-4">CAC menor que o do concorrente, ciclo de release mais curto</td></tr>
 </tbody>
 </table>
-<p class="text-xs text-neutral-500 mt-2">Exemplo didÃ¡tico: fosso Ã© o que vocÃª consegue provar com um sinal, nÃ£o o que escreve no pitch.</p>
+<p class="text-xs text-neutral-500 mt-2">Exemplo didêÂ¡tico: fosso êÂ© o que vocêÂª consegue provar com um sinal, nêÂ£o o que escreve no pitch.</p>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-teal-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Fosso</strong> (moat) Ã© a vantagem que faz a cÃ³pia ser cara, lenta ou inÃºtil. "Ser o primeiro" nÃ£o Ã© fosso â€” Ã© vantagem temporÃ¡ria. Fosso Ã© o que continua valendo depois que o segundo chega.</p>
+<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Fosso</strong> (moat) êÂ© a vantagem que faz a cêÂ³pia ser cara, lenta ou inêÂºtil. "Ser o primeiro" nêÂ£o êÂ© fosso ê¢â¬â êÂ© vantagem temporêÂ¡ria. Fosso êÂ© o que continua valendo depois que o segundo chega.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/businessmodel /moat para &lt;negÃ³cio&gt;; mapa de criaÃ§Ã£o, entrega e captura de valor com custos e canais; depois avalie as 8 fontes de defesa com sinal concreto de cada uma e diga qual fortalecer primeiro</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada fosso "presente" vem com um sinal observÃ¡vel hoje â€” e a lista de fossos ausentes Ã© maior que a de presentes. Se nÃ£o for, desconfie.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/businessmodel /moat para &lt;negêÂ³cio&gt;; mapa de criaêÂ§êÂ£o, entrega e captura de valor com custos e canais; depois avalie as 8 fontes de defesa com sinal concreto de cada uma e diga qual fortalecer primeiro</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada fosso "presente" vem com um sinal observêÂ¡vel hoje ê¢â¬â e a lista de fossos ausentes êÂ© maior que a de presentes. Se nêÂ£o for, desconfie.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 8 /growth -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-8" id="topico-8">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-1#topico-8" id="topico-8">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">8</span>
-<h2 class="text-2xl font-bold">ðŸ“ˆ /growth â€” loops de crescimento</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âË /growth ê¢â¬â loops de crescimento</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m51-t8-p1">Identifica <strong class="text-teal-400">loops, canais, gargalos, mÃ©tricas, experimentos e mecanismos de retenÃ§Ã£o</strong>. Loop Ã© quando a saÃ­da de um ciclo vira entrada do prÃ³ximo: cliente satisfeito indica, indicaÃ§Ã£o vira cliente, cliente indica. Campanha Ã© quando vocÃª empurra â€” e para quando cansa.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m51-t8-p1">Identifica <strong class="text-teal-400">loops, canais, gargalos, mêÂ©tricas, experimentos e mecanismos de retenêÂ§êÂ£o</strong>. Loop êÂ© quando a saêÂ­da de um ciclo vira entrada do prêÂ³ximo: cliente satisfeito indica, indicaêÂ§êÂ£o vira cliente, cliente indica. Campanha êÂ© quando vocêÂª empurra ê¢â¬â e para quando cansa.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">RetenÃ§Ã£o primeiro</h4><p class="text-sm text-neutral-400">Encher um balde furado Ã© a forma mais cara de crescer. Antes de aquisiÃ§Ã£o, mede-se quem fica depois de 30, 60, 90 dias â€” e por quÃª.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">RetenêÂ§êÂ£o primeiro</h4><p class="text-sm text-neutral-400">Encher um balde furado êÂ© a forma mais cara de crescer. Antes de aquisiêÂ§êÂ£o, mede-se quem fica depois de 30, 60, 90 dias ê¢â¬â e por quêÂª.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Encontre o loop que jÃ¡ existe</h4><p class="text-sm text-neutral-400">De onde vieram os Ãºltimos 10 clientes? Se 4 vieram de indicaÃ§Ã£o, esse loop jÃ¡ roda sozinho â€” sÃ³ precisa de combustÃ­vel.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Encontre o loop que jêÂ¡ existe</h4><p class="text-sm text-neutral-400">De onde vieram os êÂºltimos 10 clientes? Se 4 vieram de indicaêÂ§êÂ£o, esse loop jêÂ¡ roda sozinho ê¢â¬â sêÂ³ precisa de combustêÂ­vel.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Ache o gargalo e experimente</h4><p class="text-sm text-neutral-400">Cada loop tem um ponto onde a conversÃ£o cai. Um experimento por vez, com mÃ©trica e prazo â€” nunca cinco ao mesmo tempo.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Ache o gargalo e experimente</h4><p class="text-sm text-neutral-400">Cada loop tem um ponto onde a conversêÂ£o cai. Um experimento por vez, com mêÂ©trica e prazo ê¢â¬â nunca cinco ao mesmo tempo.</p></div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/growth para &lt;negÃ³cio&gt;; retenÃ§Ã£o atual e causa de churn, loops existentes com a conversÃ£o de cada etapa, o gargalo principal, 3 experimentos com mÃ©trica e prazo e a mÃ©trica-norte Ãºnica</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> existe UMA mÃ©trica-norte e cada experimento diz que etapa do loop quer mover â€” experimentos sem etapa sÃ£o campanhas.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/growth para &lt;negêÂ³cio&gt;; retenêÂ§êÂ£o atual e causa de churn, loops existentes com a conversêÂ£o de cada etapa, o gargalo principal, 3 experimentos com mêÂ©trica e prazo e a mêÂ©trica-norte êÂºnica</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> existe UMA mêÂ©trica-norte e cada experimento diz que etapa do loop quer mover ê¢â¬â experimentos sem etapa sêÂ£o campanhas.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Receita composta</h3>
-<p class="text-neutral-300 text-sm">Tese de negÃ³cio completa, direto do documento: <code class="font-mono text-xs">/truth /market /pushback /businessmodel /moat /growth /bet</code>. Fatos primeiro, ataque antes do modelo, aposta com kill criteria no fim.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Receita composta</h3>
+<p class="text-neutral-300 text-sm">Tese de negêÂ³cio completa, direto do documento: <code class="font-mono text-xs">/truth /market /pushback /businessmodel /moat /growth /bet</code>. Fatos primeiro, ataque antes do modelo, aposta com kill criteria no fim.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHÉ-check="modulo-5-1#q1">
-<p class="font-medium mb-4">Auto-verificaÃ§Ã£o rÃ¡pida (opcional): qual Ã© a ordem correta de raciocÃ­nio da famÃ­lia 08?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">PreÃ§o â†’ produto â†’ mercado, porque o preÃ§o define o que dÃ¡ para construir</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Mercado â†’ cliente â†’ posicionamento â†’ oferta â†’ preÃ§o, porque cada decisÃ£o herda a anterior</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Produto â†’ oferta â†’ mercado, porque primeiro se constrÃ³i e depois se descobre quem compra</button>
+<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHê-check="modulo-5-1#q1">
+<p class="font-medium mb-4">Auto-verificaêÂ§êÂ£o rêÂ¡pida (opcional): qual êÂ© a ordem correta de raciocêÂ­nio da famêÂ­lia 08?</p>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">PreêÂ§o ê¢â â produto ê¢â â mercado, porque o preêÂ§o define o que dêÂ¡ para construir</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Mercado ê¢â â cliente ê¢â â posicionamento ê¢â â oferta ê¢â â preêÂ§o, porque cada decisêÂ£o herda a anterior</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Produto ê¢â â oferta ê¢â â mercado, porque primeiro se constrêÂ³i e depois se descobre quem compra</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-teal-900/40 via-dark-800 to-dark-800 rounded-xl border border-teal-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do MÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do MêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Mercado antes do produto</strong><span class="text-neutral-400"> â€” /market e /customer descobrem a dor e quem paga por ela hoje.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Um segmento, uma frase</strong><span class="text-neutral-400"> â€” /segment escolhe por quem comeÃ§ar; /position escreve para quem, qual problema, qual prova.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Oferta Ã© o que se compra</strong><span class="text-neutral-400"> â€” /offer embala promessa, prova e reversÃ£o de risco; /pricing captura fraÃ§Ã£o do valor gerado.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Modelo, fosso e loop</strong><span class="text-neutral-400"> â€” /monetize acha receita nos ativos; /businessmodel e /moat defendem; /growth faz o ciclo se alimentar.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Mercado antes do produto</strong><span class="text-neutral-400"> ê¢â¬â /market e /customer descobrem a dor e quem paga por ela hoje.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Um segmento, uma frase</strong><span class="text-neutral-400"> ê¢â¬â /segment escolhe por quem comeêÂ§ar; /position escreve para quem, qual problema, qual prova.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Oferta êÂ© o que se compra</strong><span class="text-neutral-400"> ê¢â¬â /offer embala promessa, prova e reversêÂ£o de risco; /pricing captura fraêÂ§êÂ£o do valor gerado.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Modelo, fosso e loop</strong><span class="text-neutral-400"> ê¢â¬â /monetize acha receita nos ativos; /businessmodel e /moat defendem; /growth faz o ciclo se alimentar.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-teal-400 mb-2">PrÃ³ximo MÃ³dulo:</h3>
-<p class="text-neutral-300">5.2 - Prototipagem e agentes de IA â€” a tese comercial estÃ¡ de pÃ©; agora construa o mÃ­nimo testÃ¡vel e projete o agente que a entrega.</p>
+<h3 class="font-semibold text-teal-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3>
+<p class="text-neutral-300">5.2 - Prototipagem e agentes de IA ê¢â¬â a tese comercial estêÂ¡ de pêÂ©; agora construa o mêÂ­nimo testêÂ¡vel e projete o agente que a entrega.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para Trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-500 transition-colors" href="modulo-5-2.html">PrÃ³ximo MÃ³dulo â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para Trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-500 transition-colors" href="modulo-5-2.html">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
 </div>
 </div>
 </section>
-<div aria-label="Progresso da trilha 5" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-4" data-ARCKHÉ-meter="trilha:5" role="progressbar">
+<div aria-label="Progresso da trilha 5" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-4" data-ARCKHê-meter="trilha:5" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Trilha 5:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-8" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-8" data-ARCKHê-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Curso:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="Ãndice da pÃ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-2">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">8</span></p>
+<nav aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-2">SeêÂ§êÂ£o <span class="ARCKHê-toc-pos">1</span> de <span class="ARCKHê-toc-total">8</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. /market</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. /customer</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. /segment + /position</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. /offer</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. /pricing</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. /monetize</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-7">7. /businessmodel + /moat</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-8">8. /growth</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. /market</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. /customer</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. /segment + /position</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. /offer</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. /pricing</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. /monetize</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-7">7. /businessmodel + /moat</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-8">8. /growth</a></li>
 </ul>
 </nav>
 </div>
@@ -649,13 +649,13 @@
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-    ARCKHÉ.registerCheck('modulo-5-1#q1', {
+  if (window.ARCKHê && ARCKHê.registerCheck) {
+    ARCKHê.registerCheck('modulo-5-1#q1', {
       answer: 1,
       explain: {
-        0: "PreÃ§o vem depois de saber o que o problema custa ao cliente â€” que sÃ³ se sabe conhecendo mercado e cliente.",
-        1: "Exato â€” posicionamento herda cliente, oferta herda posicionamento, preÃ§o herda oferta. Inverter a ordem Ã© refazer tudo depois.",
-        2: "Construir antes de descobrir quem compra Ã© a principal causa de produto sem mercado."
+        0: "PreêÂ§o vem depois de saber o que o problema custa ao cliente ê¢â¬â que sêÂ³ se sabe conhecendo mercado e cliente.",
+        1: "Exato ê¢â¬â posicionamento herda cliente, oferta herda posicionamento, preêÂ§o herda oferta. Inverter a ordem êÂ© refazer tudo depois.",
+        2: "Construir antes de descobrir quem compra êÂ© a principal causa de produto sem mercado."
       }
     });
   }
@@ -663,7 +663,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ðŸ§­ ARCKHÉ Command Language Â· Curso interativo Â· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHê Command Language êÂ· Curso interativo êÂ· 2026</p>
 </div>
 </footer>
 <script>
@@ -703,7 +703,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

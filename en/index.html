@@ -4,18 +4,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>ARCKHÉ Command Language | Master the 100 commands /</title>
-<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
+<title>ARCKHê Command Language | Master the 100 commands /</title>
+<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
 <!-- ANTI-FOUC: script bloqueante, PRIMEIRO no head, antes do Tailwind e de qualquer estilo -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -24,17 +24,17 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr);
@@ -44,7 +44,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -85,14 +85,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (identico em TODAS as paginas) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-{"course":"ARCKHÉ-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHê-manifest="" type="application/json">
+{"course":"ARCKHê-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegêÂ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negêÂ³cios e monetizaêÂ§êÂ£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaêÂ§êÂ£o & Maestria","modules":[{"id":"6-1","title":"ComunicaêÂ§êÂ£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -206,7 +206,7 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <!-- NAVIGATION (completa em todas as paginas) -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -214,19 +214,19 @@
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html">
-<span class="text-2xl">ðŸ§­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
+<span class="text-2xl">ê°Å¸Â§Â­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Your course journey" type="button">
-<span aria-hidden="true">â—·</span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Your course journey" type="button">
+<span aria-hidden="true">ê¢âÂ·</span>
 <span class="hidden md:inline">My journey</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="curso/trilha1/index.html">
 <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span>
@@ -246,46 +246,46 @@
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors hidden xl:inline-flex" href="curso/trilha6/index.html">
             Mastery
           </a>
-<button aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="Appearance and readability" type="button">
+<button aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" title="Appearance and readability" type="button">
 <svg aria-hidden="true" class="w-5 h-5 text-neutral-300" fill="currentColor" viewbox="0 0 20 20">
 <path d="M10 3a1 1 0 011 1v1a1 1 0 11-2 0V4a1 1 0 011-1zm4.24 3.34l-.71.71a1 1 0 101.42 1.42l.7-.71a1 1 0 10-1.41-1.42zM17 9h-1a1 1 0 100 2h1a1 1 0 100-2zm-3.34 4.24a1 1 0 10-1.42 1.42l.71.7a1 1 0 101.41-1.41l-.7-.71zM10 15a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zm-4.95-2.05l.71-.71a1 1 0 111.41 1.41l-.7.71a1 1 0 01-1.42-1.41zM3 10a1 1 0 011-1h1a1 1 0 110 2H4a1 1 0 01-1-1zm2.34-4.24l.71.71a1 1 0 11-1.41 1.41l-.71-.7a1 1 0 111.41-1.42z"></path>
 <circle cx="10" cy="10" r="3"></circle>
 </svg>
 </button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="">
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark">Dark</button>
-<button data-ARCKHÉ-set-theme="claro">Clear</button>
-<button data-ARCKHÉ-set-theme="sepia">Sepia</button>
-<button data-ARCKHÉ-set-theme="foco">Focus</button>
-<button data-ARCKHÉ-set-theme="contraste">Contrast</button>
+<div class="ARCKHê-appearance-pop" data-ARCKHê-appearance="">
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-theme="ARCKHê-dark">Dark</button>
+<button data-ARCKHê-set-theme="claro">Clear</button>
+<button data-ARCKHê-set-theme="sepia">Sepia</button>
+<button data-ARCKHê-set-theme="foco">Focus</button>
+<button data-ARCKHê-set-theme="contraste">Contrast</button>
 </div>
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter">Inter</button>
-<button data-ARCKHÉ-set-font="system">System</button>
-<button data-ARCKHÉ-set-font="leitura">Reading</button>
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-font="inter">Inter</button>
+<button data-ARCKHê-set-font="system">System</button>
+<button data-ARCKHê-set-font="leitura">Reading</button>
 </div>
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-fontscale="100">A</button>
-<button data-ARCKHÉ-set-fontscale="112">A+</button>
-<button data-ARCKHÉ-set-fontscale="125">A++</button>
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-fontscale="100">A</button>
+<button data-ARCKHê-set-fontscale="112">A+</button>
+<button data-ARCKHê-set-fontscale="125">A++</button>
 </div>
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60">Narrow</button>
-<button data-ARCKHÉ-set-linewidth="68">Medium</button>
-<button data-ARCKHÉ-set-linewidth="75">Broad</button>
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-linewidth="60">Narrow</button>
+<button data-ARCKHê-set-linewidth="68">Medium</button>
+<button data-ARCKHê-set-linewidth="75">Broad</button>
 </div>
-<div class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-leading="1.45">Compact</button>
-<button data-ARCKHÉ-set-leading="1.7">Comfortable</button>
+<div class="ARCKHê-segment">
+<button data-ARCKHê-set-leading="1.45">Compact</button>
+<button data-ARCKHê-set-leading="1.7">Comfortable</button>
 </div>
-<div class="ARCKHÉ-accent-grid">
-<button data-ARCKHÉ-set-accent="emerald" title="Emerald"></button>
-<button data-ARCKHÉ-set-accent="blue" title="Blue"></button>
-<button data-ARCKHÉ-set-accent="purple" title="Purple"></button>
-<button data-ARCKHÉ-set-accent="amber" title="Amber"></button>
-<button data-ARCKHÉ-set-accent="teal" title="Teal"></button>
-<button data-ARCKHÉ-set-accent="rose" title="Pink"></button>
+<div class="ARCKHê-accent-grid">
+<button data-ARCKHê-set-accent="emerald" title="Emerald"></button>
+<button data-ARCKHê-set-accent="blue" title="Blue"></button>
+<button data-ARCKHê-set-accent="purple" title="Purple"></button>
+<button data-ARCKHê-set-accent="amber" title="Amber"></button>
+<button data-ARCKHê-set-accent="teal" title="Teal"></button>
+<button data-ARCKHê-set-accent="rose" title="Pink"></button>
 </div>
 </div>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
@@ -305,17 +305,17 @@
 <header class="bg-gradient-to-br from-yellow-900/20 via-dark-800 to-dark-800 py-16 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-4 border border-primary/40">
-          INTERACTIVE COURSE Â· DSL v0.1
+          INTERACTIVE COURSE êÂ· DSL v0.1
         </span>
-<h1 class="text-4xl sm:text-5xl font-bold mb-4">ðŸ§­ ARCKHÉ Command Language</h1>
-<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-ARCKHÉ-block="landing-hero-p1">
+<h1 class="text-4xl sm:text-5xl font-bold mb-4">ê°Å¸Â§Â­ ARCKHê Command Language</h1>
+<p class="text-lg text-neutral-400 max-w-3xl mb-2" data-ARCKHê-block="landing-hero-p1">
           An operational language for <strong class="text-primary">100 commands</strong> that controls how AI models and
           agents <strong class="text-primary">research, verify, analyze, critique, decide, plan,
           execute, and communicate</strong>.
         </p>
-<p class="text-neutral-400 max-w-3xl mb-8" data-ARCKHÉ-block="landing-hero-p2">
+<p class="text-neutral-400 max-w-3xl mb-8" data-ARCKHê-block="landing-hero-p2">
           New here? One <strong>DSL</strong> (<em>Domain-Specific Language</em>) is a small language built for a
-          specific domainâ€”here, the domain is <strong>direct AI with precision</strong>. You type
+          specific domainê¢â¬âhere, the domain is <strong>direct AI with precision</strong>. You type
           <code class="font-mono text-sm bg-dark-700/60 px-1.5 py-0.5 rounded text-sky-400">/comando</code>, and the command
           carries a complete work protocol.
         </p>
@@ -323,17 +323,17 @@
 <div class="max-w-xl mb-8 bg-dark-800/60 rounded-xl border border-dark-600 p-4">
 <div class="flex items-center justify-between mb-2">
 <span class="text-sm font-semibold text-neutral-300">Your course progress</span>
-<span class="text-xs text-neutral-500" data-ARCKHÉ-meter-frac="">0 of 94</span>
+<span class="text-xs text-neutral-500" data-ARCKHê-meter-frac="">0 of 94</span>
 </div>
-<div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter" data-ARCKHê-meter="curso" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-primary font-bold text-lg w-14" data-ARCKHÉ-meter-pct="">0%</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-primary font-bold text-lg w-14" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
 </div>
 </div>
 <div class="mt-3 flex flex-wrap gap-3">
-<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 text-neutral-200 hover:bg-dark-600 transition-colors text-sm font-semibold" onclick="if(window.ARCKHÉ&amp;&amp;ARCKHÉ.resume){ARCKHÉ.resume()}else{location.href='curso/trilha1/modulo-1-1.html'}" type="button">
-<span aria-hidden="true">â—·</span> Continue where I left off
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 text-neutral-200 hover:bg-dark-600 transition-colors text-sm font-semibold" onclick="if(window.ARCKHê&amp;&amp;ARCKHê.resume){ARCKHê.resume()}else{location.href='curso/trilha1/modulo-1-1.html'}" type="button">
+<span aria-hidden="true">ê¢âÂ·</span> Continue where I left off
             </button>
 <a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" href="#receitas">
               View quick recipes
@@ -348,7 +348,7 @@
 </div>
 </div>
 </header>
-<!-- HERO SVG: um objetivo entra, uma cadeia de comandos opera, uma decisÃ£o sai -->
+<!-- HERO SVG: um objetivo entra, uma cadeia de comandos opera, uma decisêÂ£o sai -->
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
 <div class="rounded-2xl border border-primary/40 bg-dark-900/40 p-3 sm:p-4 overflow-hidden">
 <svg aria-label="Diagram: an objective enters on the left, passes through ten language commands organized as parallel agents, and converges on a verified decision on the right" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
@@ -390,7 +390,7 @@
 <g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="63"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="84">/research</text></g>
 <g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="104"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="125">/analyze</text></g>
 <g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="145"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="166">/redteam</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="186"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="207">/decide â€¦</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="186"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="207">/decide ê¢â¬Â¦</text></g>
 </g>
 <g filter="url(#land-glow)">
 <rect fill="#26201a" height="68" rx="14" stroke="url(#land-grad)" stroke-width="2" width="156" x="800" y="86"></rect>
@@ -409,84 +409,84 @@
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-6 transition-colors" href="curso/trilha1/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full">TRACK 1</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~2h20</span>
+<span class="text-xs text-neutral-500">2 modules êÂ· ~2h20</span>
 </div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ðŸ§­ Language Fundamentals</h3>
-<p class="text-neutral-400 text-sm mb-4">Syntax, the 10 rules, chains and presetsâ€”and the family of truth and verification that supports everything else.</p>
-<div aria-label="Track 1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:1" role="progressbar">
+<h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ê°Å¸Â§Â­ Language Fundamentals</h3>
+<p class="text-neutral-400 text-sm mb-4">Syntax, the 10 rules, chains and presetsê¢â¬âand the family of truth and verification that supports everything else.</p>
+<div aria-label="Track 1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter" data-ARCKHê-meter="trilha:1" role="progressbar">
 <div class="flex items-center gap-2">
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 15</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 of 15</span>
 </div>
 </div>
 </a>
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-6 transition-colors" href="curso/trilha2/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full">TRACK 2</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~2h30</span>
+<span class="text-xs text-neutral-500">2 modules êÂ· ~2h30</span>
 </div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ðŸ›°ï¸ Research &amp; Analysis</h3>
+<h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ê°Å¸âºÂ°ê¯Â¸Â Research &amp; Analysis</h3>
 <p class="text-neutral-400 text-sm mb-4">Conduct structured research, detect weak signals, map ecosystems, and turn raw information into a coherent view.</p>
-<div aria-label="Track 2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:2" role="progressbar">
+<div aria-label="Track 2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter" data-ARCKHê-meter="trilha:2" role="progressbar">
 <div class="flex items-center gap-2">
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 16</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 of 16</span>
 </div>
 </div>
 </a>
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-6 transition-colors" href="curso/trilha3/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full">TRACK 3</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~2h30</span>
+<span class="text-xs text-neutral-500">2 modules êÂ· ~2h30</span>
 </div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">ðŸ¥Š Critique &amp; Decision</h3>
-<p class="text-neutral-400 text-sm mb-4">Personal red team, premortem, biasesâ€”and the decision-making arsenal: ranking, scoring, matrix, Pareto, and bets.</p>
-<div aria-label="Track 3 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:3" role="progressbar">
+<h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">ê°Å¸Â¥Å  Critique &amp; Decision</h3>
+<p class="text-neutral-400 text-sm mb-4">Personal red team, premortem, biasesê¢â¬âand the decision-making arsenal: ranking, scoring, matrix, Pareto, and bets.</p>
+<div aria-label="Track 3 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter" data-ARCKHê-meter="trilha:3" role="progressbar">
 <div class="flex items-center gap-2">
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 16</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 of 16</span>
 </div>
 </div>
 </a>
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-6 transition-colors" href="curso/trilha4/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full">TRACK 4</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~2h30</span>
+<span class="text-xs text-neutral-500">2 modules êÂ· ~2h30</span>
 </div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-amber-400 transition-colors">ðŸ“ Planning &amp; Execution</h3>
-<p class="text-neutral-400 text-sm mb-4">Blueprint, roadmap, architecture, and SOPsâ€”then execute, prioritize, monitor, and review against criteria.</p>
-<div aria-label="Track 4 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:4" role="progressbar">
+<h3 class="text-xl font-bold mb-2 group-hover:text-amber-400 transition-colors">ê°Å¸âÂ Planning &amp; Execution</h3>
+<p class="text-neutral-400 text-sm mb-4">Blueprint, roadmap, architecture, and SOPsê¢â¬âthen execute, prioritize, monitor, and review against criteria.</p>
+<div aria-label="Track 4 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter" data-ARCKHê-meter="trilha:4" role="progressbar">
 <div class="flex items-center gap-2">
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 16</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 of 16</span>
 </div>
 </div>
 </a>
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-teal-500/30 p-6 transition-colors" href="curso/trilha5/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-teal-500/20 text-teal-400 text-xs font-semibold rounded-full">TRACK 5</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~2h30</span>
+<span class="text-xs text-neutral-500">2 modules êÂ· ~2h30</span>
 </div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-teal-400 transition-colors">ðŸ’¼ Business &amp; applied AI</h3>
-<p class="text-neutral-400 text-sm mb-4">Market, offer, pricing, and moatâ€”and building AI products and agents with eval and guardrails.</p>
-<div aria-label="Track 5 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:5" role="progressbar">
+<h3 class="text-xl font-bold mb-2 group-hover:text-teal-400 transition-colors">ê°Å¸âÂ¼ Business &amp; applied AI</h3>
+<p class="text-neutral-400 text-sm mb-4">Market, offer, pricing, and moatê¢â¬âand building AI products and agents with eval and guardrails.</p>
+<div aria-label="Track 5 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter" data-ARCKHê-meter="trilha:5" role="progressbar">
 <div class="flex items-center gap-2">
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 16</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 of 16</span>
 </div>
 </div>
 </a>
 <a class="group block bg-dark-800 rounded-xl border border-dark-600 hover:border-rose-500/30 p-6 transition-colors" href="curso/trilha6/index.html">
 <div class="flex items-center justify-between mb-3">
 <span class="px-3 py-1 bg-rose-500/20 text-rose-400 text-xs font-semibold rounded-full">TRACK 6</span>
-<span class="text-xs text-neutral-500">2 modules Â· ~2h15</span>
+<span class="text-xs text-neutral-500">2 modules êÂ· ~2h15</span>
 </div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-rose-400 transition-colors">ðŸ—£ï¸ Communication &amp; Mastery</h3>
-<p class="text-neutral-400 text-sm mb-4">Executive brief, progressive instruction, and audience adaptationâ€”plus chains, presets, and the v0.2 roadmap.</p>
-<div aria-label="Track 6 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter" data-ARCKHÉ-meter="trilha:6" role="progressbar">
+<h3 class="text-xl font-bold mb-2 group-hover:text-rose-400 transition-colors">ê°Å¸âÂ£ê¯Â¸Â Communication &amp; Mastery</h3>
+<p class="text-neutral-400 text-sm mb-4">Executive brief, progressive instruction, and audience adaptationê¢â¬âplus chains, presets, and the v0.2 roadmap.</p>
+<div aria-label="Track 6 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter" data-ARCKHê-meter="trilha:6" role="progressbar">
 <div class="flex items-center gap-2">
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 15</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 of 15</span>
 </div>
 </div>
 </a>
@@ -508,14 +508,14 @@
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center"><span class="text-primary font-bold">2</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Mark as read and track your progress</h4>
-<p class="text-neutral-300 text-sm">Progress appears at three levelsâ€”module, track, and entire courseâ€”and is saved in your browser. No account required.</p>
+<p class="text-neutral-300 text-sm">Progress appears at three levelsê¢â¬âmodule, track, and entire courseê¢â¬âand is saved in your browser. No account required.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center"><span class="text-primary font-bold">3</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Return through My Journey</h4>
-<p class="text-neutral-300 text-sm">The dashboard brings together where you left off, your open questions, and your notesâ€”with export/import in <code class="font-mono text-xs">.json</code> to take your study to another computer.</p>
+<p class="text-neutral-300 text-sm">The dashboard brings together where you left off, your open questions, and your notesê¢â¬âwith export/import in <code class="font-mono text-xs">.json</code> to take your study to another computer.</p>
 </div>
 </div>
 </div>
@@ -523,20 +523,20 @@
 <!-- RECEITAS COPY-RUN -->
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16" id="receitas">
 <h2 class="text-2xl font-bold mb-2">Recipes to use today</h2>
-<p class="text-neutral-400 mb-6 max-w-3xl">Official compositions from the language itself. Paste the line into your agent, replace whatâ€™s marked, and compare the response with the expected output pattern.</p>
+<p class="text-neutral-400 mb-6 max-w-3xl">Official compositions from the language itself. Paste the line into your agent, replace whatê¢â¬â¢s marked, and compare the response with the expected output pattern.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
 <div class="p-6 border-b border-dark-600">
-<h3 class="text-lg font-semibold text-primary mb-1">ðŸŽ¯ Reliable decisions</h3>
+<h3 class="text-lg font-semibold text-primary mb-1">ê°Å¸Å½Â¯ Reliable decisions</h3>
 <p class="text-sm text-neutral-400">Objective: turn a vague choice into a recommendation with evidence, explicit gaps, and adversarial critique.</p>
 </div>
 <div class="p-6">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/research /truth /gaps /pushback /rank criteria=<seus critÃ©rios="" por="" separados="" vÃ­rgula=""> /decide sobre <a decisÃ£o="" precisa="" que="" tomar="" vocÃª=""></a></seus></pre>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/research /truth /gaps /pushback /rank criteria=<seus critêÂ©rios="" por="" separados="" vêÂ­rgula=""> /decide sobre <a decisêÂ£o="" precisa="" que="" tomar="" vocêÂª=""></a></seus></pre>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the response must separate facts from inferences, list gaps, include a serious challenge to your idea, and end with a justified ranking and final recommendation.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
 <div class="p-6 border-b border-dark-600">
-<h3 class="text-lg font-semibold text-teal-400 mb-1">ðŸ—ï¸ Agent architecture</h3>
+<h3 class="text-lg font-semibold text-teal-400 mb-1">ê°Å¸Ââê¯Â¸Â Agent architecture</h3>
 <p class="text-sm text-neutral-400">Objective: specify a complete agent before writing the first line of the prompt.</p>
 </div>
 <div class="p-6">
@@ -546,7 +546,7 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden">
 <div class="p-6 border-b border-dark-600">
-<h3 class="text-lg font-semibold text-purple-400 mb-1">ðŸ›¡ï¸ Truthfulness audit</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-1">ê°Å¸âºÂ¡ê¯Â¸Â Truthfulness audit</h3>
 <p class="text-sm text-neutral-400">Objective: check a text full of claims before publishing it or making a decision based on it.</p>
 </div>
 <div class="p-6">
@@ -558,26 +558,26 @@
 <!-- RESUMO / CTA FINAL -->
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
 <div class="bg-gradient-to-br from-yellow-900/20 via-dark-800 to-dark-800 rounded-xl border border-primary/40 p-8">
-<h2 class="text-2xl font-bold mb-4">ðŸŽ“ Where to start</h2>
+<h2 class="text-2xl font-bold mb-4">ê°Å¸Å½â Where to start</h2>
 <div class="space-y-3 mb-8">
 <div class="flex items-start space-x-3">
-<span class="text-primary mt-1">âœ“</span>
-<div><strong class="text-white">Never used commands /</strong><span class="text-neutral-400"> â€” start with Track 1, Module 1.1: in 65 minutes, youâ€™ll master the entire grammar.</span></div>
+<span class="text-primary mt-1">ê¢Åâ</span>
+<div><strong class="text-white">Never used commands /</strong><span class="text-neutral-400"> ê¢â¬â start with Track 1, Module 1.1: in 65 minutes, youê¢â¬â¢ll master the entire grammar.</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-primary mt-1">âœ“</span>
-<div><strong class="text-white">Already uses AI at work</strong><span class="text-neutral-400"> â€” go straight to the tracks that address your bottleneck: poor research (T2), weak decisions (T3), chaotic execution (T4).</span></div>
+<span class="text-primary mt-1">ê¢Åâ</span>
+<div><strong class="text-white">Already uses AI at work</strong><span class="text-neutral-400"> ê¢â¬â go straight to the tracks that address your bottleneck: poor research (T2), weak decisions (T3), chaotic execution (T4).</span></div>
 </div>
 <div class="flex items-start space-x-3">
-<span class="text-primary mt-1">âœ“</span>
-<div><strong class="text-white">Builds products and agents</strong><span class="text-neutral-400"> â€” Track 5 covers everything from MVP to guardrail, with evals before scaling.</span></div>
+<span class="text-primary mt-1">ê¢Åâ</span>
+<div><strong class="text-white">Builds products and agents</strong><span class="text-neutral-400"> ê¢â¬â Track 5 covers everything from MVP to guardrail, with evals before scaling.</span></div>
 </div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-primary text-gray-900 rounded-lg font-bold hover:bg-yellow-300 transition-colors" href="curso/trilha1/index.html">
-            Start with Track 1 â†’
+            Start with Track 1 ê¢â â
           </a>
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../ref/ARCKHÉ_Command_Language_DSL_v0.1.md">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../ref/ARCKHê_Command_Language_DSL_v0.1.md">
             Read the original reference
           </a>
 </div>
@@ -586,7 +586,7 @@
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ðŸ§­ ARCKHÉ Command Language â€” Interactive Course Â· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHê Command Language ê¢â¬â Interactive Course êÂ· 2026</p>
 </div>
 </footer>
 <!-- SCRIPTS: nucleo v1 -> learn.js -> init -->
@@ -613,8 +613,8 @@
   </script>
 <script src="../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
+      window.ARCKHê.init();
     }
   </script>
 </body>

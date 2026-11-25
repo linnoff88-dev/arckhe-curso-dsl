@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Module 4.1 â€” Planning and architecture | ARCKHÉ Command Language</title>
-<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
+<title>Module 4.1 ê¢â¬â Planning and architecture | ARCKHê Command Language</title>
+<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHÉ-manifest="" type="application/json">
-{"course":"ARCKHÉ-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHê-manifest="" type="application/json">
+{"course":"ARCKHê-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegêÂ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negêÂ³cios e monetizaêÂ§êÂ£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaêÂ§êÂ£o & Maestria","modules":[{"id":"6-1","title":"ComunicaêÂ§êÂ£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -161,25 +161,25 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ§­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
+<span class="text-2xl">ê°Å¸Â§Â­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Your course journey" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">My journey</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Your course journey" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">My journey</span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Research</span></a>
@@ -203,23 +203,23 @@
 <span class="text-amber-400">Module 4.1</span>
 </div>
 </nav>
-<article data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4" id="modulo-4-1">
+<article data-ARCKHê-module="4-1" data-ARCKHê-track="4" id="modulo-4-1">
 <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MODULE 4.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ“ Planning and architecture</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHÉ-block="m4-1-head">The commands in family 06: turn an objective into a plan with verifiable steps, map dependencies, design the structure, and wrap everything in a repeatable procedure.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ Planning and architecture</h1>
+<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHê-block="m4-1-head">The commands in family 06: turn an objective into a plan with verifiable steps, map dependencies, design the structure, and wrap everything in a repeatable procedure.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">8</div><div class="text-xs text-neutral-400">Topics</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">75</div><div class="text-xs text-neutral-400">Minutes</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Intermediate</div><div class="text-xs text-neutral-400">Level</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Practice</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
-<div aria-label="Module 4.1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="modulo:4-1" role="progressbar">
+<div aria-label="Module 4.1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter mt-6 max-w-md" data-ARCKHê-meter="modulo:4-1" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-amber-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 8</span>
+<span class="text-amber-400 font-bold w-12" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 of 8</span>
 </div>
 </div>
 </div>
@@ -228,75 +228,75 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /blueprint -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ—ï¸ /blueprint â€” turn an objective into an executable plan</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Ââê¯Â¸Â /blueprint ê¢â¬â turn an objective into an executable plan</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m41-t1-p1">The parent command for family 06. It takes an objective and returns <strong class="text-amber-400">steps, dependencies, resources, owners, metrics, risks, and the next action</strong> â€” the seven fields that separate a plan from a wish list.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m41-t1-p1">The parent command for family 06. It takes an objective and returns <strong class="text-amber-400">steps, dependencies, resources, owners, metrics, risks, and the next action</strong> ê¢â¬â the seven fields that separate a plan from a wish list.</p>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ðŸ§±</span> The 7 fields in a blueprint</h3>
+<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â±</span> The 7 fields in a blueprint</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Steps:</strong> each one with a named deliverable â€” "published landing page," not "work on the landing page."</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Dependencies and resources:</strong> what needs to exist beforehand and who/what gets used.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Metrics and risks:</strong> how to know it worked and what could bring it down.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Next action:</strong> the one thing you can do today â€” without it, the plan is just decoration.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Steps:</strong> each one with a named deliverable ê¢â¬â "published landing page," not "work on the landing page."</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Dependencies and resources:</strong> what needs to exist beforehand and who/what gets used.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Metrics and risks:</strong> how to know it worked and what could bring it down.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Next action:</strong> the one thing you can do today ê¢â¬â without it, the plan is just decoration.</span></li>
 </ul>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-amber-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>Deliverable</strong> is a deliverable that either exists or doesnâ€™t: a file, a live page, a signed contract, a target number reached. If you canâ€™t point to it and say "itâ€™s here," itâ€™s not a deliverable, itâ€™s an activity.</p>
+<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>Deliverable</strong> is a deliverable that either exists or doesnê¢â¬â¢t: a file, a live page, a signed contract, a target number reached. If you canê¢â¬â¢t point to it and say "itê¢â¬â¢s here," itê¢â¬â¢s not a deliverable, itê¢â¬â¢s an activity.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ê°Å¸Å½Â¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/blueprint para &lt;objetivo em uma frase, com prazo&gt;; etapas com entregÃ¡vel, dependÃªncias, recursos, responsÃ¡vel, mÃ©trica de sucesso, 3 riscos e a prÃ³xima aÃ§Ã£o de hoje</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> each step has a noun (the deliverable), and the "next action" fits into an afternoon â€” if it takes a month, it's a disguised step.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/blueprint para &lt;objetivo em uma frase, com prazo&gt;; etapas com entregêÂ¡vel, dependêÂªncias, recursos, responsêÂ¡vel, mêÂ©trica de sucesso, 3 riscos e a prêÂ³xima aêÂ§êÂ£o de hoje</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> each step has a noun (the deliverable), and the "next action" fits into an afternoon ê¢â¬â if it takes a month, it's a disguised step.</p>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
-<h4 class="font-bold text-amber-400 mb-4">âœ“ Executable blueprint</h4>
+<h4 class="font-bold text-amber-400 mb-4">ê¢Åâ Executable blueprint</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>"Step 2: registration form live, tested with 5 people â€” depends on step 1, owner: Ana, by 12/09."</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>Next action: â€œcreate the form in Tally and send the link to the group.â€</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">ê¢Åâ</span><span>"Step 2: registration form live, tested with 5 people ê¢â¬â depends on step 1, owner: Ana, by 12/09."</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">ê¢Åâ</span><span>Next action: ê¢â¬Åcreate the form in Tally and send the link to the group.ê¢â¬Â</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Wish list</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Wish list</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Phase 2: engage the community" â€” no deliverable, no owner, no date.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Next action: â€œalign with the teamâ€â€”a meeting isnâ€™t an action; itâ€™s postponement with an agenda.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Phase 2: engage the community" ê¢â¬â no deliverable, no owner, no date.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Next action: ê¢â¬Åalign with the teamê¢â¬Âê¢â¬âa meeting isnê¢â¬â¢t an action; itê¢â¬â¢s postponement with an agenda.</span></li>
 </ul>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /roadmap + /milestones -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸ—ºï¸ /roadmap + /milestones â€” verifiable sequence</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂºê¯Â¸Â /roadmap + /milestones ê¢â¬â verifiable sequence</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m41-t2-p1">/roadmap organizes the plan in the <strong class="text-amber-400">time</strong> â€” horizons, milestones, and deliverables in sequence. /milestones defines the milestones with <strong class="text-amber-400">completion criterion</strong>: a point where you can say "weâ€™ve arrived" without debate.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m41-t2-p1">/roadmap organizes the plan in the <strong class="text-amber-400">time</strong> ê¢â¬â horizons, milestones, and deliverables in sequence. /milestones defines the milestones with <strong class="text-amber-400">completion criterion</strong>: a point where you can say "weê¢â¬â¢ve arrived" without debate.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Time horizons, not exact dates</h4><p class="text-sm text-neutral-400">Now (2 weeks) Â· Next (1-2 months) Â· Later (quarter). The farther out, the thicker the line.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Time horizons, not exact dates</h4><p class="text-sm text-neutral-400">Now (2 weeks) êÂ· Next (1-2 months) êÂ· Later (quarter). The farther out, the thicker the line.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Milestones with binary criteria</h4><p class="text-sm text-neutral-400">"Milestone 1: 10 paying customers" â€” reached or not reached. "Milestone 1: mature product" isnâ€™t a milestone, itâ€™s an opinion.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Milestones with binary criteria</h4><p class="text-sm text-neutral-400">"Milestone 1: 10 paying customers" ê¢â¬â reached or not reached. "Milestone 1: mature product" isnê¢â¬â¢t a milestone, itê¢â¬â¢s an opinion.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div>
@@ -304,33 +304,33 @@
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ê°Å¸Å½Â¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/roadmap /milestones para &lt;projeto&gt;; horizontes agora/em seguida/depois, 3-5 marcos com critÃ©rio binÃ¡rio de conclusÃ£o e as entregas que cada marco exige</pre>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/roadmap /milestones para &lt;projeto&gt;; horizontes agora/em seguida/depois, 3-5 marcos com critêÂ©rio binêÂ¡rio de conclusêÂ£o e as entregas que cada marco exige</pre>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> you can strike out a milestone without calling a meeting to decide whether it was reached.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
-<p class="text-neutral-300 text-sm">Ask for the roadmap with the question "what needs to be true in 30 days for the 90-day milestone to be possible?" This forces the model to work backward â€” and exposes optimistic milestones.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Practical tip</h3>
+<p class="text-neutral-300 text-sm">Ask for the roadmap with the question "what needs to be true in 30 days for the 90-day milestone to be possible?" This forces the model to work backward ê¢â¬â and exposes optimistic milestones.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /dependencies -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ”— /dependencies â€” map prerequisites</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ââ /dependencies ê¢â¬â map prerequisites</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m41-t3-p1">Identifies prerequisites, blockers, execution order, and <strong class="text-amber-400">external dependencies</strong> â€” those outside your control, and therefore in charge of the entire schedule.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m41-t3-p1">Identifies prerequisites, blockers, execution order, and <strong class="text-amber-400">external dependencies</strong> ê¢â¬â those outside your control, and therefore in charge of the entire schedule.</p>
 <div class="bg-dark-700/40 border-l-4 border-amber-500/40 rounded-r-lg px-4 py-3 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>Critical path</strong> is the longest sequence of dependent tasks in the project. Any delay along it delays the end; a delay outside it may change nothing. Knowing where it runs tells you where attention is worth spending.</p>
 </div>
@@ -350,67 +350,67 @@
 <p class="text-xs text-neutral-500 mt-2">Teaching example: the unpredictable external dependency is what determines whether the deadline is realistic.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ê°Å¸Å½Â¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/dependencies para &lt;plano ou lista de etapas&gt;; classifique cada dependÃªncia como interna, externa previsÃ­vel ou externa imprevisÃ­vel, marque o caminho crÃ­tico e sugira o que disparar hoje</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> external factors appear at the top of the "act today" list â€” if they're at the bottom, the map is upside down.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/dependencies para &lt;plano ou lista de etapas&gt;; classifique cada dependêÂªncia como interna, externa previsêÂ­vel ou externa imprevisêÂ­vel, marque o caminho crêÂ­tico e sugira o que disparar hoje</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> external factors appear at the top of the "act today" list ê¢â¬â if they're at the bottom, the map is upside down.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 /resources -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ‘¥ /resources â€” estimate people, data, and budget</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ¥ /resources ê¢â¬â estimate people, data, and budget</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m41-t4-p1">Estimates people, tools, data, budget, infrastructure, and <strong class="text-amber-400">knowledge</strong> necessary. The last category is the one everyone forgets â€” and the one that causes the most delays.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m41-t4-p1">Estimates people, tools, data, budget, infrastructure, and <strong class="text-amber-400">knowledge</strong> necessary. The last category is the one everyone forgets ê¢â¬â and the one that causes the most delays.</p>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ðŸ§°</span> Six categories, one question each</h3>
+<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â°</span> Six categories, one question each</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>People:</strong> how many hours from whom, in which week?</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Tools and infrastructure:</strong> what we already have, and what requires a subscription or setup.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Data:</strong> do they exist, are they clean, can someone access them?</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Budget:</strong> how much cash goes out before the first return?</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Knowledge:</strong> what no one here knows how to do yet â€” and how long it takes to learn or hire for it.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>People:</strong> how many hours from whom, in which week?</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Tools and infrastructure:</strong> what we already have, and what requires a subscription or setup.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Data:</strong> do they exist, are they clean, can someone access them?</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Budget:</strong> how much cash goes out before the first return?</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Knowledge:</strong> what no one here knows how to do yet ê¢â¬â and how long it takes to learn or hire for it.</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ê°Å¸Å½Â¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/resources para &lt;plano&gt;; estime por categoria (pessoas, ferramentas, dados, orÃ§amento, infra, conhecimento), marque o que jÃ¡ existe vs. o que falta e o gap mais caro</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the â€œknowledgeâ€ column isnâ€™t empty. If it is, the model assumed your team knows everything â€” and it doesnâ€™t.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/resources para &lt;plano&gt;; estime por categoria (pessoas, ferramentas, dados, orêÂ§amento, infra, conhecimento), marque o que jêÂ¡ existe vs. o que falta e o gap mais caro</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the ê¢â¬Åknowledgeê¢â¬Â column isnê¢â¬â¢t empty. If it is, the model assumed your team knows everything ê¢â¬â and it doesnê¢â¬â¢t.</p>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ðŸ“Š</span> 40% rule</h3>
-<p class="text-neutral-300 text-sm">Initial effort estimates for software and content projects tend to run 30% to 50% overâ€”even on experienced teams. Itâ€™s not a moral failing; itâ€™s an asymmetry: what we donâ€™t know we donâ€™t know isnâ€™t counted. Ask for the estimate, then ask, â€œWhat would make this cost twice as much?â€</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> 40% rule</h3>
+<p class="text-neutral-300 text-sm">Initial effort estimates for software and content projects tend to run 30% to 50% overê¢â¬âeven on experienced teams. Itê¢â¬â¢s not a moral failing; itê¢â¬â¢s an asymmetry: what we donê¢â¬â¢t know we donê¢â¬â¢t know isnê¢â¬â¢t counted. Ask for the estimate, then ask, ê¢â¬ÅWhat would make this cost twice as much?ê¢â¬Â</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 /architecture -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ§± /architecture â€” design components and interfaces</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â± /architecture ê¢â¬â design components and interfaces</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m41-t5-p1">Define <strong class="text-amber-400">components, interfaces, flows, responsibilities, and structural decisions</strong>. This applies to software, but also to an operation, a course, or a business: anything with parts that interact has architecture.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m41-t5-p1">Define <strong class="text-amber-400">components, interfaces, flows, responsibilities, and structural decisions</strong>. This applies to software, but also to an operation, a course, or a business: anything with parts that interact has architecture.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Planning assembly line: the goal goes in on the left, passes through the blueprint, dependencies, and architecture boxes, and comes out on the right as an SOP with a checklist; below each box is the corresponding command" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -425,216 +425,216 @@
 <text fill="#fcd34d" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="100" y="122">vague, ambitious</text>
 <path d="M170,105 L225,105" fill="none" marker-end="url(#m41-ah)" opacity="0.7" stroke="#fbbf24" stroke-width="1.8"></path>
 <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-<g class="wf-a"><rect fill="#1f1604" height="66" rx="12" stroke="#fbbf24" stroke-width="2" width="150" x="232" y="72"></rect><text fill="#fde68a" text-anchor="middle" x="307" y="100">Plan</text><text fill="#fcd34d" font-size="11.5" font-weight="500" text-anchor="middle" x="307" y="120">/blueprint Â· /roadmap</text></g>
+<g class="wf-a"><rect fill="#1f1604" height="66" rx="12" stroke="#fbbf24" stroke-width="2" width="150" x="232" y="72"></rect><text fill="#fde68a" text-anchor="middle" x="307" y="100">Plan</text><text fill="#fcd34d" font-size="11.5" font-weight="500" text-anchor="middle" x="307" y="120">/blueprint êÂ· /roadmap</text></g>
 <path d="M382,105 L437,105" fill="none" marker-end="url(#m41-ah)" opacity="0.7" stroke="#fbbf24" stroke-width="1.8"></path>
-<g class="wf-a"><rect fill="#0e1b26" height="66" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="444" y="72"></rect><text fill="#bfe6ff" text-anchor="middle" x="519" y="100">Order</text><text fill="#7dd3fc" font-size="11.5" font-weight="500" text-anchor="middle" x="519" y="120">/dependencies Â· /resources</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="66" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="444" y="72"></rect><text fill="#bfe6ff" text-anchor="middle" x="519" y="100">Order</text><text fill="#7dd3fc" font-size="11.5" font-weight="500" text-anchor="middle" x="519" y="120">/dependencies êÂ· /resources</text></g>
 <path d="M594,105 L649,105" fill="none" marker-end="url(#m41-ah)" opacity="0.7" stroke="#fbbf24" stroke-width="1.8"></path>
-<g class="wf-a"><rect fill="#1f1604" height="66" rx="12" stroke="#fbbf24" stroke-width="2" width="150" x="656" y="72"></rect><text fill="#fde68a" text-anchor="middle" x="731" y="100">Structure</text><text fill="#fcd34d" font-size="11.5" font-weight="500" text-anchor="middle" x="731" y="120">/architecture Â· /workflow</text></g>
+<g class="wf-a"><rect fill="#1f1604" height="66" rx="12" stroke="#fbbf24" stroke-width="2" width="150" x="656" y="72"></rect><text fill="#fde68a" text-anchor="middle" x="731" y="100">Structure</text><text fill="#fcd34d" font-size="11.5" font-weight="500" text-anchor="middle" x="731" y="120">/architecture êÂ· /workflow</text></g>
 <path d="M806,105 L861,105" fill="none" marker-end="url(#m41-ah)" opacity="0.7" stroke="#fbbf24" stroke-width="1.8"></path>
 </g>
 <g filter="url(#m41-glow)"><rect fill="#1f1604" height="70" rx="14" stroke="url(#m41-grad)" stroke-width="2" width="110" x="866" y="70"></rect></g>
 <text fill="#fde68a" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="921" y="100">Routine</text>
-<text fill="#fcd34d" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="921" y="122">/SOP Â· /checklist</text>
-<text fill="#a8a29e" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="190">each step returns something verifiable â€” if it doesn't, it's not a step, it's an intention</text>
+<text fill="#fcd34d" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="921" y="122">/SOP êÂ· /checklist</text>
+<text fill="#a8a29e" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="190">each step returns something verifiable ê¢â¬â if it doesn't, it's not a step, it's an intention</text>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">Illustrative: family 06 is an assembly lineâ€”the goal goes in vague and comes out as a verifiable routine.</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">Illustrative: family 06 is an assembly lineê¢â¬âthe goal goes in vague and comes out as a verifiable routine.</p>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-amber-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>Interface</strong> is the contract between two parties: what one delivers and what the other expects to receive. A component without a defined interface becomes "weâ€™ll figure it out later" â€” and "later" is where projects die.</p>
+<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>Interface</strong> is the contract between two parties: what one delivers and what the other expects to receive. A component without a defined interface becomes "weê¢â¬â¢ll figure it out later" ê¢â¬â and "later" is where projects die.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ê°Å¸Å½Â¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/architecture para &lt;sistema, produto ou operaÃ§Ã£o&gt;; liste componentes com responsabilidade Ãºnica, as interfaces entre eles (o que entra, o que sai), os fluxos principais e as 3 decisÃµes estruturais mais difÃ­ceis de reverter</pre>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/architecture para &lt;sistema, produto ou operaêÂ§êÂ£o&gt;; liste componentes com responsabilidade êÂºnica, as interfaces entre eles (o que entra, o que sai), os fluxos principais e as 3 decisêÂµes estruturais mais difêÂ­ceis de reverter</pre>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> each component has ONE responsibility described in one sentence. If it needs "and also," it's two components.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Practical tip</h3>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Practical tip</h3>
 <p class="text-neutral-300 text-sm">Ask for the "hard-to-reverse decisions" separately from the rest. The database, language, payment platform, and pricing model deserve a red team (Track 3); the button label does not.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 /workflow -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ”„ /workflow â€” process with states and flows</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ââ /workflow ê¢â¬â process with states and flows</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m41-t6-p1">Turns the process into <strong class="text-amber-400">states, inputs, actions, decisions, outputs, and exceptions</strong>. The difference from a pretty flowchart is in the last word: exceptions. A process without mapped exceptions breaks on the first Tuesday.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m41-t6-p1">Turns the process into <strong class="text-amber-400">states, inputs, actions, decisions, outputs, and exceptions</strong>. The difference from a pretty flowchart is in the last word: exceptions. A process without mapped exceptions breaks on the first Tuesday.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
-<h4 class="font-bold text-amber-400 mb-4">âœ“ Working workflow</h4>
+<h4 class="font-bold text-amber-400 mb-4">ê¢Åâ Working workflow</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>Each state has a name ("awaiting payment") and a clear exit condition.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400">âœ“</span><span>Expected exceptions: "payment declined â†’ notify in 1h, retry in 24h, cancel in 72h".</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">ê¢Åâ</span><span>Each state has a name ("awaiting payment") and a clear exit condition.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">ê¢Åâ</span><span>Expected exceptions: "payment declined ê¢â â notify in 1h, retry in 24h, cancel in 72h".</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Decorative flowchart</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Decorative flowchart</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Boxes with vague verbs (â€œprocess,â€ â€œanalyzeâ€) and arrows without conditions.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Happy path onlyâ€”the error has to figure out where to go on its own, usually to the ownerâ€™s inbox.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Boxes with vague verbs (ê¢â¬Åprocess,ê¢â¬Â ê¢â¬Åanalyzeê¢â¬Â) and arrows without conditions.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Happy path onlyê¢â¬âthe error has to figure out where to go on its own, usually to the ownerê¢â¬â¢s inbox.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ê°Å¸Å½Â¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/workflow para &lt;processo recorrente&gt;; estados nomeados, entrada e saÃ­da de cada um, decisÃµes com condiÃ§Ã£o explÃ­cita e as 5 exceÃ§Ãµes mais provÃ¡veis com o que acontece em cada uma</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> you can map the workflow without asking anyone who operates it â€” and the exceptions cover what went wrong in the last 30 days.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/workflow para &lt;processo recorrente&gt;; estados nomeados, entrada e saêÂ­da de cada um, decisêÂµes com condiêÂ§êÂ£o explêÂ­cita e as 5 exceêÂ§êÂµes mais provêÂ¡veis com o que acontece em cada uma</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> you can map the workflow without asking anyone who operates it ê¢â¬â and the exceptions cover what went wrong in the last 30 days.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 /SOP -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">7</span>
-<h2 class="text-2xl font-bold">ðŸ“‹ /SOP â€” repeatable standard procedure</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ââ¹ /SOP ê¢â¬â repeatable standard procedure</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m41-t7-p1">Turns a recurring process into <strong class="text-amber-400">repeatable steps, controls, and quality criteria</strong>. SOP (Standard Operating Procedure) is what lets someone elseâ€”or an agentâ€”do the task the same way you do, without you.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m41-t7-p1">Turns a recurring process into <strong class="text-amber-400">repeatable steps, controls, and quality criteria</strong>. SOP (Standard Operating Procedure) is what lets someone elseê¢â¬âor an agentê¢â¬âdo the task the same way you do, without you.</p>
 <div class="bg-dark-700/40 border-l-4 border-amber-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>SOP</strong> (Standard Operating Procedure, a standard operating procedure) is the complete recipe for a recurring task: numbered steps, what to check at each one, and how to know the result is good. Itâ€™s the document you hand over when youâ€™re truly delegating.</p>
+<p class="text-sm text-neutral-300"><strong class="text-amber-400">New here?</strong> <strong>SOP</strong> (Standard Operating Procedure, a standard operating procedure) is the complete recipe for a recurring task: numbered steps, what to check at each one, and how to know the result is good. Itê¢â¬â¢s the document you hand over when youê¢â¬â¢re truly delegating.</p>
 </div>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Trigger and preconditions</h4><p class="text-sm text-neutral-400">When this SOP runs (â€œevery Monday at 9 a.m.,â€ â€œwhen a request is receivedâ€) and what needs to be ready beforehand.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Trigger and preconditions</h4><p class="text-sm text-neutral-400">When this SOP runs (ê¢â¬Åevery Monday at 9 a.m.,ê¢â¬Â ê¢â¬Åwhen a request is receivedê¢â¬Â) and what needs to be ready beforehand.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Numbered steps with control</h4><p class="text-sm text-neutral-400">Each step ends with a 5-second check: â€œconfirm that the email arrived in the test inbox.â€</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Numbered steps with control</h4><p class="text-sm text-neutral-400">Each step ends with a 5-second check: ê¢â¬Åconfirm that the email arrived in the test inbox.ê¢â¬Â</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Quality and escalation criterion</h4><p class="text-sm text-neutral-400">How to know itâ€™s goodâ€”and who to contact when something goes off plan.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Quality and escalation criterion</h4><p class="text-sm text-neutral-400">How to know itê¢â¬â¢s goodê¢â¬âand who to contact when something goes off plan.</p></div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ê°Å¸Å½Â¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/SOP para &lt;tarefa recorrente&gt;; gatilho, prÃ©-condiÃ§Ãµes, passos numerados com controle em cada um, critÃ©rio de qualidade do resultado e regra de escalonamento</pre>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/SOP para &lt;tarefa recorrente&gt;; gatilho, prêÂ©-condiêÂ§êÂµes, passos numerados com controle em cada um, critêÂ©rio de qualidade do resultado e regra de escalonamento</pre>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> hand the SOP to someone who has never done the task and leave the room. If they come back with a question, the corresponding step is incomplete.</p>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> SOP no one opens</h3>
-<p class="text-neutral-300 text-sm">A 12-page SOP is a zero-page SOP. If the procedure doesnâ€™t fit on one screen per run, split it in twoâ€”or automate the mechanical part (Module 4.2, /automate).</p>
+<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> SOP no one opens</h3>
+<p class="text-neutral-300 text-sm">A 12-page SOP is a zero-page SOP. If the procedure doesnê¢â¬â¢t fit on one screen per run, split it in twoê¢â¬âor automate the mechanical part (Module 4.2, /automate).</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 8 /checklist + /sequence -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-8" id="topico-8">
+<section class="mb-16" data-ARCKHê-topic="modulo-4-1#topico-8" id="topico-8">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">8</span>
-<h2 class="text-2xl font-bold">âœ… /checklist + /sequence â€” check and optimize the order</h2>
+<h2 class="text-2xl font-bold">ê¢Åâ¦ /checklist + /sequence ê¢â¬â check and optimize the order</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m41-t8-p1">/checklist generates objective items to prevent omissions before, during, or after execution. /sequence finds the <strong class="text-amber-400">shortest sequence of steps that unlocks a result or real learning</strong> â€” the antidote to plans that start with the logo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m41-t8-p1">/checklist generates objective items to prevent omissions before, during, or after execution. /sequence finds the <strong class="text-amber-400">shortest sequence of steps that unlocks a result or real learning</strong> ê¢â¬â the antidote to plans that start with the logo.</p>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¯</span> A good checklist vs. a to-do list</h3>
+<h3 class="text-lg font-semibold text-amber-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> A good checklist vs. a to-do list</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Binary item:</strong> "DNS propagated (dig returns the new IP)" â€” yes or no, no "in progress".</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Right timing:</strong> pre-flight (before), in-flight (during), post-flight (after). Mixing the three undermines adoption.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">â€¢</span><span><strong>Short:</strong> 5 to 12 items. More than that, and it becomes a form nobody reads.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Binary item:</strong> "DNS propagated (dig returns the new IP)" ê¢â¬â yes or no, no "in progress".</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Right timing:</strong> pre-flight (before), in-flight (during), post-flight (after). Mixing the three undermines adoption.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">ê¢â¬Â¢</span><span><strong>Short:</strong> 5 to 12 items. More than that, and it becomes a form nobody reads.</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ðŸŽ¯ Copy and run</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-amber-400">ê°Å¸Å½Â¯ Copy and run</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/checklist /sequence para &lt;lanÃ§amento ou entrega&gt;; checklist prÃ©/durante/pÃ³s com itens binÃ¡rios, e a menor sequÃªncia de passos que gera o primeiro resultado ou aprendizado verificÃ¡vel</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the first step in the sequence produces something you can show someone today â€” not "set up the environment."</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/checklist /sequence para &lt;lanêÂ§amento ou entrega&gt;; checklist prêÂ©/durante/pêÂ³s com itens binêÂ¡rios, e a menor sequêÂªncia de passos que gera o primeiro resultado ou aprendizado verificêÂ¡vel</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">How to verify:</strong> the first step in the sequence produces something you can show someone today ê¢â¬â not "set up the environment."</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Composite recipe</h3>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Composite recipe</h3>
 <p class="text-neutral-300 text-sm">Combine with Track 3: <code class="font-mono text-xs">/chain(/blueprint -&gt; /premortem -&gt; /checklist)</code>. The premortem finds how the plan could fail; the checklist turns each failure mode into a verification item.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHÉ-check="modulo-4-1#q1">
+<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHê-check="modulo-4-1#q1">
 <p class="font-medium mb-4">Quick self-check (optional): what makes a plan step "executable" according to /blueprint?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Have a polished verb and a deadline</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Have a specific deliverable, an owner, dependencies, and a next action you can complete in an afternoon</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Being approved by the manager</button>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Have a polished verb and a deadline</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Have a specific deliverable, an owner, dependencies, and a next action you can complete in an afternoon</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Being approved by the manager</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-amber-900/40 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Module Summary</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Module Summary</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">7-field blueprint</strong><span class="text-neutral-400"> â€” stages with deliverables, dependencies, resources, an owner, a metric, a risk, and a next action.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Time across horizons, with binary milestones</strong><span class="text-neutral-400"> â€” /roadmap and /milestones eliminate the "did we get there or not?" debate.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">External dependencies first</strong><span class="text-neutral-400"> â€” they control the timeline; trigger them on day 1.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">âœ“</span><div><strong class="text-white">Structure before routine</strong><span class="text-neutral-400"> â€” /architecture and /workflow design; /SOP and /checklist make it repeatable.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">7-field blueprint</strong><span class="text-neutral-400"> ê¢â¬â stages with deliverables, dependencies, resources, an owner, a metric, a risk, and a next action.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Time across horizons, with binary milestones</strong><span class="text-neutral-400"> ê¢â¬â /roadmap and /milestones eliminate the "did we get there or not?" debate.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">External dependencies first</strong><span class="text-neutral-400"> ê¢â¬â they control the timeline; trigger them on day 1.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Structure before routine</strong><span class="text-neutral-400"> ê¢â¬â /architecture and /workflow design; /SOP and /checklist make it repeatable.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-amber-400 mb-2">Next Module:</h3>
-<p class="text-neutral-300">4.2 - Execution and operations â€” the plan is ready; now it needs to become today's action, owner, priority, and monitoring.</p>
+<p class="text-neutral-300">4.2 - Execution and operations ê¢â¬â the plan is ready; now it needs to become today's action, owner, priority, and monitoring.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Back to Track</a>
-<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="modulo-4-2.html">Next Module â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Back to Track</a>
+<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="modulo-4-2.html">Next Module ê¢â â</a>
 </div>
 </div>
 </section>
-<div aria-label="Track 4 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-4" data-ARCKHÉ-meter="trilha:4" role="progressbar">
+<div aria-label="Track 4 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-4" data-ARCKHê-meter="trilha:4" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Track 4:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-8" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-8" data-ARCKHê-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Course:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">8</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHê-toc-pos">1</span> of <span class="ARCKHê-toc-total">8</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. /blueprint</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. /roadmap + /milestones</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. /dependencies</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. /resources</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. /architecture</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. /workflow</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-7">7. /SOP</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-8">8. /checklist + /sequence</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. /blueprint</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. /roadmap + /milestones</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. /dependencies</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. /resources</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. /architecture</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. /workflow</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-7">7. /SOP</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-8">8. /checklist + /sequence</a></li>
 </ul>
 </nav>
 </div>
@@ -643,13 +643,13 @@
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-    ARCKHÉ.registerCheck('modulo-4-1#q1', {
+  if (window.ARCKHê && ARCKHê.registerCheck) {
+    ARCKHê.registerCheck('modulo-4-1#q1', {
       answer: 1,
       explain: {
-        0: "Verbo e prazo nÃ£o impedem \"engajar a comunidade atÃ© dezembro\" â€” que nÃ£o Ã© executÃ¡vel.",
-        1: "Exato â€” entregÃ¡vel, dono, dependÃªncias e prÃ³xima aÃ§Ã£o concreta sÃ£o o que separa plano de intenÃ§Ã£o.",
-        2: "AprovaÃ§Ã£o nÃ£o muda a natureza da etapa; um plano vago aprovado continua vago."
+        0: "Verbo e prazo nêÂ£o impedem \"engajar a comunidade atêÂ© dezembro\" ê¢â¬â que nêÂ£o êÂ© executêÂ¡vel.",
+        1: "Exato ê¢â¬â entregêÂ¡vel, dono, dependêÂªncias e prêÂ³xima aêÂ§êÂ£o concreta sêÂ£o o que separa plano de intenêÂ§êÂ£o.",
+        2: "AprovaêÂ§êÂ£o nêÂ£o muda a natureza da etapa; um plano vago aprovado continua vago."
       }
     });
   }
@@ -657,7 +657,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ðŸ§­ ARCKHÉ Command Language Â· Interactive Course Â· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHê Command Language êÂ· Interactive Course êÂ· 2026</p>
 </div>
 </footer>
 <script>
@@ -697,7 +697,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

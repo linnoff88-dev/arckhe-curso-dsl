@@ -4,35 +4,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>MÃ³dulo 5.2 â€” Prototipagem e agentes de IA | ARCKHÉ Command Language</title>
-<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
+<title>MêÂ³dulo 5.2 ê¢â¬â Prototipagem e agentes de IA | ARCKHê Command Language</title>
+<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +41,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -63,14 +63,14 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHÉ-manifest="" type="application/json">
-{"course":"ARCKHÉ-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaÃ§Ã£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
-{"n":"2","title":"Pesquisa & AnÃ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnÃ¡lise e sÃ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
-{"n":"3","title":"CrÃ­tica & DecisÃ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaÃ§Ã£o e decisÃ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
-{"n":"4","title":"Plano & ExecuÃ§Ã£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuÃ§Ã£o e operaÃ§Ãµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
-{"n":"5","title":"NegÃ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negÃ³cios e monetizaÃ§Ã£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
-{"n":"6","title":"ComunicaÃ§Ã£o & Maestria","modules":[{"id":"6-1","title":"ComunicaÃ§Ã£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
+<script data-ARCKHê-manifest="" type="application/json">
+{"course":"ARCKHê-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+{"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
+{"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
+{"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
+{"n":"5","title":"NegêÂ³cio & IA aplicada","modules":[{"id":"5-1","title":"Produto, negêÂ³cios e monetizaêÂ§êÂ£o","topics":8,"href":"curso/trilha5/modulo-5-1.html"},{"id":"5-2","title":"Prototipagem e agentes de IA","topics":8,"href":"curso/trilha5/modulo-5-2.html"}]},
+{"n":"6","title":"ComunicaêÂ§êÂ£o & Maestria","modules":[{"id":"6-1","title":"ComunicaêÂ§êÂ£o e aprendizado","topics":8,"href":"curso/trilha6/modulo-6-1.html"},{"id":"6-2","title":"Meta-comandos e maestria","topics":7,"href":"curso/trilha6/modulo-6-2.html"}]}
 ]}
 </script>
 <style>
@@ -161,31 +161,31 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha5/modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha5/modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha5/modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha5/modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ§­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
+<span class="text-2xl">ê°Å¸Â§Â­</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Sua jornada no curso" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">Minha jornada</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Sua jornada no curso" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Minha jornada</span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Pesquisa</span></a>
-<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrÃ­tica</span></a>
+<a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">CrêÂ­tica</span></a>
 <a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha4/index.html">Plano</a>
-<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10 px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">NegÃ³cio</a>
+<a class="hidden lg:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10 px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha5/index.html">NegêÂ³cio</a>
 <a class="hidden xl:inline-flex px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold" href="../trilha6/index.html">Maestria</a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -198,28 +198,28 @@
 <main id="conteudo">
 <nav aria-label="Breadcrumb" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-teal-400" href="../../index.html">InÃ­cio</a><span>/</span>
+<a class="hover:text-teal-400" href="../../index.html">InêÂ­cio</a><span>/</span>
 <a class="hover:text-teal-400" href="index.html">Trilha 5</a><span>/</span>
-<span class="text-teal-400">MÃ³dulo 5.2</span>
+<span class="text-teal-400">MêÂ³dulo 5.2</span>
 </div>
 </nav>
-<article data-ARCKHÉ-module="5-2" data-ARCKHÉ-track="5" id="modulo-5-2">
+<article data-ARCKHê-module="5-2" data-ARCKHê-track="5" id="modulo-5-2">
 <header class="bg-gradient-to-br from-teal-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-teal-500/20 text-teal-400 text-xs font-semibold rounded-full mb-4">MODULO 5.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ¤– Prototipagem e agentes de IA</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHÉ-block="m5-2-head">Os comandos da famÃ­lia 09: reduzir a ideia ao mÃ­nimo testÃ¡vel, especificar antes de construir, projetar o agente completo â€” prompt, ferramentas, memÃ³ria â€” e avaliar antes de escalar.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â¤â Prototipagem e agentes de IA</h1>
+<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHê-block="m5-2-head">Os comandos da famêÂ­lia 09: reduzir a ideia ao mêÂ­nimo testêÂ¡vel, especificar antes de construir, projetar o agente completo ê¢â¬â prompt, ferramentas, memêÂ³ria ê¢â¬â e avaliar antes de escalar.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">8</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">8</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">75</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">AvanÃ§ado</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">PrÃ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">AvanêÂ§ado</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">PrêÂ¡tica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do mÃ³dulo 5.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="modulo:5-2" role="progressbar">
+<div aria-label="Progresso do mêÂ³dulo 5.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter mt-6 max-w-md" data-ARCKHê-meter="modulo:5-2" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-teal-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 de 8</span>
+<span class="text-teal-400 font-bold w-12" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 de 8</span>
 </div>
 </div>
 </div>
@@ -228,99 +228,99 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /prototype + /MVP -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ§ª /prototype + /MVP â€” o mÃ­nimo testÃ¡vel</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Âª /prototype + /MVP ê¢â¬â o mêÂ­nimo testêÂ¡vel</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t1-p1">/prototype reduz a ideia ao <strong class="text-teal-400">menor artefato capaz de validar a hipÃ³tese crÃ­tica</strong>. /MVP escolhe o conjunto mÃ­nimo de capacidades que entrega valor real e gera aprendizado. Os dois comeÃ§am pela mesma pergunta: qual Ã© a hipÃ³tese que, se estiver errada, derruba tudo?</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m52-t1-p1">/prototype reduz a ideia ao <strong class="text-teal-400">menor artefato capaz de validar a hipêÂ³tese crêÂ­tica</strong>. /MVP escolhe o conjunto mêÂ­nimo de capacidades que entrega valor real e gera aprendizado. Os dois comeêÂ§am pela mesma pergunta: qual êÂ© a hipêÂ³tese que, se estiver errada, derruba tudo?</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6">
-<h4 class="font-bold text-teal-400 mb-4">âœ“ ProtÃ³tipo que valida</h4>
+<h4 class="font-bold text-teal-400 mb-4">ê¢Åâ ProtêÂ³tipo que valida</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-teal-400">âœ“</span><span>HipÃ³tese: "consultores pagariam por proposta automÃ¡tica". ProtÃ³tipo: vocÃª gera 5 propostas Ã  mÃ£o e cobra R$ 50 de cada â€” em 3 dias.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400">âœ“</span><span>MVP: gerador com 1 template, pagamento por link, suporte por WhatsApp. Nada mais.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400">ê¢Åâ</span><span>HipêÂ³tese: "consultores pagariam por proposta automêÂ¡tica". ProtêÂ³tipo: vocêÂª gera 5 propostas êÂ  mêÂ£o e cobra R$ 50 de cada ê¢â¬â em 3 dias.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400">ê¢Åâ</span><span>MVP: gerador com 1 template, pagamento por link, suporte por WhatsApp. Nada mais.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— ProtÃ³tipo que enfeita</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ ProtêÂ³tipo que enfeita</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Landing page bonita com "em breve" â€” testa design, nÃ£o disposiÃ§Ã£o a pagar.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>MVP com login, dashboard, 4 planos e integraÃ§Ã£o com 3 ferramentas â€” antes do primeiro cliente.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Landing page bonita com "em breve" ê¢â¬â testa design, nêÂ£o disposiêÂ§êÂ£o a pagar.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>MVP com login, dashboard, 4 planos e integraêÂ§êÂ£o com 3 ferramentas ê¢â¬â antes do primeiro cliente.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-teal-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>HipÃ³tese crÃ­tica</strong> Ã© a suposiÃ§Ã£o que, se falsa, torna o resto irrelevante. Geralmente Ã© sobre comportamento humano ("vÃ£o pagar", "vÃ£o voltar"), nÃ£o sobre tecnologia ("dÃ¡ para construir"). Teste-a primeiro, com o artefato mais tosco que funcione.</p>
+<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>HipêÂ³tese crêÂ­tica</strong> êÂ© a suposiêÂ§êÂ£o que, se falsa, torna o resto irrelevante. Geralmente êÂ© sobre comportamento humano ("vêÂ£o pagar", "vêÂ£o voltar"), nêÂ£o sobre tecnologia ("dêÂ¡ para construir"). Teste-a primeiro, com o artefato mais tosco que funcione.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/prototype /MVP para &lt;ideia&gt;; declare a hipÃ³tese crÃ­tica, o menor artefato que a testa em atÃ© 1 semana, o que conta como validaÃ§Ã£o (nÃºmero), e depois o MVP com no mÃ¡ximo 3 capacidades e o que fica explicitamente fora</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> o protÃ³tipo cabe em uma semana e a validaÃ§Ã£o Ã© um nÃºmero ("5 pagantes"). A lista "fica fora" Ã© maior que a lista "entra".</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/prototype /MVP para &lt;ideia&gt;; declare a hipêÂ³tese crêÂ­tica, o menor artefato que a testa em atêÂ© 1 semana, o que conta como validaêÂ§êÂ£o (nêÂºmero), e depois o MVP com no mêÂ¡ximo 3 capacidades e o que fica explicitamente fora</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> o protêÂ³tipo cabe em uma semana e a validaêÂ§êÂ£o êÂ© um nêÂºmero ("5 pagantes"). A lista "fica fora" êÂ© maior que a lista "entra".</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /spec -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸ“„ /spec â€” especifique requisitos e limites</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ââ /spec ê¢â¬â especifique requisitos e limites</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t2-p1">Define <strong class="text-teal-400">requisitos, interfaces, comportamento, limites, exceÃ§Ãµes e critÃ©rios de aceitaÃ§Ã£o</strong>. Ã‰ o contrato entre quem pede e quem constrÃ³i â€” e, quando quem constrÃ³i Ã© um agente de IA, Ã© literalmente o prompt de construÃ§Ã£o.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m52-t2-p1">Define <strong class="text-teal-400">requisitos, interfaces, comportamento, limites, exceêÂ§êÂµes e critêÂ©rios de aceitaêÂ§êÂ£o</strong>. êâ° o contrato entre quem pede e quem constrêÂ³i ê¢â¬â e, quando quem constrêÂ³i êÂ© um agente de IA, êÂ© literalmente o prompt de construêÂ§êÂ£o.</p>
 <div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ðŸ“</span> As seis partes de uma spec</h3>
+<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ</span> As seis partes de uma spec</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Requisitos:</strong> o que o sistema faz, em frases com "deve".</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Interfaces:</strong> o que entra, o que sai, em que formato.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Comportamento:</strong> o que acontece no caminho feliz â€” passo a passo.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Limites e exceÃ§Ãµes:</strong> o que acontece com entrada invÃ¡lida, timeout, dado ausente.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>CritÃ©rios de aceitaÃ§Ã£o:</strong> testes que, passando, encerram a discussÃ£o "estÃ¡ pronto?".</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Fora de escopo:</strong> o que este ciclo NÃƒO faz â€” escrito, para ninguÃ©m "aproveitar para incluir".</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Requisitos:</strong> o que o sistema faz, em frases com "deve".</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Interfaces:</strong> o que entra, o que sai, em que formato.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Comportamento:</strong> o que acontece no caminho feliz ê¢â¬â passo a passo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Limites e exceêÂ§êÂµes:</strong> o que acontece com entrada invêÂ¡lida, timeout, dado ausente.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>CritêÂ©rios de aceitaêÂ§êÂ£o:</strong> testes que, passando, encerram a discussêÂ£o "estêÂ¡ pronto?".</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Fora de escopo:</strong> o que este ciclo NêÆO faz ê¢â¬â escrito, para ninguêÂ©m "aproveitar para incluir".</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/spec para &lt;funcionalidade ou sistema&gt;; requisitos com "deve", interfaces de entrada/saÃ­da, comportamento no caminho feliz, 5 exceÃ§Ãµes com resposta esperada, critÃ©rios de aceitaÃ§Ã£o testÃ¡veis e lista de fora-de-escopo</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada critÃ©rio de aceitaÃ§Ã£o pode virar um teste automÃ¡tico ou uma verificaÃ§Ã£o de 30 segundos â€” nenhum comeÃ§a com "deve ser intuitivo".</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/spec para &lt;funcionalidade ou sistema&gt;; requisitos com "deve", interfaces de entrada/saêÂ­da, comportamento no caminho feliz, 5 exceêÂ§êÂµes com resposta esperada, critêÂ©rios de aceitaêÂ§êÂ£o testêÂ¡veis e lista de fora-de-escopo</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> cada critêÂ©rio de aceitaêÂ§êÂ£o pode virar um teste automêÂ¡tico ou uma verificaêÂ§êÂ£o de 30 segundos ê¢â¬â nenhum comeêÂ§a com "deve ser intuitivo".</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-<p class="text-neutral-300 text-sm">Escreva os critÃ©rios de aceitaÃ§Ã£o ANTES do comportamento. Quem sabe como vai verificar descreve melhor o que quer â€” e descobre requisitos que faltavam.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+<p class="text-neutral-300 text-sm">Escreva os critêÂ©rios de aceitaêÂ§êÂ£o ANTES do comportamento. Quem sabe como vai verificar descreve melhor o que quer ê¢â¬â e descobre requisitos que faltavam.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /agent -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ¤– /agent â€” projete o agente completo</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â¤â /agent ê¢â¬â projete o agente completo</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m52-t3-p1">Define <strong class="text-teal-400">objetivo, ferramentas, memÃ³ria, regras, entradas, saÃ­das, limites e avaliaÃ§Ã£o</strong>. Oito decisÃµes que, tomadas juntas, fazem um agente confiÃ¡vel â€” e que, tomadas uma de cada vez conforme os bugs aparecem, fazem um agente imprevisÃ­vel.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m52-t3-p1">Define <strong class="text-teal-400">objetivo, ferramentas, memêÂ³ria, regras, entradas, saêÂ­das, limites e avaliaêÂ§êÂ£o</strong>. Oito decisêÂµes que, tomadas juntas, fazem um agente confiêÂ¡vel ê¢â¬â e que, tomadas uma de cada vez conforme os bugs aparecem, fazem um agente imprevisêÂ­vel.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Anatomia de um agente de IA: no centro o nÃºcleo com objetivo e prompt; ao redor, quatro mÃ³dulos conectados â€” ferramentas, memÃ³ria, guardrails e integraÃ§Ãµes; embaixo, a avaliaÃ§Ã£o como base que sustenta todos, com o rÃ³tulo eval antes de escalar" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
+<svg aria-label="Anatomia de um agente de IA: no centro o nêÂºcleo com objetivo e prompt; ao redor, quatro mêÂ³dulos conectados ê¢â¬â ferramentas, memêÂ³ria, guardrails e integraêÂ§êÂµes; embaixo, a avaliaêÂ§êÂ£o como base que sustenta todos, com o rêÂ³tulo eval antes de escalar" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
 <lineargradient id="m52-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2dd4bf"></stop><stop offset="1" stop-color="#14b8a6"></stop></lineargradient>
 <filter height="180%" id="m52-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -329,7 +329,7 @@
 <rect fill="url(#m52-grid)" height="240" width="1000" x="0" y="0"></rect>
 <g filter="url(#m52-glow)"><rect fill="#0c1f1c" height="80" rx="16" stroke="url(#m52-grad)" stroke-width="2.5" width="180" x="410" y="70"></rect></g>
 <text fill="#99f6e4" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="500" y="102">/agent</text>
-<text fill="#5eead4" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="124">objetivo Â· /prompt Â· regras</text>
+<text fill="#5eead4" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="124">objetivo êÂ· /prompt êÂ· regras</text>
 <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
 <rect fill="#0e1b26" height="40" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="150" y="40"></rect><text fill="#bfe6ff" text-anchor="middle" x="225" y="65">/tools</text>
 <rect fill="#0e1b26" height="40" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="150" y="140"></rect><text fill="#bfe6ff" text-anchor="middle" x="225" y="165">/memory</text>
@@ -340,41 +340,41 @@
 <path d="M300,60 L410,90"></path><path d="M300,160 L410,130"></path><path d="M700,60 L590,90"></path><path d="M700,160 L590,130"></path>
 </g>
 <rect fill="#0c1f1c" height="26" rx="8" stroke="#2dd4bf" stroke-width="1.5" width="700" x="150" y="200"></rect>
-<text fill="#99f6e4" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="500" y="218">/eval â€” a base: nada acima escala sem passar por aqui</text>
+<text fill="#99f6e4" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" x="500" y="218">/eval ê¢â¬â a base: nada acima escala sem passar por aqui</text>
 </svg>
-<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo: o nÃºcleo Ã© objetivo + prompt; os quatro mÃ³dulos ao redor sÃ£o comandos prÃ³prios; a base Ã© /eval.</p>
+<p class="text-xs text-neutral-500 mt-2 text-center">Ilustrativo: o nêÂºcleo êÂ© objetivo + prompt; os quatro mêÂ³dulos ao redor sêÂ£o comandos prêÂ³prios; a base êÂ© /eval.</p>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-teal-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Agente</strong> Ã© um sistema de IA que recebe um objetivo, decide quais ferramentas usar, executa aÃ§Ãµes em sequÃªncia e verifica o resultado â€” em vez de sÃ³ responder texto. A diferenÃ§a para um chatbot Ã© a capacidade de agir e de iterar sem instruÃ§Ã£o humana a cada passo.</p>
+<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Agente</strong> êÂ© um sistema de IA que recebe um objetivo, decide quais ferramentas usar, executa aêÂ§êÂµes em sequêÂªncia e verifica o resultado ê¢â¬â em vez de sêÂ³ responder texto. A diferenêÂ§a para um chatbot êÂ© a capacidade de agir e de iterar sem instruêÂ§êÂ£o humana a cada passo.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/agent para &lt;tarefa que o agente vai cumprir&gt;; objetivo em uma frase, entradas e saÃ­das, ferramentas com quando usar cada uma, o que memoriza e o que esquece, regras inviolÃ¡veis, limites de aÃ§Ã£o e como serÃ¡ avaliado</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> o objetivo cabe em uma frase sem "e". Agente com dois objetivos sÃ£o dois agentes â€” ou um que faz os dois mal.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/agent para &lt;tarefa que o agente vai cumprir&gt;; objetivo em uma frase, entradas e saêÂ­das, ferramentas com quando usar cada uma, o que memoriza e o que esquece, regras inviolêÂ¡veis, limites de aêÂ§êÂ£o e como serêÂ¡ avaliado</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> o objetivo cabe em uma frase sem "e". Agente com dois objetivos sêÂ£o dois agentes ê¢â¬â ou um que faz os dois mal.</p>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> O agente que faz tudo</h3>
-<p class="text-neutral-300 text-sm">A tentaÃ§Ã£o Ã© dar ao agente acesso a todas as ferramentas e "deixar ele decidir". O resultado Ã© um sistema que ninguÃ©m consegue avaliar, porque nÃ£o hÃ¡ comportamento esperado. Escopo estreito primeiro; amplie quando o /eval passar.</p>
+<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> O agente que faz tudo</h3>
+<p class="text-neutral-300 text-sm">A tentaêÂ§êÂ£o êÂ© dar ao agente acesso a todas as ferramentas e "deixar ele decidir". O resultado êÂ© um sistema que ninguêÂ©m consegue avaliar, porque nêÂ£o hêÂ¡ comportamento esperado. Escopo estreito primeiro; amplie quando o /eval passar.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 /prompt + /tools -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ“ /prompt + /tools â€” prompt robusto e ferramentas</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ /prompt + /tools ê¢â¬â prompt robusto e ferramentas</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t4-p1">/prompt especifica <strong class="text-teal-400">papel, objetivo, contexto, regras, ferramentas, formato e critÃ©rios de qualidade</strong>. /tools mapeia cada tarefa a uma ferramenta e â€” a parte que todo mundo pula â€” define quando <strong class="text-teal-400">nÃ£o</strong> usar e quando escalar para um humano.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m52-t4-p1">/prompt especifica <strong class="text-teal-400">papel, objetivo, contexto, regras, ferramentas, formato e critêÂ©rios de qualidade</strong>. /tools mapeia cada tarefa a uma ferramenta e ê¢â¬â a parte que todo mundo pula ê¢â¬â define quando <strong class="text-teal-400">nêÂ£o</strong> usar e quando escalar para um humano.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
@@ -383,257 +383,257 @@
 </tr>
 </thead>
 <tbody class="text-neutral-300 divide-y divide-dark-600">
-<tr><td class="py-3 px-4">Papel</td><td class="py-3 px-4">Tom e profundidade aleatÃ³rios</td><td class="py-3 px-4">"VocÃª Ã© o assistente de propostas da <empresa>, direto e sem floreio"</empresa></td></tr>
-<tr><td class="py-3 px-4">Regras</td><td class="py-3 px-4">Comportamento inventado nas exceÃ§Ãµes</td><td class="py-3 px-4">"Nunca informe preÃ§o sem confirmar o plano do cliente"</td></tr>
-<tr><td class="py-3 px-4">Formato</td><td class="py-3 px-4">SaÃ­da que ninguÃ©m consegue processar</td><td class="py-3 px-4">"Responda em JSON com os campos: titulo, itens[], total"</td></tr>
-<tr><td class="py-3 px-4">CritÃ©rio de qualidade</td><td class="py-3 px-4">Agente satisfeito com resposta ruim</td><td class="py-3 px-4">"A proposta estÃ¡ pronta quando todos os itens tÃªm preÃ§o e prazo"</td></tr>
+<tr><td class="py-3 px-4">Papel</td><td class="py-3 px-4">Tom e profundidade aleatêÂ³rios</td><td class="py-3 px-4">"VocêÂª êÂ© o assistente de propostas da <empresa>, direto e sem floreio"</empresa></td></tr>
+<tr><td class="py-3 px-4">Regras</td><td class="py-3 px-4">Comportamento inventado nas exceêÂ§êÂµes</td><td class="py-3 px-4">"Nunca informe preêÂ§o sem confirmar o plano do cliente"</td></tr>
+<tr><td class="py-3 px-4">Formato</td><td class="py-3 px-4">SaêÂ­da que ninguêÂ©m consegue processar</td><td class="py-3 px-4">"Responda em JSON com os campos: titulo, itens[], total"</td></tr>
+<tr><td class="py-3 px-4">CritêÂ©rio de qualidade</td><td class="py-3 px-4">Agente satisfeito com resposta ruim</td><td class="py-3 px-4">"A proposta estêÂ¡ pronta quando todos os itens têÂªm preêÂ§o e prazo"</td></tr>
 </tbody>
 </table>
-<p class="text-xs text-neutral-500 mt-2">Exemplo didÃ¡tico: cada bloco existe para fechar uma porta que o agente abriria sozinho.</p>
+<p class="text-xs text-neutral-500 mt-2">Exemplo didêÂ¡tico: cada bloco existe para fechar uma porta que o agente abriria sozinho.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/prompt /tools para &lt;agente&gt;; prompt completo com papel, objetivo, contexto, regras inviolÃ¡veis, formato de saÃ­da e critÃ©rio de qualidade; tabela de ferramentas com tarefa, quando usar, quando NÃƒO usar e quando escalar</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a coluna "quando NÃƒO usar" tem conteÃºdo em toda linha. Ferramenta sem restriÃ§Ã£o Ã© ferramenta que vai ser usada errado.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/prompt /tools para &lt;agente&gt;; prompt completo com papel, objetivo, contexto, regras inviolêÂ¡veis, formato de saêÂ­da e critêÂ©rio de qualidade; tabela de ferramentas com tarefa, quando usar, quando NêÆO usar e quando escalar</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a coluna "quando NêÆO usar" tem conteêÂºdo em toda linha. Ferramenta sem restriêÂ§êÂ£o êÂ© ferramenta que vai ser usada errado.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Dica prÃ¡tica</h3>
-<p class="text-neutral-300 text-sm">Teste o prompt com a pior entrada que vocÃª imaginar antes da melhor. Se o agente se comporta bem com "faz aÃ­ qualquer coisa", vai se comportar bem com pedido claro.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
+<p class="text-neutral-300 text-sm">Teste o prompt com a pior entrada que vocêÂª imaginar antes da melhor. Se o agente se comporta bem com "faz aêÂ­ qualquer coisa", vai se comportar bem com pedido claro.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 /memory -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ§  /memory â€” memÃ³ria do sistema</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â  /memory ê¢â¬â memêÂ³ria do sistema</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t5-p1">Separa <strong class="text-teal-400">memÃ³ria de sessÃ£o, perfil, fatos persistentes, histÃ³rico e polÃ­tica de atualizaÃ§Ã£o</strong>. A pergunta nÃ£o Ã© "o agente lembra?", mas "o que ele lembra, por quanto tempo, e quem tem poder de mudar isso?".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m52-t5-p1">Separa <strong class="text-teal-400">memêÂ³ria de sessêÂ£o, perfil, fatos persistentes, histêÂ³rico e polêÂ­tica de atualizaêÂ§êÂ£o</strong>. A pergunta nêÂ£o êÂ© "o agente lembra?", mas "o que ele lembra, por quanto tempo, e quem tem poder de mudar isso?".</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">SessÃ£o: o que morre ao fechar</h4><p class="text-sm text-neutral-400">Contexto da conversa atual. Barato, descartÃ¡vel, nunca deve conter decisÃ£o que precise sobreviver.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">SessêÂ£o: o que morre ao fechar</h4><p class="text-sm text-neutral-400">Contexto da conversa atual. Barato, descartêÂ¡vel, nunca deve conter decisêÂ£o que precise sobreviver.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Perfil e fatos persistentes: o que atravessa sessÃµes</h4><p class="text-sm text-neutral-400">PreferÃªncias do usuÃ¡rio, dados confirmados, decisÃµes tomadas. Cada item com origem e data.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">Perfil e fatos persistentes: o que atravessa sessêÂµes</h4><p class="text-sm text-neutral-400">PreferêÂªncias do usuêÂ¡rio, dados confirmados, decisêÂµes tomadas. Cada item com origem e data.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">PolÃ­tica de atualizaÃ§Ã£o: quem escreve, quem apaga</h4><p class="text-sm text-neutral-400">O agente pode adicionar fato sozinho? Precisa de confirmaÃ§Ã£o? Fatos vencem? Sem polÃ­tica, a memÃ³ria acumula erro com cara de verdade.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-white mb-1">PolêÂ­tica de atualizaêÂ§êÂ£o: quem escreve, quem apaga</h4><p class="text-sm text-neutral-400">O agente pode adicionar fato sozinho? Precisa de confirmaêÂ§êÂ£o? Fatos vencem? Sem polêÂ­tica, a memêÂ³ria acumula erro com cara de verdade.</p></div>
 </div>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-teal-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>PolÃ­tica de atualizaÃ§Ã£o</strong> Ã© a regra que diz quando um fato entra na memÃ³ria, quando Ã© substituÃ­do e quando expira. "O usuÃ¡rio disse X uma vez" e "o usuÃ¡rio confirmou X trÃªs vezes" merecem tratamentos diferentes â€” a polÃ­tica Ã© onde isso fica escrito.</p>
+<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>PolêÂ­tica de atualizaêÂ§êÂ£o</strong> êÂ© a regra que diz quando um fato entra na memêÂ³ria, quando êÂ© substituêÂ­do e quando expira. "O usuêÂ¡rio disse X uma vez" e "o usuêÂ¡rio confirmou X trêÂªs vezes" merecem tratamentos diferentes ê¢â¬â a polêÂ­tica êÂ© onde isso fica escrito.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/memory para &lt;agente&gt;; classifique o que ele precisa lembrar em sessÃ£o / perfil / fatos / histÃ³rico, defina formato e origem de cada item, polÃ­tica de atualizaÃ§Ã£o (quem escreve, quando expira) e o que NUNCA deve ser memorizado</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a lista "nunca memorizar" existe e inclui pelo menos dados sensÃ­veis e inferÃªncias nÃ£o confirmadas.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/memory para &lt;agente&gt;; classifique o que ele precisa lembrar em sessêÂ£o / perfil / fatos / histêÂ³rico, defina formato e origem de cada item, polêÂ­tica de atualizaêÂ§êÂ£o (quem escreve, quando expira) e o que NUNCA deve ser memorizado</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a lista "nunca memorizar" existe e inclui pelo menos dados sensêÂ­veis e inferêÂªncias nêÂ£o confirmadas.</p>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 /eval -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ§« /eval â€” avalie antes de escalar</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â« /eval ê¢â¬â avalie antes de escalar</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t6-p1">Define <strong class="text-teal-400">casos de teste, critÃ©rios, mÃ©tricas, falhas crÃ­ticas e limiar de aprovaÃ§Ã£o</strong>. Ã‰ a base do desenho lÃ¡ de cima: nada escala sem passar por aqui â€” e "passou" Ã© um nÃºmero, nÃ£o uma sensaÃ§Ã£o.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m52-t6-p1">Define <strong class="text-teal-400">casos de teste, critêÂ©rios, mêÂ©tricas, falhas crêÂ­ticas e limiar de aprovaêÂ§êÂ£o</strong>. êâ° a base do desenho lêÂ¡ de cima: nada escala sem passar por aqui ê¢â¬â e "passou" êÂ© um nêÂºmero, nêÂ£o uma sensaêÂ§êÂ£o.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6">
-<h4 class="font-bold text-teal-400 mb-4">âœ“ Eval que decide</h4>
+<h4 class="font-bold text-teal-400 mb-4">ê¢Åâ Eval que decide</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-teal-400">âœ“</span><span>30 casos reais (incluindo 8 que jÃ¡ deram errado em produÃ§Ã£o), critÃ©rio por caso, limiar: 90% de acerto e ZERO falha crÃ­tica.</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400">âœ“</span><span>Roda a cada mudanÃ§a de prompt; resultado comparado com a rodada anterior.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400">ê¢Åâ</span><span>30 casos reais (incluindo 8 que jêÂ¡ deram errado em produêÂ§êÂ£o), critêÂ©rio por caso, limiar: 90% de acerto e ZERO falha crêÂ­tica.</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400">ê¢Åâ</span><span>Roda a cada mudanêÂ§a de prompt; resultado comparado com a rodada anterior.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Eval de demonstraÃ§Ã£o</h4>
+<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Eval de demonstraêÂ§êÂ£o</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Testei com uns 5 exemplos e ficou bom."</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>SÃ³ casos fÃ¡ceis; nenhum caso de exceÃ§Ã£o; nenhuma falha classificada como crÃ­tica â€” porque ninguÃ©m pensou no que seria uma.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Testei com uns 5 exemplos e ficou bom."</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>SêÂ³ casos fêÂ¡ceis; nenhum caso de exceêÂ§êÂ£o; nenhuma falha classificada como crêÂ­tica ê¢â¬â porque ninguêÂ©m pensou no que seria uma.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-700/40 border-l-4 border-teal-500/40 rounded-r-lg px-4 py-3 mb-6">
-<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Falha crÃ­tica</strong> Ã© o erro que, mesmo acontecendo uma vez em cem, inviabiliza o sistema: vazar dado de outro cliente, executar aÃ§Ã£o irreversÃ­vel sem autorizaÃ§Ã£o, inventar preÃ§o. Falha crÃ­tica nÃ£o entra na mÃ©dia â€” zera a aprovaÃ§Ã£o.</p>
+<p class="text-sm text-neutral-300"><strong class="text-teal-400">Novo aqui?</strong> <strong>Falha crêÂ­tica</strong> êÂ© o erro que, mesmo acontecendo uma vez em cem, inviabiliza o sistema: vazar dado de outro cliente, executar aêÂ§êÂ£o irreversêÂ­vel sem autorizaêÂ§êÂ£o, inventar preêÂ§o. Falha crêÂ­tica nêÂ£o entra na mêÂ©dia ê¢â¬â zera a aprovaêÂ§êÂ£o.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/eval para &lt;agente&gt;; 20-40 casos de teste incluindo exceÃ§Ãµes e casos que jÃ¡ falharam, critÃ©rio de acerto por caso, mÃ©tricas agregadas, lista de falhas crÃ­ticas (tolerÃ¢ncia zero) e limiar de aprovaÃ§Ã£o para escalar</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> existe uma lista de falhas crÃ­ticas separada da mÃ©trica geral â€” e o limiar de aprovaÃ§Ã£o Ã© um nÃºmero decidido antes de rodar.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/eval para &lt;agente&gt;; 20-40 casos de teste incluindo exceêÂ§êÂµes e casos que jêÂ¡ falharam, critêÂ©rio de acerto por caso, mêÂ©tricas agregadas, lista de falhas crêÂ­ticas (tolerêÂ¢ncia zero) e limiar de aprovaêÂ§êÂ£o para escalar</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> existe uma lista de falhas crêÂ­ticas separada da mêÂ©trica geral ê¢â¬â e o limiar de aprovaêÂ§êÂ£o êÂ© um nêÂºmero decidido antes de rodar.</p>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ðŸ“Š</span> Por que 90% nÃ£o Ã© o nÃºmero</h3>
-<p class="text-neutral-300 text-sm">O limiar depende do custo do erro. Um agente que sugere tÃ­tulos de post pode errar 20% sem problema. Um que envia propostas com preÃ§o, nÃ£o. Defina o limiar pelo custo da pior falha comum â€” nÃ£o por um nÃºmero redondo.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Por que 90% nêÂ£o êÂ© o nêÂºmero</h3>
+<p class="text-neutral-300 text-sm">O limiar depende do custo do erro. Um agente que sugere têÂ­tulos de post pode errar 20% sem problema. Um que envia propostas com preêÂ§o, nêÂ£o. Defina o limiar pelo custo da pior falha comum ê¢â¬â nêÂ£o por um nêÂºmero redondo.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 /guardrails -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-2#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">7</span>
-<h2 class="text-2xl font-bold">ðŸ›¡ï¸ /guardrails â€” limites, fallback, escalonamento</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âºÂ¡ê¯Â¸Â /guardrails ê¢â¬â limites, fallback, escalonamento</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t7-p1">Cria regras de <strong class="text-teal-400">seguranÃ§a, autorizaÃ§Ã£o, validaÃ§Ã£o, fallback e escalonamento</strong>. O agente confiÃ¡vel nÃ£o Ã© o que nunca erra â€” Ã© o que, quando nÃ£o sabe, para e pergunta em vez de improvisar.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m52-t7-p1">Cria regras de <strong class="text-teal-400">seguranêÂ§a, autorizaêÂ§êÂ£o, validaêÂ§êÂ£o, fallback e escalonamento</strong>. O agente confiêÂ¡vel nêÂ£o êÂ© o que nunca erra ê¢â¬â êÂ© o que, quando nêÂ£o sabe, para e pergunta em vez de improvisar.</p>
 <div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ðŸš§</span> Cinco camadas de guardrail</h3>
+<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å¡Â§</span> Cinco camadas de guardrail</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>AutorizaÃ§Ã£o:</strong> quais aÃ§Ãµes exigem confirmaÃ§Ã£o humana (pagar, apagar, enviar para fora)?</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>ValidaÃ§Ã£o de entrada:</strong> o que fazer com pedido fora do escopo ou malformado?</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>ValidaÃ§Ã£o de saÃ­da:</strong> a resposta passa por checagem antes de sair (formato, faixa de valores, dados sensÃ­veis)?</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Fallback:</strong> quando a ferramenta falha ou a confianÃ§a Ã© baixa, qual Ã© o comportamento padrÃ£o?</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span><strong>Escalonamento:</strong> em que condiÃ§Ã£o o agente entrega para um humano â€” e para quem?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>AutorizaêÂ§êÂ£o:</strong> quais aêÂ§êÂµes exigem confirmaêÂ§êÂ£o humana (pagar, apagar, enviar para fora)?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>ValidaêÂ§êÂ£o de entrada:</strong> o que fazer com pedido fora do escopo ou malformado?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>ValidaêÂ§êÂ£o de saêÂ­da:</strong> a resposta passa por checagem antes de sair (formato, faixa de valores, dados sensêÂ­veis)?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Fallback:</strong> quando a ferramenta falha ou a confianêÂ§a êÂ© baixa, qual êÂ© o comportamento padrêÂ£o?</span></li>
+<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">ê¢â¬Â¢</span><span><strong>Escalonamento:</strong> em que condiêÂ§êÂ£o o agente entrega para um humano ê¢â¬â e para quem?</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/guardrails para &lt;agente&gt;; aÃ§Ãµes que exigem autorizaÃ§Ã£o humana, validaÃ§Ãµes de entrada e saÃ­da, comportamento de fallback por tipo de falha, condiÃ§Ãµes de escalonamento com destinatÃ¡rio e o que registrar em log</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> toda aÃ§Ã£o irreversÃ­vel estÃ¡ na lista de autorizaÃ§Ã£o, e todo fallback tem comportamento definido â€” nunca "tenta de novo atÃ© dar certo".</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/guardrails para &lt;agente&gt;; aêÂ§êÂµes que exigem autorizaêÂ§êÂ£o humana, validaêÂ§êÂµes de entrada e saêÂ­da, comportamento de fallback por tipo de falha, condiêÂ§êÂµes de escalonamento com destinatêÂ¡rio e o que registrar em log</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> toda aêÂ§êÂ£o irreversêÂ­vel estêÂ¡ na lista de autorizaêÂ§êÂ£o, e todo fallback tem comportamento definido ê¢â¬â nunca "tenta de novo atêÂ© dar certo".</p>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> Guardrail no prompt nÃ£o Ã© guardrail</h3>
-<p class="text-neutral-300 text-sm">Regra escrita sÃ³ no prompt Ã© pedido, nÃ£o limite â€” o modelo pode ignorar. Guardrail de verdade vive fora do modelo: validaÃ§Ã£o de cÃ³digo, permissÃ£o de ferramenta, confirmaÃ§Ã£o humana. O prompt avisa; a infraestrutura impede.</p>
+<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Guardrail no prompt nêÂ£o êÂ© guardrail</h3>
+<p class="text-neutral-300 text-sm">Regra escrita sêÂ³ no prompt êÂ© pedido, nêÂ£o limite ê¢â¬â o modelo pode ignorar. Guardrail de verdade vive fora do modelo: validaêÂ§êÂ£o de cêÂ³digo, permissêÂ£o de ferramenta, confirmaêÂ§êÂ£o humana. O prompt avisa; a infraestrutura impede.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 8 /integrate -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-8" id="topico-8">
+<section class="mb-16" data-ARCKHê-topic="modulo-5-2#topico-8" id="topico-8">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">8</span>
-<h2 class="text-2xl font-bold">ðŸ”Œ /integrate â€” integraÃ§Ãµes e sincronizaÃ§Ã£o</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÅ /integrate ê¢â¬â integraêÂ§êÂµes e sincronizaêÂ§êÂ£o</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m52-t8-p1">Mapeia <strong class="text-teal-400">sistemas, APIs, autenticaÃ§Ã£o, dados, eventos, erros e sincronizaÃ§Ã£o</strong>. Ã‰ o comando que transforma o agente que funciona na demo no agente que funciona na segunda-feira, com o CRM real e a planilha que alguÃ©m renomeou.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m52-t8-p1">Mapeia <strong class="text-teal-400">sistemas, APIs, autenticaêÂ§êÂ£o, dados, eventos, erros e sincronizaêÂ§êÂ£o</strong>. êâ° o comando que transforma o agente que funciona na demo no agente que funciona na segunda-feira, com o CRM real e a planilha que alguêÂ©m renomeou.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
 <tr class="text-left text-teal-400 border-b border-dark-600">
-<th class="py-3 px-4">DimensÃ£o</th><th class="py-3 px-4">Pergunta</th><th class="py-3 px-4">Erro clÃ¡ssico</th>
+<th class="py-3 px-4">DimensêÂ£o</th><th class="py-3 px-4">Pergunta</th><th class="py-3 px-4">Erro clêÂ¡ssico</th>
 </tr>
 </thead>
 <tbody class="text-neutral-300 divide-y divide-dark-600">
-<tr><td class="py-3 px-4">AutenticaÃ§Ã£o</td><td class="py-3 px-4">Como o agente prova quem Ã© para cada sistema?</td><td class="py-3 px-4">Token pessoal do dev em produÃ§Ã£o</td></tr>
-<tr><td class="py-3 px-4">Dados</td><td class="py-3 px-4">Qual formato entra, qual sai, quem Ã© a fonte da verdade?</td><td class="py-3 px-4">Dois sistemas com o mesmo campo e valores diferentes</td></tr>
-<tr><td class="py-3 px-4">Eventos</td><td class="py-3 px-4">O que dispara o agente â€” polling, webhook, agenda?</td><td class="py-3 px-4">Polling a cada 10 segundos em API com limite de 100 chamadas/hora</td></tr>
+<tr><td class="py-3 px-4">AutenticaêÂ§êÂ£o</td><td class="py-3 px-4">Como o agente prova quem êÂ© para cada sistema?</td><td class="py-3 px-4">Token pessoal do dev em produêÂ§êÂ£o</td></tr>
+<tr><td class="py-3 px-4">Dados</td><td class="py-3 px-4">Qual formato entra, qual sai, quem êÂ© a fonte da verdade?</td><td class="py-3 px-4">Dois sistemas com o mesmo campo e valores diferentes</td></tr>
+<tr><td class="py-3 px-4">Eventos</td><td class="py-3 px-4">O que dispara o agente ê¢â¬â polling, webhook, agenda?</td><td class="py-3 px-4">Polling a cada 10 segundos em API com limite de 100 chamadas/hora</td></tr>
 <tr><td class="py-3 px-4">Erros</td><td class="py-3 px-4">O que acontece quando a API responde 500 ou demora?</td><td class="py-3 px-4">Retry infinito que duplica pedidos</td></tr>
-<tr><td class="py-3 px-4">SincronizaÃ§Ã£o</td><td class="py-3 px-4">Quem ganha quando os dois lados mudaram?</td><td class="py-3 px-4">"O Ãºltimo que salvou" â€” apagando o trabalho de alguÃ©m</td></tr>
+<tr><td class="py-3 px-4">SincronizaêÂ§êÂ£o</td><td class="py-3 px-4">Quem ganha quando os dois lados mudaram?</td><td class="py-3 px-4">"O êÂºltimo que salvou" ê¢â¬â apagando o trabalho de alguêÂ©m</td></tr>
 </tbody>
 </table>
-<p class="text-xs text-neutral-500 mt-2">Exemplo didÃ¡tico: cada linha da tabela jÃ¡ foi um incidente em algum projeto real.</p>
+<p class="text-xs text-neutral-500 mt-2">Exemplo didêÂ¡tico: cada linha da tabela jêÂ¡ foi um incidente em algum projeto real.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ðŸŽ¯ Copie e rode</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-teal-400">ê°Å¸Å½Â¯ Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/integrate para &lt;agente&gt; com &lt;sistemas envolvidos&gt;; para cada sistema: autenticaÃ§Ã£o, dados de entrada/saÃ­da com fonte da verdade, gatilho (evento/polling/agenda), tratamento de erro com limite de retry e regra de sincronizaÃ§Ã£o em conflito</pre>
-<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> toda integraÃ§Ã£o tem regra de conflito e limite de retry escritos â€” e nenhuma usa credencial pessoal.</p>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/integrate para &lt;agente&gt; com &lt;sistemas envolvidos&gt;; para cada sistema: autenticaêÂ§êÂ£o, dados de entrada/saêÂ­da com fonte da verdade, gatilho (evento/polling/agenda), tratamento de erro com limite de retry e regra de sincronizaêÂ§êÂ£o em conflito</pre>
+<p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> toda integraêÂ§êÂ£o tem regra de conflito e limite de retry escritos ê¢â¬â e nenhuma usa credencial pessoal.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Receita composta</h3>
-<p class="text-neutral-300 text-sm">Arquitetura de agente completa, direto do documento: <code class="font-mono text-xs">/agent /tools /memory /guardrails /eval /integrate</code>. Note a ordem: eval antes de integrate â€” avalia-se em ambiente controlado antes de conectar ao mundo.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Receita composta</h3>
+<p class="text-neutral-300 text-sm">Arquitetura de agente completa, direto do documento: <code class="font-mono text-xs">/agent /tools /memory /guardrails /eval /integrate</code>. Note a ordem: eval antes de integrate ê¢â¬â avalia-se em ambiente controlado antes de conectar ao mundo.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">â—</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHÉ-check="modulo-5-2#q1">
-<p class="font-medium mb-4">Auto-verificaÃ§Ã£o rÃ¡pida (opcional): por que o /eval vem antes do /integrate na receita de arquitetura de agente?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Porque avaliar Ã© mais rÃ¡pido que integrar</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Porque o agente precisa passar no limiar em ambiente controlado antes de tocar sistemas reais</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">NÃ£o importa a ordem â€” os dois sÃ£o necessÃ¡rios</button>
+<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHê-check="modulo-5-2#q1">
+<p class="font-medium mb-4">Auto-verificaêÂ§êÂ£o rêÂ¡pida (opcional): por que o /eval vem antes do /integrate na receita de arquitetura de agente?</p>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Porque avaliar êÂ© mais rêÂ¡pido que integrar</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Porque o agente precisa passar no limiar em ambiente controlado antes de tocar sistemas reais</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">NêÂ£o importa a ordem ê¢â¬â os dois sêÂ£o necessêÂ¡rios</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-teal-900/40 via-dark-800 to-dark-800 rounded-xl border border-teal-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do MÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do MêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">HipÃ³tese crÃ­tica primeiro</strong><span class="text-neutral-400"> â€” /prototype e /MVP compram a resposta mais barata antes de construir.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Spec Ã© o contrato</strong><span class="text-neutral-400"> â€” critÃ©rios de aceitaÃ§Ã£o testÃ¡veis e fora-de-escopo escrito.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Agente Ã© oito decisÃµes juntas</strong><span class="text-neutral-400"> â€” /agent, /prompt, /tools e /memory â€” objetivo Ãºnico, ferramentas com "quando nÃ£o usar", memÃ³ria com polÃ­tica.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Eval Ã© a base, guardrail vive fora do prompt</strong><span class="text-neutral-400"> â€” /eval decide se escala; /guardrails impede o irreversÃ­vel; /integrate conecta ao mundo com regra de erro e conflito.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">HipêÂ³tese crêÂ­tica primeiro</strong><span class="text-neutral-400"> ê¢â¬â /prototype e /MVP compram a resposta mais barata antes de construir.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Spec êÂ© o contrato</strong><span class="text-neutral-400"> ê¢â¬â critêÂ©rios de aceitaêÂ§êÂ£o testêÂ¡veis e fora-de-escopo escrito.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Agente êÂ© oito decisêÂµes juntas</strong><span class="text-neutral-400"> ê¢â¬â /agent, /prompt, /tools e /memory ê¢â¬â objetivo êÂºnico, ferramentas com "quando nêÂ£o usar", memêÂ³ria com polêÂ­tica.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Eval êÂ© a base, guardrail vive fora do prompt</strong><span class="text-neutral-400"> ê¢â¬â /eval decide se escala; /guardrails impede o irreversêÂ­vel; /integrate conecta ao mundo com regra de erro e conflito.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-teal-400 mb-2">PrÃ³xima Trilha:</h3>
-<p class="text-neutral-300">6.1 - ComunicaÃ§Ã£o e aprendizado â€” vocÃª constrÃ³i e avalia; agora aprenda a explicar, ensinar e adaptar a mensagem para quem decide.</p>
+<h3 class="font-semibold text-teal-400 mb-2">PrêÂ³xima Trilha:</h3>
+<p class="text-neutral-300">6.1 - ComunicaêÂ§êÂ£o e aprendizado ê¢â¬â vocêÂª constrêÂ³i e avalia; agora aprenda a explicar, ensinar e adaptar a mensagem para quem decide.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para Trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-500 transition-colors" href="../trilha6/modulo-6-1.html">PrÃ³ximo MÃ³dulo â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para Trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-500 transition-colors" href="../trilha6/modulo-6-1.html">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
 </div>
 </div>
 </section>
-<div aria-label="Progresso da trilha 5" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-4" data-ARCKHÉ-meter="trilha:5" role="progressbar">
+<div aria-label="Progresso da trilha 5" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-4" data-ARCKHê-meter="trilha:5" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Trilha 5:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-8" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-8" data-ARCKHê-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Curso:</span>
-<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="Ãndice da pÃ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-2">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">8</span></p>
+<nav aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-2">SeêÂ§êÂ£o <span class="ARCKHê-toc-pos">1</span> de <span class="ARCKHê-toc-total">8</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. /prototype + /MVP</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. /spec</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. /agent</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. /prompt + /tools</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. /memory</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. /eval</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-7">7. /guardrails</a></li>
-<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-8">8. /integrate</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. /prototype + /MVP</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. /spec</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. /agent</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. /prompt + /tools</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. /memory</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. /eval</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-7">7. /guardrails</a></li>
+<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-8">8. /integrate</a></li>
 </ul>
 </nav>
 </div>
@@ -642,13 +642,13 @@
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-    ARCKHÉ.registerCheck('modulo-5-2#q1', {
+  if (window.ARCKHê && ARCKHê.registerCheck) {
+    ARCKHê.registerCheck('modulo-5-2#q1', {
       answer: 1,
       explain: {
-        0: "Velocidade nÃ£o Ã© o critÃ©rio; risco Ã©.",
-        1: "Exato â€” integrar um agente nÃ£o avaliado Ã© levar comportamento desconhecido para dentro do CRM, do e-mail e do caixa.",
-        2: "A ordem importa: integrar antes de avaliar transforma cada erro de avaliaÃ§Ã£o em incidente de produÃ§Ã£o."
+        0: "Velocidade nêÂ£o êÂ© o critêÂ©rio; risco êÂ©.",
+        1: "Exato ê¢â¬â integrar um agente nêÂ£o avaliado êÂ© levar comportamento desconhecido para dentro do CRM, do e-mail e do caixa.",
+        2: "A ordem importa: integrar antes de avaliar transforma cada erro de avaliaêÂ§êÂ£o em incidente de produêÂ§êÂ£o."
       }
     });
   }
@@ -656,7 +656,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ðŸ§­ ARCKHÉ Command Language Â· Curso interativo Â· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHê Command Language êÂ· Curso interativo êÂ· 2026</p>
 </div>
 </footer>
 <script>
@@ -696,7 +696,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>
