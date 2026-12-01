@@ -56,7 +56,7 @@ rose `#9f1239` + bg/border rgba(225,29,72). Landing inclui TODAS as 6 (+ hover/g
 
 SVG paleta (stroke primêÂ¡ria / forte / fill caixa): emerald `#34d399`/`#10b981`/`#0e2018` êÂ· blue `#60a5fa`/`#3b82f6`/`#0e1622` êÂ·
 purple `#c084fc`/`#a855f7`/`#1a1230` êÂ· amber `#fbbf24`/`#f59e0b`/`#1f1604` êÂ· teal `#2dd4bf`/`#14b8a6`/`#0c1f1c` êÂ·
-rose `#fb7185`/`#f43f5e`/`#2a0f16`. SecundêÂ¡ria sempre ciano `#38bdf8` (fill `#0e1b26`). IDs de defs prefixados `mXY-`.
+rose `#fb7185`/`#f43f5e`/`#2a0f16`. SecundêÂ¡ria sempre ciano `#697B93` (fill `#0e1b26`). IDs de defs prefixados `mXY-`.
 
 ## MêÂ³dulos e têÂ³picos (CONTAGENS FIXAS ê¢â¬â manifesto depende delas)
 
