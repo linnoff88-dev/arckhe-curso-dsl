@@ -5,35 +5,35 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Module 2.2 ê¢â¬â Analysis and synthesis | ARCKHê Command Language</title>
-<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
+<title>Module 2.2 ê¢â¬â Analysis and synthesis | ARCKHÉ Command Language</title>
+<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -42,7 +42,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -64,9 +64,9 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHê-manifest="" type="application/json">
-{"course":"ARCKHê-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+<script data-ARCKHÉ-manifest="" type="application/json">
+{"course":"ARCKHÉ-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
 {"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
 {"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
 {"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
@@ -161,9 +161,9 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha2/modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha2/modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -171,17 +171,17 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
 <span class="text-2xl">ê°Å¸Â§Â­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Your course journey" type="button">
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Your course journey" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">My journey</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Research</span></a>
@@ -205,23 +205,23 @@
 <span class="text-blue-400">Module 2.2</span>
 </div>
 </nav>
-<article data-ARCKHê-module="2-2" data-ARCKHê-track="2" id="modulo-2-2">
+<article data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2" id="modulo-2-2">
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.2</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Âª Analysis and synthesis</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHê-block="m2-2-head">The commands in family 03: break down problems, build models, separate cause from correlation ê¢â¬â and simplify without losing the essence.</p>
+<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHÉ-block="m2-2-head">The commands in family 03: break down problems, build models, separate cause from correlation ê¢â¬â and simplify without losing the essence.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">8</div><div class="text-xs text-neutral-400">Topics</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">75</div><div class="text-xs text-neutral-400">Minutes</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Intermediate</div><div class="text-xs text-neutral-400">Level</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Theory + Practice</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
-<div aria-label="Module 2.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter mt-6 max-w-md" data-ARCKHê-meter="modulo:2-2" role="progressbar">
+<div aria-label="Module 2.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="modulo:2-2" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-blue-400 font-bold w-12" data-ARCKHê-meter-pct="">0%</span>
-<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 of 8</span>
+<span class="text-blue-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 of 8</span>
 </div>
 </div>
 </div>
@@ -230,15 +230,15 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /analyze -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¬ /analyze ê¢â¬â break down the problem</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t1-p1">Breaks the problem into analyzable parts using <strong class="text-blue-400">explicit method</strong>. The quality of an analysis lies in its decomposition: a problem cut along the wrong axis produces elegant answers to the wrong question.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">Breaks the problem into analyzable parts using <strong class="text-blue-400">explicit method</strong>. The quality of an analysis lies in its decomposition: a problem cut along the wrong axis produces elegant answers to the wrong question.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
 <h4 class="font-bold text-blue-400 mb-4">ê¢Åâ Sound decomposition</h4>
@@ -263,22 +263,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /synthesize -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÂªÂ¢ /synthesize ê¢â¬â integrate without erasing differences</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t2-p1">Integrates multiple findings into a coherent viewê¢â¬â <strong class="text-blue-400">keeping conflicts visible</strong>. Synthesizing isnê¢â¬â¢t taking the average of opinions: itê¢â¬â¢s organizing where they agree and preserving where they differ.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">Integrates multiple findings into a coherent viewê¢â¬â <strong class="text-blue-400">keeping conflicts visible</strong>. Synthesizing isnê¢â¬â¢t taking the average of opinions: itê¢â¬â¢s organizing where they agree and preserving where they differ.</p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸ÂªÂ¢</span> The honest synthesis test</h3>
 <p class="text-neutral-300 text-sm mb-2">After synthesizing, ask:</p>
@@ -299,22 +299,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /model -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â  /model ê¢â¬â create the mental model</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m2-2-t3-p1">Builds an explanatory model: variables, relationships between them, and the resulting dynamics. New here? A <strong>mental model</strong> is a miniature theory of how the system works ê¢â¬â good enough to predict what will happen if you change one part.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1">Builds an explanatory model: variables, relationships between them, and the resulting dynamics. New here? A <strong>mental model</strong> is a miniature theory of how the system works ê¢â¬â good enough to predict what will happen if you change one part.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Visual equation: analysis box plus framework box results in a synthesis panel, with a mental model at the center showing variables connected by causal arrows" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -351,22 +351,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 /framework -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Ââê¯Â¸Â /framework ê¢â¬â build the analytical framework</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t4-p1">Creates a <strong class="text-blue-400">reusable structure</strong>: dimensions, axes, and criteria for analyzing any case in the same family. Itê¢â¬â¢s the difference between solving one problem and building the ability to solve the entire class of problems.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">Creates a <strong class="text-blue-400">reusable structure</strong>: dimensions, axes, and criteria for analyzing any case in the same family. Itê¢â¬â¢s the difference between solving one problem and building the ability to solve the entire class of problems.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
@@ -389,22 +389,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 /causes -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ /causes ê¢â¬â distinguish correlation from causation</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m2-2-t5-p1">Separate correlation from causation by proposing <strong class="text-blue-400">causal mechanisms</strong> and testing alternative explanations. Correlation is two things moving together; causation is one pushing the other.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">Separate correlation from causation by proposing <strong class="text-blue-400">causal mechanisms</strong> and testing alternative explanations. Correlation is two things moving together; causation is one pushing the other.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
 <h4 class="font-bold text-blue-400 mb-4">ê¢Åâ Causal thinking</h4>
@@ -432,22 +432,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 /secondorder -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸ÅÅ  /secondorder ê¢â¬â see the indirect effects</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t6-p1">Tracks the <strong class="text-blue-400">consequences of consequences</strong> ê¢â¬â second-order effects that arrive late, hit harder, and almost never make it into the plan.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">Tracks the <strong class="text-blue-400">consequences of consequences</strong> ê¢â¬â second-order effects that arrive late, hit harder, and almost never make it into the plan.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1êÂª</span></div>
@@ -470,22 +470,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 /tradeoffs + /constraints -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-2#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">7</span>
 <h2 class="text-2xl font-bold">ê¢Å¡âê¯Â¸Â /tradeoffs + /constraints ê¢â¬â tradeoffs and constraints</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t7-p1"><code class="font-mono text-sm text-sky-400">/tradeoffs</code> spells out what each option sacrifices; <code class="font-mono text-sm text-sky-400">/constraints</code> maps the real constraints ê¢â¬â time, budget, people, regulations. Together, they define the truly available option space.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t7-p1"><code class="font-mono text-sm text-sky-400">/tradeoffs</code> spells out what each option sacrifices; <code class="font-mono text-sm text-sky-400">/constraints</code> maps the real constraints ê¢â¬â time, budget, people, regulations. Together, they define the truly available option space.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
 <h4 class="font-bold text-blue-400 mb-4">ê¢Åâ Grown-up proposal</h4>
@@ -510,22 +510,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 8 /leverage + /simplify -->
-<section class="mb-16" data-ARCKHê-topic="modulo-2-2#topico-8" id="topico-8">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-8" id="topico-8">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">8</span>
 <h2 class="text-2xl font-bold">ê¢Åâê¯Â¸Â /leverage + /simplify ê¢â¬â leverage and the essence</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Flag a question on this topic" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-2-t8-p1">Close the track with the two most profitable commands in the family: find the <strong class="text-blue-400">leverage point</strong> (little effort, disproportionate impact) and <strong class="text-blue-400">simplify</strong> reducing complexity without losing the essential function.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t8-p1">Close the track with the two most profitable commands in the family: find the <strong class="text-blue-400">leverage point</strong> (little effort, disproportionate impact) and <strong class="text-blue-400">simplify</strong> reducing complexity without losing the essential function.</p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸ÂªÂ</span> How to find leverage points</h3>
 <ol class="space-y-2 text-neutral-300 text-sm list-decimal list-inside">
@@ -546,21 +546,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Mark as read</span><span class="ARCKHê-label-done hidden">Read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done hidden">Read</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHê-check="modulo-2-2#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHÉ-check="modulo-2-2#q1">
 <p class="font-medium mb-4">Quick self-check (optional): "we posted more and sold more, so posts drive sales." What's missing?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">More posts, obviously</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Test confounding factors and explain the causal mechanism</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Nothing ê¢â¬â strong correlation is already proof</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">More posts, obviously</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Test confounding factors and explain the causal mechanism</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Nothing ê¢â¬â strong correlation is already proof</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
@@ -582,30 +582,30 @@
 </div>
 </div>
 </section>
-<div aria-label="Track 2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-4" data-ARCKHê-meter="trilha:2" role="progressbar">
+<div aria-label="Track 2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-4" data-ARCKHÉ-meter="trilha:2" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Track 2:</span>
-<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-8" data-ARCKHê-meter="curso" role="progressbar">
+<div aria-label="Course progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-8" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Course:</span>
-<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
-<p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHê-toc-pos">1</span> of <span class="ARCKHê-toc-total">8</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">8</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-1">1. /analyze</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-2">2. /synthesize</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-3">3. /model</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-4">4. /framework</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-5">5. /causes</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-6">6. /secondorder</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-7">7. /tradeoffs + /constraints</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-8">8. /leverage + /simplify</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-1">1. /analyze</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-2">2. /synthesize</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-3">3. /model</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-4">4. /framework</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-5">5. /causes</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-6">6. /secondorder</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-7">7. /tradeoffs + /constraints</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-8">8. /leverage + /simplify</a></li>
 </ul>
 </nav>
 </div>
@@ -614,8 +614,8 @@
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.ARCKHê && ARCKHê.registerCheck) {
-    ARCKHê.registerCheck('modulo-2-2#q1', {
+  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+    ARCKHÉ.registerCheck('modulo-2-2#q1', {
       answer: 1,
       explain: {
         0: 'Dobrar a aposta sem entender a causa êÂ© acelerar o erro.',
@@ -628,7 +628,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ê°Å¸Â§Â­ ARCKHê Command Language êÂ· Interactive Course êÂ· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHÉ Command Language êÂ· Interactive Course êÂ· 2026</p>
 </div>
 </footer>
 <script>
@@ -668,7 +668,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>

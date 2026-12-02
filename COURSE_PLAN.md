@@ -1,7 +1,7 @@
-# COURSE PLAN ê¢â¬â ARCKHê Command Language (formato-curso-v2)
+# COURSE PLAN ê¢â¬â ARCKHÉ Command Language (formato-curso-v2)
 
 Fonte-de-verdade ESTRUTURAL deste curso. Qualquer pêÂ¡gina gerada deve seguir este plano EXATAMENTE.
-ConteêÂºdo didêÂ¡tico vem de `ref/ARCKHê_Command_Language_DSL_v0.1.md` (ler antes de escrever qualquer mêÂ³dulo).
+ConteêÂºdo didêÂ¡tico vem de `ref/ARCKHÉ_Command_Language_DSL_v0.1.md` (ler antes de escrever qualquer mêÂ³dulo).
 Design system: skill `/work/.dsh/skills/formato-curso-v2/` ê¢â¬â ler SKILL.md + references/MASTER_COMPLETO.md +
 references/CHECKLIST_REVISAO.md + references/SVG-FUTURISTA.md + references/LEARN-LAYER.md.
 PêÂ¡gina canêÂ´nica de referêÂªncia (copiar padrêÂµes de markup daqui): `index.html` (landing).
@@ -10,20 +10,20 @@ PêÂ¡gina canêÂ´nica de referêÂªncia (copiar padrêÂµes de mar
 
 | Campo | Valor |
 |---|---|
-| Nome do curso | ARCKHê Command Language |
-| Logo/nav | ê°Å¸Â§Â­ + "ARCKHê DSL" (link para `../../index.html` nos internos; `index.html` na landing) |
+| Nome do curso | ARCKHÉ Command Language |
+| Logo/nav | ê°Å¸Â§Â­ + "ARCKHÉ DSL" (link para `../../index.html` nos internos; `index.html` na landing) |
 | Emoji do curso | ê°Å¸Â§Â­ |
-| courseId (`<meta name="ARCKHê-course">`) | `ARCKHê-dsl` |
+| courseId (`<meta name="ARCKHÉ-course">`) | `ARCKHÉ-dsl` |
 | Idioma | pt-BR, tom direto/concreto, brasileiro, sem coachzinho |
 | Tagline | "Uma linguagem operacional de 100 comandos para pesquisar, verificar, decidir e executar com IA." |
 
 ## Raiz e arquivos
 
 ```
-curso-ARCKHê-dsl/               ê¢â Â raiz (esta pasta)
+curso-ARCKHÉ-dsl/               ê¢â Â raiz (esta pasta)
 ê¢âÅê¢ââ¬ê¢ââ¬ index.html                 ê¢â Â landing (pronta, usar como template)
 ê¢âÅê¢ââ¬ê¢ââ¬ COURSE_PLAN.md             ê¢â Â este arquivo
-ê¢âÅê¢ââ¬ê¢ââ¬ ref/ARCKHê_Command_Language_DSL_v0.1.md   ê¢â Â CONTEêÅ¡DO-FONTE
+ê¢âÅê¢ââ¬ê¢ââ¬ ref/ARCKHÉ_Command_Language_DSL_v0.1.md   ê¢â Â CONTEêÅ¡DO-FONTE
 ê¢âÅê¢ââ¬ê¢ââ¬ assets/learn.css           ê¢â Â camada v2 (referenciar por caminho relativo)
 ê¢âÅê¢ââ¬ê¢ââ¬ assets/learn.js            ê¢â Â camada v2 (referenciar por caminho relativo)
 ê¢ââê¢ââ¬ê¢ââ¬ curso/
@@ -61,8 +61,8 @@ rose `#fb7185`/`#f43f5e`/`#2a0f16`. SecundêÂ¡ria sempre ciano `#697B93` (fi
 ## MêÂ³dulos e têÂ³picos (CONTAGENS FIXAS ê¢â¬â manifesto depende delas)
 
 ### Trilha 1 ê¢â¬â Fundamentos (Emerald)
-**1.1 ê¢ÅÂ¨ê¯Â¸Â A linguagem /ARCKHê** (~65 min, 7 têÂ³picos) `modulo-1-1.html`
-1. O que êÂ© a ARCKHê Command Language êÂ· 2. A sintaxe-base: `/comando [parêÂ¢metros]` êÂ· 3. As 10 regras da linguagem êÂ·
+**1.1 ê¢ÅÂ¨ê¯Â¸Â A linguagem /ARCKHÉ** (~65 min, 7 têÂ³picos) `modulo-1-1.html`
+1. O que êÂ© a ARCKHÉ Command Language êÂ· 2. A sintaxe-base: `/comando [parêÂ¢metros]` êÂ· 3. As 10 regras da linguagem êÂ·
 4. ComposiêÂ§êÂ£o em linha (`/truth /gaps /rank`) êÂ· 5. Encadear com `/chain` e controlar ordem êÂ·
 6. `/mode` e `/preset`: modo global e macros êÂ· 7. Runtime: registro, confianêÂ§a, aceitaêÂ§êÂ£o e fallback
 
@@ -141,9 +141,9 @@ rose `#fb7185`/`#f43f5e`/`#2a0f16`. SecundêÂ¡ria sempre ciano `#697B93` (fi
 ## MANIFESTO (idêÂªntico em TODAS as pêÂ¡ginas, no `<head>`)
 
 ```html
-<script type="application/json" data-ARCKHê-manifest>
-{"course":"ARCKHê-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+<script type="application/json" data-ARCKHÉ-manifest>
+{"course":"ARCKHÉ-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
 {"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
 {"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
 {"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
@@ -164,26 +164,26 @@ rose `#fb7185`/`#f43f5e`/`#2a0f16`. SecundêÂ¡ria sempre ciano `#697B93` (fi
 
 ## Contrato têÂ©cnico de toda pêÂ¡gina (resumo ê¢â¬â detalhes no MASTER)
 
-1. `<html lang="pt-BR" class="dark">`; `<head>`: charset, viewport, title, `<meta name="ARCKHê-course" content="ARCKHê-dsl">`,
+1. `<html lang="pt-BR" class="dark">`; `<head>`: charset, viewport, title, `<meta name="ARCKHÉ-course" content="ARCKHÉ-dsl">`,
    **anti-FOUC inline PRIMEIRO** (snippet da landing, trocar sêÂ³ nada ê¢â¬â êÂ© idêÂªntico em todas), Tailwind CDN + config,
    Inter, **manifesto**, `<link rel="stylesheet"> learn.css relativo`, `<style>` com: CSS base + `.topic-explanation`,
    bloco light-mode COMPLETO (Partes 1-4 + acento(s) da pêÂ¡gina + `html:not(.dark) svg[role="img"]{filter:saturate(.82) brightness(.96)}`),
    bordas suavizadas dark (`border-dark-600` E `divide-dark-600` ê¢â â `#374151`), `scroll-margin-top:88px` em alvos,
    keyframes `wf-pulse` sob `prefers-reduced-motion: no-preference`.
-2. Body: `<a class="skip" href="#conteudo">` (classe .skip no CSS), nav sticky completo (logo | ARCKHê AI sky - PRO amber/slate,
-   6 botêÂµes de trilha com ativa colorida, mobile T1..T6, botêÂ£o "Minha jornada" `data-ARCKHê-journey-open` + badge,
-   trigger de aparêÂªncia `data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]"` + painel `[data-ARCKHê-appearance]`
+2. Body: `<a class="skip" href="#conteudo">` (classe .skip no CSS), nav sticky completo (logo | ARCKHÉ AI sky - PRO amber/slate,
+   6 botêÂµes de trilha com ativa colorida, mobile T1..T6, botêÂ£o "Minha jornada" `data-ARCKHÉ-journey-open` + badge,
+   trigger de aparêÂªncia `data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]"` + painel `[data-ARCKHÉ-appearance]`
    (markup êÂ§3.7 do LEARN-LAYER), theme toggle sol/lua). `<main id="conteudo">`. Footer.
 3. Fim do body: JS-nêÂºcleo v1 (toggleTopic, theme-toggle, openModal/closeModal quando houver modal),
-   depois `<script src="ê¢â¬Â¦assets/learn.js"></script>`, depois `ARCKHê.init()`. NUNCA outra ordem.
-4. MêÂ³dulos: cada seêÂ§êÂ£o `<section id="topico-N" data-ARCKHê-topic="modulo-X-Y#topico-N">` com cêÂ­rculo GRANDE w-12,
-   têÂ­tulo h2 emoji, intro com parêÂ¡grafos anotêÂ¡veis (`data-ARCKHê-block="mXY-tN-pK"`), boxes variados,
-   glossêÂ¡rio-inline "Novo aqui?" para TODO termo têÂ©cnico novo, botêÂ£o marcar-lido (`data-ARCKHê-read-toggle aria-pressed`,
-   `justify-start`, spans `.ARCKHê-ico-todo/.ARCKHê-ico-done/.ARCKHê-label-todo/.ARCKHê-label-done`),
-   dêÂºvida (`data-ARCKHê-doubt-toggle`) no header do têÂ³pico, wrapper externo `<article id="modulo-X-Y"
-   data-ARCKHê-module="X-Y" data-ARCKHê-track="N">`, medidores (`data-ARCKHê-meter="modulo:X-Y"` barra + `trilha:N` + `curso`
-   compactos), TOC sticky `data-ARCKHê-toc` + contador, ê¢â°Â¥1 SVG futurista, ê¢â°Â¥1 checagem leve (`data-ARCKHê-check` +
-   `ARCKHê.registerCheck`), resumo final com checklist ê¢Åâ + prêÂ³ximo mêÂ³dulo + CTAs.
+   depois `<script src="ê¢â¬Â¦assets/learn.js"></script>`, depois `ARCKHÉ.init()`. NUNCA outra ordem.
+4. MêÂ³dulos: cada seêÂ§êÂ£o `<section id="topico-N" data-ARCKHÉ-topic="modulo-X-Y#topico-N">` com cêÂ­rculo GRANDE w-12,
+   têÂ­tulo h2 emoji, intro com parêÂ¡grafos anotêÂ¡veis (`data-ARCKHÉ-block="mXY-tN-pK"`), boxes variados,
+   glossêÂ¡rio-inline "Novo aqui?" para TODO termo têÂ©cnico novo, botêÂ£o marcar-lido (`data-ARCKHÉ-read-toggle aria-pressed`,
+   `justify-start`, spans `.ARCKHÉ-ico-todo/.ARCKHÉ-ico-done/.ARCKHÉ-label-todo/.ARCKHÉ-label-done`),
+   dêÂºvida (`data-ARCKHÉ-doubt-toggle`) no header do têÂ³pico, wrapper externo `<article id="modulo-X-Y"
+   data-ARCKHÉ-module="X-Y" data-ARCKHÉ-track="N">`, medidores (`data-ARCKHÉ-meter="modulo:X-Y"` barra + `trilha:N` + `curso`
+   compactos), TOC sticky `data-ARCKHÉ-toc` + contador, ê¢â°Â¥1 SVG futurista, ê¢â°Â¥1 checagem leve (`data-ARCKHÉ-check` +
+   `ARCKHÉ.registerCheck`), resumo final com checklist ê¢Åâ + prêÂ³ximo mêÂ³dulo + CTAs.
 5. Index de trilha: hero SVG, header gradiente + 4 stats, **Mapa da trilha** (grid êÂ¢ncoras `#modulo-X-Y`,
    `justify-between` X.Y+duraêÂ§êÂ£o, emoji+punchy, SEM cêÂ­rculo extra), cartêÂµes simples clicêÂ¡veis (grid 2 cols `<a>` sem botêÂµes),
    h2 simples "ConteêÂºdo detalhado", cards completos `id="modulo-X-Y"` com têÂ³picos expansêÂ­veis
@@ -191,6 +191,6 @@ rose `#fb7185`/`#f43f5e`/`#2a0f16`. SecundêÂ¡ria sempre ciano `#697B93` (fi
    painel com `id`), botêÂµes `justify-start` ("Ver em Modal" + "Ver Completo"), modais iframe por mêÂ³dulo
    (`role=dialog`-like padrêÂ£o v1 + ESC), medidor `trilha:N`, navegaêÂ§êÂ£o trilha anterior/prêÂ³xima.
 6. Erros crêÂ­ticos #1-#31: zero exceêÂ§êÂ£o. BotêÂµes `justify-start`; nunca `ê¢âÂ¶`; 3 seêÂ§êÂµes por têÂ³pico;
-   ARCKHê AI `text-sky-400` + PRO ao lado; têÂ­tulo de mêÂ³dulo `text-2xl`; profundidade 500-800 linhas/mêÂ³dulo com variedade
+   ARCKHÉ AI `text-sky-400` + PRO ao lado; têÂ­tulo de mêÂ³dulo `text-2xl`; profundidade 500-800 linhas/mêÂ³dulo com variedade
    (ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ, ê¢â°Â¥1 timeline, ê¢â°Â¥2 tip boxes, code box copy-run com objetivo+bloco+verificaêÂ§êÂ£o);
    ambar nunca texto em superfêÂ­cie clara; exemplos reais colêÂ¡veis com `<isto vocêÂª troca>` marcado.

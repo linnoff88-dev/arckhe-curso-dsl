@@ -5,35 +5,35 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>MêÂ³dulo 6.1 ê¢â¬â ComunicaciêÂ³n y aprendizaje | ARCKHê Command Language</title>
-<meta content="ARCKHê-dsl" name="ARCKHê-course"/>
+<title>MêÂ³dulo 6.1 ê¢â¬â ComunicaciêÂ³n y aprendizaje | ARCKHÉ Command Language</title>
+<meta content="ARCKHÉ-dsl" name="ARCKHÉ-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' },
+        'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -42,7 +42,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -64,9 +64,9 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-ARCKHê-manifest="" type="application/json">
-{"course":"ARCKHê-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHê","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+<script data-ARCKHÉ-manifest="" type="application/json">
+{"course":"ARCKHÉ-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /ARCKHÉ","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificaêÂ§êÂ£o","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
 {"n":"2","title":"Pesquisa & AnêÂ¡lise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"AnêÂ¡lise e sêÂ­ntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
 {"n":"3","title":"CrêÂ­tica & DecisêÂ£o","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"ComparaêÂ§êÂ£o e decisêÂ£o","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
 {"n":"4","title":"Plano & ExecuêÂ§êÂ£o","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"ExecuêÂ§êÂ£o e operaêÂ§êÂµes","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
@@ -161,9 +161,9 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-arckhe-dsl/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../../../en/curso/trilha6/modulo-6-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="modulo-6-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../../../en/curso/trilha6/modulo-6-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="modulo-6-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -171,17 +171,17 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
 <span class="text-2xl">ê°Å¸Â§Â­</span>
-<span class="font-bold text-lg hidden sm:inline">ARCKHê DSL</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHÉ DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHê-journey-open="" title="Tu recorrido en el curso" type="button">
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-ARCKHÉ-journey-open="" title="Tu recorrido en el curso" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Mi recorrido</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden" data-ARCKHê-journey-badge=""></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">InvestigaciêÂ³n</span></a>
@@ -205,23 +205,23 @@
 <span class="text-rose-400">MêÂ³dulo 6.1</span>
 </div>
 </nav>
-<article data-ARCKHê-module="6-1" data-ARCKHê-track="6" id="modulo-6-1">
+<article data-ARCKHÉ-module="6-1" data-ARCKHÉ-track="6" id="modulo-6-1">
 <header class="bg-gradient-to-br from-rose-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-rose-500/20 text-rose-400 text-xs font-semibold rounded-full mb-4">MêâDULO 6.1</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ£ê¯Â¸Â ComunicaciêÂ³n y aprendizaje</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHê-block="m6-1-head">Los comandos de comunicaciêÂ³n de la familia 10: comprimir sin perder lo esencial, explicar al nivel adecuado, enseêÂ±ar de forma progresiva, traducir y reescribir preservando la intenciêÂ³n, cambiar el formato y adaptar a la audiencia.</p>
+<p class="text-lg text-neutral-400 max-w-3xl" data-ARCKHÉ-block="m6-1-head">Los comandos de comunicaciêÂ³n de la familia 10: comprimir sin perder lo esencial, explicar al nivel adecuado, enseêÂ±ar de forma progresiva, traducir y reescribir preservando la intenciêÂ³n, cambiar el formato y adaptar a la audiencia.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">8</div><div class="text-xs text-neutral-400">Temas</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">70</div><div class="text-xs text-neutral-400">Minutos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">Avanzado</div><div class="text-xs text-neutral-400">Nivel</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">PrêÂ¡ctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progreso del mêÂ³dulo 6.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter mt-6 max-w-md" data-ARCKHê-meter="modulo:6-1" role="progressbar">
+<div aria-label="Progreso del mêÂ³dulo 6.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter mt-6 max-w-md" data-ARCKHÉ-meter="modulo:6-1" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-rose-400 font-bold w-12" data-ARCKHê-meter-pct="">0%</span>
-<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-ARCKHê-meter-frac="">0 de 8</span>
+<span class="text-rose-400 font-bold w-12" data-ARCKHÉ-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-ARCKHÉ-meter-frac="">0 de 8</span>
 </div>
 </div>
 </div>
@@ -230,15 +230,15 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /brief -->
-<section class="mb-16" data-ARCKHê-topic="modulo-6-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ° /brief ê¢â¬â sêÂ­ntesis ejecutiva en una pantalla</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m61-t1-p1">Entrega <strong class="text-rose-400">solo el contexto indispensable, la decisiêÂ³n, las evidencias, los riesgos y la prêÂ³xima acciêÂ³n</strong>. Un brief no es un resumen: el resumen acorta todo por igual; el brief elimina lo que no cambia la decisiêÂ³n y conserva lo que sêÂ­ la cambia.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t1-p1">Entrega <strong class="text-rose-400">solo el contexto indispensable, la decisiêÂ³n, las evidencias, los riesgos y la prêÂ³xima acciêÂ³n</strong>. Un brief no es un resumen: el resumen acorta todo por igual; el brief elimina lo que no cambia la decisiêÂ³n y conserva lo que sêÂ­ la cambia.</p>
 <div class="bg-gradient-to-br from-rose-900/30 to-dark-800 rounded-xl border border-rose-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-rose-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅê¯Â¸Â</span> Los 5 bloques del brief, en este orden</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -273,22 +273,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /explain -->
-<section class="mb-16" data-ARCKHê-topic="modulo-6-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¬ /explain ê¢â¬â explica al nivel adecuado</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m61-t2-p1">Adapta <strong class="text-rose-400">profundidad y vocabulario al nivel del pêÂºblico</strong> y usa ejemplos cuando mejoran la comprensiêÂ³n. El parêÂ¡metro que hace funcionar el comando es el nivel; sin êÂ©l, el modelo supone un pêÂºblico promedio que no existe.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t2-p1">Adapta <strong class="text-rose-400">profundidad y vocabulario al nivel del pêÂºblico</strong> y usa ejemplos cuando mejoran la comprensiêÂ³n. El parêÂ¡metro que hace funcionar el comando es el nivel; sin êÂ©l, el modelo supone un pêÂºblico promedio que no existe.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
@@ -316,22 +316,22 @@
 <p class="text-neutral-300 text-sm">Pide "explica para <nêÂ­vel> y despuêÂ©s dime quêÂ© hace un <nêÂ­vel acima=""> preguntarêÂ­a". Recibes la explicaciêÂ³n correcta y el siguiente paso ê¢â¬â êÂºtil para quien va a enseêÂ±ar (siguiente tema).</nêÂ­vel></nêÂ­vel></p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /teach -->
-<section class="mb-16" data-ARCKHê-topic="modulo-6-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½â /teach ê¢â¬â enseêÂ±a progresivamente</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m61-t3-p1">Organiza <strong class="text-rose-400">concepto, intuiciêÂ³n, ejemplo, prêÂ¡ctica, error comêÂºn y verificaciêÂ³n del aprendizaje</strong>. Seis etapas en orden fijo ê¢â¬â porque saltarse la intuiciêÂ³n produce memorizaciêÂ³n y saltarse la verificaciêÂ³n produce una falsa confianza.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t3-p1">Organiza <strong class="text-rose-400">concepto, intuiciêÂ³n, ejemplo, prêÂ¡ctica, error comêÂºn y verificaciêÂ³n del aprendizaje</strong>. Seis etapas en orden fijo ê¢â¬â porque saltarse la intuiciêÂ³n produce memorizaciêÂ³n y saltarse la verificaciêÂ³n produce una falsa confianza.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">1</span></div>
@@ -357,22 +357,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 /translate + /rewrite -->
-<section class="mb-16" data-ARCKHê-topic="modulo-6-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¤ /translate + /rewrite ê¢â¬â intenciêÂ³n preservada</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m61-t4-p1">/translate mantiene <strong class="text-rose-400">significado, tono y têÂ©rminos têÂ©cnicos</strong>, adaptando solo lo necesario. /rewrite conserva lo esencial y optimiza para un <strong class="text-rose-400">objetivo declarado</strong>: claridad, tono, persuasiêÂ³n o concisiêÂ³n. Ninguno de los dos inventa contenido: ambos protegen la intenciêÂ³n.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t4-p1">/translate mantiene <strong class="text-rose-400">significado, tono y têÂ©rminos têÂ©cnicos</strong>, adaptando solo lo necesario. /rewrite conserva lo esencial y optimiza para un <strong class="text-rose-400">objetivo declarado</strong>: claridad, tono, persuasiêÂ³n o concisiêÂ³n. Ninguno de los dos inventa contenido: ambos protegen la intenciêÂ³n.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-rose-900/20 rounded-xl border border-rose-500/30 p-6">
 <h4 class="font-bold text-rose-400 mb-4">ê¢Åâ Reescritura con objetivo</h4>
@@ -401,22 +401,22 @@
 <p class="text-neutral-300 text-sm">Para traducir material têÂ©cnico, proporciona un glosario: "mantêÂ©n en inglêÂ©s: deploy, endpoint, webhook". AsêÂ­ evitas que "deploy" se convierta en "implementaciêÂ³n" a mitad de un tutorial que usa el têÂ©rmino en inglêÂ©s.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 /format -->
-<section class="mb-16" data-ARCKHê-topic="modulo-6-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â¾ /format ê¢â¬â transforma el formato, no el contenido</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m61-t5-p1">Convierte la <strong class="text-rose-400">la misma informaciêÂ³n</strong> para tabla, JSON, checklist, memo, guion u otro formato. La regla de oro: nada entra, nada sale ê¢â¬â solo cambia la forma. Si el nuevo formato "necesitêÂ³" un dato mêÂ¡s, se usêÂ³ el comando equivocado.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t5-p1">Convierte la <strong class="text-rose-400">la misma informaciêÂ³n</strong> para tabla, JSON, checklist, memo, guion u otro formato. La regla de oro: nada entra, nada sale ê¢â¬â solo cambia la forma. Si el nuevo formato "necesitêÂ³" un dato mêÂ¡s, se usêÂ³ el comando equivocado.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
@@ -445,22 +445,22 @@
 <p class="text-sm text-neutral-300"><strong class="text-rose-400">êÂ¿Nuevo por aquêÂ­?</strong> <strong>Schema</strong> es la definiciêÂ³n de la estructura de un JSON: quêÂ© campos existen, de quêÂ© tipo son y cuêÂ¡les son obligatorios. Pedir "/format para JSON" sin schema devuelve una estructura inventada; con schema, devuelve exactamente la que espera tu sistema.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 /audience -->
-<section class="mb-16" data-ARCKHê-topic="modulo-6-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¥ /audience ê¢â¬â adapta a la audiencia</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m61-t6-p1">Ajusta <strong class="text-rose-400">lenguaje, ejemplos, profundidad, objeciones y llamado a la acciêÂ³n</strong> para el pêÂºblico definido. Es /explain con dos ingredientes mêÂ¡s: las objeciones que plantearêÂ¡ esa audiencia y lo que quieres que haga despuêÂ©s de leer.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t6-p1">Ajusta <strong class="text-rose-400">lenguaje, ejemplos, profundidad, objeciones y llamado a la acciêÂ³n</strong> para el pêÂºblico definido. Es /explain con dos ingredientes mêÂ¡s: las objeciones que plantearêÂ¡ esa audiencia y lo que quieres que haga despuêÂ©s de leer.</p>
 <div class="bg-gradient-to-br from-rose-900/30 to-dark-800 rounded-xl border border-rose-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-rose-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> QuêÂ© cambia segêÂºn la audiencia</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -481,22 +481,22 @@
 <p class="text-neutral-300 text-sm">Adaptar el mensaje a la audiencia cambia los ejemplos, el orden y el êÂ©nfasis; no cambia los hechos, los riesgos ni la recomendaciêÂ³n. Si la versiêÂ³n para el director oculta el riesgo que muestra la versiêÂ³n para el equipo, eso no es /audience, es una omisiêÂ³n.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 Pipeline briefê¢â âexplainê¢â âaudience -->
-<section class="mb-16" data-ARCKHê-topic="modulo-6-1#topico-7" id="topico-7">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">7</span>
 <h2 class="text-2xl font-bold">ê°Å¸ââ Pipeline /brief ê¢â â /explain ê¢â â /audience</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m61-t7-p1">Los comandos de comunicaciêÂ³n ganan fuerza cuando se encadenan. El orden <strong class="text-rose-400">comprimir ê¢â â calibrar ê¢â â adaptar</strong> no es arbitraria: cada etapa trabaja sobre el resultado de la anterior, e invertir cualquier par desperdicia trabajo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m61-t7-p1">Los comandos de comunicaciêÂ³n ganan fuerza cuando se encadenan. El orden <strong class="text-rose-400">comprimir ê¢â â calibrar ê¢â â adaptar</strong> no es arbitraria: cada etapa trabaja sobre el resultado de la anterior, e invertir cualquier par desperdicia trabajo.</p>
 <div class="rounded-2xl border border-rose-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Pipeline de tres etapas de izquierda a derecha: brief comprime el contenido en una pantalla, explain ajusta la profundidad al nivel del lector, audience adapta los ejemplos, las objeciones y el llamado a la acciêÂ³n al pêÂºblico; debajo de cada etapa, la pregunta que responde" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -537,22 +537,22 @@
 <p class="text-sm text-neutral-300"><strong class="text-rose-400">êÂ¿Nuevo por aquêÂ­?</strong> <strong>Traspaso de salida</strong> es el mecanismo de /chain (detallado en el mêÂ³dulo 6.2): el resultado de un comando entra como insumo del siguiente, sin que tengas que copiar y pegar. Es lo que garantiza que /audience trabaje sobre el brief y no otra vez sobre el documento original.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 8 Oficina: email em 4 formatos -->
-<section class="mb-16" data-ARCKHê-topic="modulo-6-1#topico-8" id="topico-8">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-8" id="topico-8">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">8</span>
 <h2 class="text-2xl font-bold">ê°Å¸âºÂ ê¯Â¸Â Taller: un email en 4 formatos</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHê-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m61-t8-p1">Hora de ejecutar todo junto. Toma un correo electrêÂ³nico <strong class="text-rose-400">real</strong> ê¢â¬â preferiblemente uno que hayas tenido que enviar a mêÂ¡s de una persona y que hayas enviado igual a todas. Se convertirêÂ¡ en cuatro piezas, con el mismo contenido y distintos lectores.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m61-t8-p1">Hora de ejecutar todo junto. Toma un correo electrêÂ³nico <strong class="text-rose-400">real</strong> ê¢â¬â preferiblemente uno que hayas tenido que enviar a mêÂ¡s de una persona y que hayas enviado igual a todas. Se convertirêÂ¡ en cuatro piezas, con el mismo contenido y distintos lectores.</p>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">1</span></div>
@@ -595,21 +595,21 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done hidden">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como leêÂ­do</span><span class="ARCKHê-label-done hidden">LeêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done hidden">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como leêÂ­do</span><span class="ARCKHÉ-label-done hidden">LeêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="ARCKHê-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHê-check="modulo-6-1#q1">
+<div class="ARCKHÉ-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-ARCKHÉ-check="modulo-6-1#q1">
 <p class="font-medium mb-4">AutoverificaciêÂ³n rêÂ¡pida (opcional): êÂ¿quêÂ© diferencia hay entre /brief y un resumen comêÂºn?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">El brief es mêÂ¡s corto</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">El resumen acorta todo por igual; el brief elimina lo que no cambia la decisiêÂ³n y preserva lo que sêÂ­ la cambia</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">No hay diferencia: son sinêÂ³nimos</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">El brief es mêÂ¡s corto</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">El resumen acorta todo por igual; el brief elimina lo que no cambia la decisiêÂ³n y preserva lo que sêÂ­ la cambia</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">No hay diferencia: son sinêÂ³nimos</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
@@ -631,30 +631,30 @@
 </div>
 </div>
 </section>
-<div aria-label="Progreso de la ruta 6" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-4" data-ARCKHê-meter="trilha:6" role="progressbar">
+<div aria-label="Progreso de la ruta 6" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-4" data-ARCKHÉ-meter="trilha:6" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Ruta 6:</span>
-<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Progreso del curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-meter max-w-md mb-8" data-ARCKHê-meter="curso" role="progressbar">
+<div aria-label="Progreso del curso" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter max-w-md mb-8" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Curso:</span>
-<div class="ARCKHê-bar flex-1"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-ARCKHê-meter-pct="">0%</span>
+<div class="ARCKHÉ-bar flex-1"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="êÂndice de la pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
-<p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHê-toc-pos">1</span> de <span class="ARCKHê-toc-total">8</span></p>
+<nav aria-label="êÂndice de la pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">SecciêÂ³n <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">8</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-1">1. /brief</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-2">2. /explain</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-3">3. /teach</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-4">4. /translate + /rewrite</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-5">5. /format</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-6">6. /audience</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-7">7. Pipeline briefê¢â âexplainê¢â âaudience</a></li>
-<li><a class="ARCKHê-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-8">8. Taller: email en 4 formatos</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-1">1. /brief</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-2">2. /explain</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-3">3. /teach</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-4">4. /translate + /rewrite</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-5">5. /format</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-6">6. /audience</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-7">7. Pipeline briefê¢â âexplainê¢â âaudience</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-8">8. Taller: email en 4 formatos</a></li>
 </ul>
 </nav>
 </div>
@@ -663,8 +663,8 @@
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.ARCKHê && ARCKHê.registerCheck) {
-    ARCKHê.registerCheck('modulo-6-1#q1', {
+  if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+    ARCKHÉ.registerCheck('modulo-6-1#q1', {
       answer: 1,
       explain: {
         0: "Tamanho êÂ© consequêÂªncia, nêÂ£o critêÂ©rio. Um brief pode ser maior que um resumo ruim.",
@@ -677,7 +677,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ê°Å¸Â§Â­ ARCKHê Command Language êÂ· Curso interactivo êÂ· 2026</p>
+<p>ê°Å¸Â§Â­ ARCKHÉ Command Language êÂ· Curso interactivo êÂ· 2026</p>
 </div>
 </footer>
 <script>
@@ -717,7 +717,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>

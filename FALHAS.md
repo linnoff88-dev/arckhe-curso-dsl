@@ -1,4 +1,4 @@
-# FALHAS ê¢â¬â curso-ARCKHê-dsl
+# FALHAS ê¢â¬â curso-ARCKHÉ-dsl
 
 | data | o que quebrou | menor correêÂ§êÂ£o | prompt \| infra |
 |---|---|---|---|
