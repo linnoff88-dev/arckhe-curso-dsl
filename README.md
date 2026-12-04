@@ -1,10 +1,10 @@
-[![arckhe-curso-inema-dsl — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-inema-dsl/)
+[![arckhe-curso-dsl — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-dsl/)
 
-# arckhe-curso-inema-dsl — ARCKHÉ AI
+# arckhe-curso-dsl — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-inema-dsl/
+**URL:** https://linnoff88-dev.github.io/arckhe-curso-dsl/
 
 ## Estrutura
 
@@ -19,9 +19,9 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-inema-dsl/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-curso-inema-dsl)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-dsl/)
+- [Repositório](https://github.com/linnoff88-dev/arckhe-curso-dsl)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-curso-inema-dsl](https://github.com/linnoff88-dev/arckhe-curso-inema-dsl)
+ARCKHÉ AI · [linnoff88-dev/arckhe-curso-dsl](https://github.com/linnoff88-dev/arckhe-curso-dsl)
