@@ -1,4 +1,4 @@
-# INEMA Command Language — DSL v0.1
+# ARCKHÉ AI Command Language — DSL v0.1
 
 ## Propósito
 Uma linguagem operacional curta para controlar como modelos e agentes de IA pesquisam, verificam, analisam, criticam, decidem, planejam, executam e comunicam.

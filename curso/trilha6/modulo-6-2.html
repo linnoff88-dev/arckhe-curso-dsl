@@ -2,37 +2,38 @@
 
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Módulo 6.2 — Meta-comandos e maestria | INEMA Command Language</title>
-<meta content="inema-dsl" name="inema-course"/>
+<title>Módulo 6.2 — Meta-comandos e maestria | ARCKHÉ AI Command Language</title>
+<meta content="arckhe-dsl" name="arckhe-course"/>
 <!-- ANTI-FOUC -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'arckhe-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'arckhe-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true, attr: null, cs: 'dark' },
+        'arckhe-dark': { dark: true, attr: null, cs: 'dark' },
         'claro': { dark: false, attr: null, cs: 'light' },
         'sepia': { dark: false, attr: 'sepia', cs: 'light' },
         'foco': { dark: null, attr: 'foco', cs: null },
         'contraste': { dark: true, attr: 'contraste', cs: 'dark' }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['arckhe-dark'];
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
@@ -41,7 +42,7 @@
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--arckhe-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -59,13 +60,13 @@
   </script>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
-{"course":"inema-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /inema","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificação","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+<script data-arckhe-manifest="" type="application/json">
+{"course":"arckhe-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /arckhe","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificação","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
 {"n":"2","title":"Pesquisa & Análise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Análise e síntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
 {"n":"3","title":"Crítica & Decisão","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Comparação e decisão","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
 {"n":"4","title":"Plano & Execução","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Execução e operações","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
@@ -78,10 +79,10 @@
     .dark body { background-color: #111827; }
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #FACC15; padding: .5rem 1rem; border-radius: .5rem; }
+    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #6C67BD; padding: .5rem 1rem; border-radius: .5rem; }
     .skip:focus { left: .5rem; top: .5rem; }
     [id] { scroll-margin-top: 88px; }
-    :focus-visible { outline: 3px solid var(--accent-2, #38bdf8); outline-offset: 2px; }
+    :focus-visible { outline: 3px solid var(--accent-2, #697B93); outline-offset: 2px; }
 
     html:not(.dark) body { background-color: #f8fafc; }
     html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
@@ -117,7 +118,7 @@
     html:not(.dark) .bg-purple-900\/20 { background-color: rgba(124, 58, 237, 0.08); }
     html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
     html:not(.dark) .hover\:bg-purple-500\/30:hover { background-color: rgba(124, 58, 237, 0.18); }
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217, 119, 6, 0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(217, 119, 6, 0.08); }
@@ -140,14 +141,14 @@
     html:not(.dark) .text-red-400 { color: #b91c1c; }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
     html:not(.dark) .bg-primary\/20 { background-color: rgba(161, 98, 7, 0.15); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
     .dark .border-dark-600 { border-color: #374151; }
@@ -160,8 +161,8 @@
       .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
     }
   </style>
-<link href="https://inematds.github.io/curso-inema-dsl/curso/trilha6/modulo-6-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/en/curso/trilha6/modulo-6-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-inema-dsl/es/curso/trilha6/modulo-6-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-6-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha6/modulo-6-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha6/modulo-6-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-curso-dsl/curso/trilha6/modulo-6-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-dsl/en/curso/trilha6/modulo-6-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-dsl/es/curso/trilha6/modulo-6-2.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-6-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha6/modulo-6-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha6/modulo-6-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -169,17 +170,17 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
 <span class="text-2xl">🧭</span>
-<span class="font-bold text-lg hidden sm:inline">INEMA DSL</span>
+<span class="font-bold text-lg hidden sm:inline">ARCKHÉ AI DSL</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://arckhe" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://inema.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://arckhe.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
-<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-inema-journey-open="" title="Sua jornada no curso" type="button">
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors text-sm" data-arckhe-journey-open="" title="Sua jornada no curso" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Minha jornada</span>
-<span aria-hidden="true" class="inema-journey-badge hidden" data-inema-journey-badge=""></span>
+<span aria-hidden="true" class="arckhe-journey-badge hidden" data-arckhe-journey-badge=""></span>
 </button>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-2 sm:px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Pesquisa</span></a>
@@ -203,23 +204,23 @@
 <span class="text-rose-400">Módulo 6.2</span>
 </div>
 </nav>
-<article data-inema-module="6-2" data-inema-track="6" id="modulo-6-2">
+<article data-arckhe-module="6-2" data-arckhe-track="6" id="modulo-6-2">
 <header class="bg-gradient-to-br from-rose-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-rose-500/20 text-rose-400 text-xs font-semibold rounded-full mb-4">MODULO 6.2</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-4">🎛️ Meta-comandos e maestria</h1>
-<p class="text-lg text-neutral-400 max-w-3xl" data-inema-block="m6-2-head">Os três comandos que operam sobre todos os outros — /mode, /chain e /preset —, as cinco receitas compostas do documento, a estrutura YAML de um comando, as regras de precedência e o que vem na v0.2.</p>
+<p class="text-lg text-neutral-400 max-w-3xl" data-arckhe-block="m6-2-head">Os três comandos que operam sobre todos os outros — /mode, /chain e /preset —, as cinco receitas compostas do documento, a estrutura YAML de um comando, as regras de precedência e o que vem na v0.2.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">7</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">65</div><div class="text-xs text-neutral-400">Minutos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">Avançado</div><div class="text-xs text-neutral-400">Nível</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">Teoria+Prática</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do módulo 6.2" aria-valuemax="100" aria-valuemin="0" class="inema-meter mt-6 max-w-md" data-inema-meter="modulo:6-2" role="progressbar">
+<div aria-label="Progresso do módulo 6.2" aria-valuemax="100" aria-valuemin="0" class="arckhe-meter mt-6 max-w-md" data-arckhe-meter="modulo:6-2" role="progressbar">
 <div class="flex items-center gap-3">
-<span class="text-rose-400 font-bold w-12" data-inema-meter-pct="">0%</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-16" data-inema-meter-frac="">0 de 7</span>
+<span class="text-rose-400 font-bold w-12" data-arckhe-meter-pct="">0%</span>
+<div class="arckhe-bar flex-1"><div class="arckhe-bar__fill" data-arckhe-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-16" data-arckhe-meter-frac="">0 de 7</span>
 </div>
 </div>
 </div>
@@ -228,15 +229,15 @@
 <div class="grid grid-cols-1 lg:grid-cols-[1fr_240px] gap-10">
 <div><!-- COLUNA PRINCIPAL -->
 <!-- TOPICO 1 /mode -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-1" id="topico-1">
+<section class="mb-16" data-arckhe-topic="modulo-6-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">🎚️ /mode — perfis globais de comportamento</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-arckhe-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t1-p1">Ativa um <strong class="text-rose-400">perfil persistente de comportamento</strong> para a execução atual. Os comandos seguintes herdam o modo sem que você repita: um <code class="font-mono text-xs">/mode conservador</code> faz o /research citar mais fontes, o /decide pedir mais evidência e o /estimate alargar a faixa.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m62-t1-p1">Ativa um <strong class="text-rose-400">perfil persistente de comportamento</strong> para a execução atual. Os comandos seguintes herdam o modo sem que você repita: um <code class="font-mono text-xs">/mode conservador</code> faz o /research citar mais fontes, o /decide pedir mais evidência e o /estimate alargar a faixa.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
@@ -265,22 +266,22 @@
 <p class="text-sm text-neutral-300"><strong class="text-rose-400">Novo aqui?</strong> <strong>Persistente</strong> aqui significa "vale até ser trocado explicitamente" — não "vale para sempre". O modo dura a execução atual; um novo /mode substitui o anterior, e o runtime volta ao padrão quando a sessão acaba.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done hidden">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 2 /chain -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-2" id="topico-2">
+<section class="mb-16" data-arckhe-topic="modulo-6-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">⛓️ /chain — encadeamento com passagem de saída</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-arckhe-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t2-p1">Executa comandos em <strong class="text-rose-400">ordem explícita, passando a saída relevante de um para o próximo</strong>. A composição em linha do módulo 1.1 (<code class="font-mono text-xs">/truth /gaps /rank</code>) aplica todos ao mesmo insumo; o /chain faz o /gaps trabalhar sobre o que o /truth produziu — e o /rank sobre o que o /gaps produziu.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m62-t2-p1">Executa comandos em <strong class="text-rose-400">ordem explícita, passando a saída relevante de um para o próximo</strong>. A composição em linha do módulo 1.1 (<code class="font-mono text-xs">/truth /gaps /rank</code>) aplica todos ao mesmo insumo; o /chain faz o /gaps trabalhar sobre o que o /truth produziu — e o /rank sobre o que o /gaps produziu.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-rose-900/20 rounded-xl border border-rose-500/30 p-6">
 <h4 class="font-bold text-rose-400 mb-4">✓ Chain de verdade</h4>
@@ -309,22 +310,22 @@
 <p class="text-neutral-300 text-sm">Cadeias longas cansam de ler. Acima de 5 comandos, quebre em duas cadeias com um /brief no meio — ou promova a cadeia a /preset (próximo tópico).</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done hidden">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 3 /preset -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-3" id="topico-3">
+<section class="mb-16" data-arckhe-topic="modulo-6-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">📦 /preset — pacotes oficiais de comandos</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-arckhe-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t3-p1">Expande um <strong class="text-rose-400">nome curto para uma cadeia predefinida</strong> de comandos com parâmetros. É o /chain que ganhou nome: <code class="font-mono text-xs">/preset decisao-confiavel</code> em vez de digitar seis comandos — e, mais importante, em vez de cada pessoa do time digitar seis comandos diferentes.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m62-t3-p1">Expande um <strong class="text-rose-400">nome curto para uma cadeia predefinida</strong> de comandos com parâmetros. É o /chain que ganhou nome: <code class="font-mono text-xs">/preset decisao-confiavel</code> em vez de digitar seis comandos — e, mais importante, em vez de cada pessoa do time digitar seis comandos diferentes.</p>
 <div class="bg-gradient-to-br from-rose-900/30 to-dark-800 rounded-xl border border-rose-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-rose-400 mb-3 flex items-center"><span class="mr-2">🏷️</span> Quando uma cadeia merece virar preset</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
@@ -347,24 +348,24 @@
 <p class="text-sm text-neutral-300"><strong class="text-rose-400">Novo aqui?</strong> <strong>Preset oficial</strong> é um preset definido e versionado pela linguagem (ou pelo time), com nome reservado — diferente de um atalho pessoal. A v0.1 lista cinco receitas candidatas a preset oficial; a v0.2 promete formalizá-las (tópico 7).</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done hidden">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 4 As 5 receitas -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-4" id="topico-4">
+<section class="mb-16" data-arckhe-topic="modulo-6-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">📚 As 5 receitas compostas do documento</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-arckhe-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t4-p1">O documento fecha com cinco cadeias recomendadas. Elas não são exemplos — são o <strong class="text-rose-400">mapa do curso inteiro</strong>: cada uma atravessa três ou quatro trilhas e mostra a ordem em que as famílias conversam.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m62-t4-p1">O documento fecha com cinco cadeias recomendadas. Elas não são exemplos — são o <strong class="text-rose-400">mapa do curso inteiro</strong>: cada uma atravessa três ou quatro trilhas e mostra a ordem em que as famílias conversam.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
-<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-neutral-100">Composição recomendada — INEMA Command Language v0.1</h3></div>
+<div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-neutral-100">Composição recomendada — ARCKHÉ AI Command Language v0.1</h3></div>
 <pre class="font-mono text-xs sm:text-sm bg-dark-900/70 p-4 overflow-x-auto text-neutral-300 whitespace-pre"># Decisão confiável
 /research /truth /gaps /pushback /rank /decide
 
@@ -405,22 +406,22 @@
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done hidden">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 5 Estrutura YAML -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-5" id="topico-5">
+<section class="mb-16" data-arckhe-topic="modulo-6-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">🧬 Estrutura interna YAML de um comando</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-arckhe-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t5-p1">Por baixo de cada barra há uma definição. O documento sugere uma <strong class="text-rose-400">estrutura YAML de nove campos</strong> para qualquer comando — e é ela que faz a linguagem ser executável por um runtime, não só legível por humanos.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m62-t5-p1">Por baixo de cada barra há uma definição. O documento sugere uma <strong class="text-rose-400">estrutura YAML de nove campos</strong> para qualquer comando — e é ela que faz a linguagem ser executável por um runtime, não só legível por humanos.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
 <div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-neutral-100">Estrutura interna sugerida — exemplo: /truth</h3></div>
 <pre class="font-mono text-xs sm:text-sm bg-dark-900/70 p-4 overflow-x-auto text-neutral-300 whitespace-pre">name: /truth
@@ -461,39 +462,39 @@ fallback:
 <p class="text-sm text-neutral-300"><strong class="text-rose-400">Novo aqui?</strong> <strong>YAML</strong> é um formato de texto para descrever dados estruturados, legível por humanos e por máquinas — chave: valor, listas com hífen, indentação como hierarquia. É o formato natural para definir comandos porque um agente lê e uma pessoa revisa o mesmo arquivo.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done hidden">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 6 Precedência -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-6" id="topico-6">
+<section class="mb-16" data-arckhe-topic="modulo-6-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">⚖️ Precedência e resolução de conflitos</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-arckhe-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m62-t6-p1">O que acontece quando <code class="font-mono text-xs">/mode conservador</code> está ativo, você chama um <code class="font-mono text-xs">/preset</code> que embute modo exploratório, e dentro dele um comando tem parâmetro explícito? A resposta da v0.1 é uma regra só: <strong class="text-rose-400">o mais específico vence</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-arckhe-block="m62-t6-p1">O que acontece quando <code class="font-mono text-xs">/mode conservador</code> está ativo, você chama um <code class="font-mono text-xs">/preset</code> que embute modo exploratório, e dentro dele um comando tem parâmetro explícito? A resposta da v0.1 é uma regra só: <strong class="text-rose-400">o mais específico vence</strong>.</p>
 <div class="rounded-2xl border border-rose-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Diagrama de precedência em camadas concêntricas: no anel externo o modo global, no anel do meio o preset, dentro dele a cadeia de comandos, e no centro o comando com seus parâmetros; uma legenda à direita indica que o mais interno vence em conflito" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
 <lineargradient id="m62-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fb7185"></stop><stop offset="1" stop-color="#f43f5e"></stop></lineargradient>
 <filter height="180%" id="m62-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<marker id="m62-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m62-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="#2a0f16" height="200" opacity="0.9" rx="18" stroke="#fb7185" stroke-width="1.5" width="520" x="60" y="20"></rect>
 <text fill="#fda4af" font-family="Inter,sans-serif" font-size="12" font-weight="600" x="80" y="42">/mode — perfil global</text>
 <rect fill="#2a0f16" height="150" rx="14" stroke="#fb7185" stroke-width="1.5" width="440" x="100" y="55"></rect>
 <text fill="#fda4af" font-family="Inter,sans-serif" font-size="12" font-weight="600" x="120" y="77">/preset — pacote nomeado</text>
-<rect fill="#0e1b26" height="100" rx="12" stroke="#38bdf8" stroke-width="1.5" width="360" x="140" y="90"></rect>
+<rect fill="#0e1b26" height="100" rx="12" stroke="#697B93" stroke-width="1.5" width="360" x="140" y="90"></rect>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12" font-weight="600" x="160" y="112">/chain — ordem e passagem de saída</text>
 <g filter="url(#m62-glow)"><rect fill="#0e1b26" height="50" rx="10" stroke="url(#m62-grad)" stroke-width="2" width="280" x="180" y="125"></rect></g>
 <text fill="#fecdd3" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="320" y="147">/comando [parâmetros]</text>
 <text fill="#fda4af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="320" y="165">o mais específico</text>
-<path d="M640,120 L600,120" fill="none" marker-end="url(#m62-ah)" stroke="#38bdf8" stroke-width="1.8"></path>
+<path d="M640,120 L600,120" fill="none" marker-end="url(#m62-ah)" stroke="#697B93" stroke-width="1.8"></path>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13" font-weight="600" x="660" y="100">Regra de precedência</text>
 <text fill="#a8a29e" font-family="Inter,sans-serif" font-size="12" x="660" y="124">parâmetro explícito &gt; comando &gt; chain</text>
 <text fill="#a8a29e" font-family="Inter,sans-serif" font-size="12" x="660" y="144">&gt; preset &gt; mode &gt; padrão do runtime</text>
@@ -533,22 +534,22 @@ fallback:
 <p class="text-neutral-300 text-sm">A regra "específico vence" é a convenção recomendada, não uma especificação testada. A v0.2 promete precedência formal (próximo tópico). Até lá, quando o resultado surpreender, pergunte ao runtime qual modo e quais parâmetros estavam ativos — não assuma.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done hidden">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- TOPICO 7 Roadmap v0.2 -->
-<section class="mb-16" data-inema-topic="modulo-6-2#topico-7" id="topico-7">
+<section class="mb-16" data-arckhe-topic="modulo-6-2#topico-7" id="topico-7">
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">7</span>
 <h2 class="text-2xl font-bold">🛣️ Roadmap v0.2 — o que vem depois</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-arckhe-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m62-t7-p1">O documento termina com honestidade: a v0.1 é uma linguagem <strong class="text-rose-400">operacional, não formal</strong>. Oito itens estão listados para a v0.2 — e cada um responde a uma fragilidade que você provavelmente já sentiu neste curso.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-arckhe-block="m62-t7-p1">O documento termina com honestidade: a v0.1 é uma linguagem <strong class="text-rose-400">operacional, não formal</strong>. Oito itens estão listados para a v0.2 — e cada um responde a uma fragilidade que você provavelmente já sentiu neste curso.</p>
 <div class="overflow-x-auto mb-6">
 <table class="w-full text-sm border-collapse">
 <thead>
@@ -586,7 +587,7 @@ fallback:
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
 <div class="p-4 border-b border-dark-600"><h3 class="font-semibold text-rose-400">🎯 Copie e rode</h3></div>
 <div class="p-4">
-<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/review do meu uso da INEMA Command Language neste curso: quais comandos usei mais, quais nunca usei, onde a saída surpreendeu e qual item da v0.2 resolveria cada surpresa</pre>
+<pre class="font-mono text-sm bg-dark-900/70 rounded-lg p-4 overflow-x-auto text-neutral-300 whitespace-pre-wrap">/review do meu uso da ARCKHÉ AI Command Language neste curso: quais comandos usei mais, quais nunca usei, onde a saída surpreendeu e qual item da v0.2 resolveria cada surpresa</pre>
 <p class="text-sm text-neutral-400 mt-3"><strong class="text-neutral-300">Como verificar:</strong> a saída lista pelo menos um comando que você nunca rodou — e ele merece uma tentativa antes de fechar a aba.</p>
 </div>
 </div>
@@ -595,21 +596,21 @@ fallback:
 <p class="text-neutral-300 text-sm">Você fechou o curso. Se voltar a uma só página, volte ao módulo 1.1 (a sintaxe e as 10 regras) e a este 6.2 — o começo e o fim são os dois lugares onde a linguagem inteira cabe numa tela.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done hidden">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done hidden">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-rose-500/20 border border-rose-500/30 text-rose-400 hover:bg-rose-500/30 transition-colors" data-arckhe-read-toggle="" type="button">
+<span aria-hidden="true" class="arckhe-ico-todo">○</span><span aria-hidden="true" class="arckhe-ico-done hidden">●</span>
+<span class="arckhe-label-todo">Marcar como lido</span><span class="arckhe-label-done hidden">Lido</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM -->
-<div class="inema-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-inema-check="modulo-6-2#q1">
+<div class="arckhe-check bg-dark-800 border border-dark-600 rounded-xl p-6 mb-12" data-arckhe-check="modulo-6-2#q1">
 <p class="font-medium mb-4">Auto-verificação rápida (opcional): qual é a diferença entre composição em linha (/truth /gaps /rank) e /chain(/truth -&gt; /gaps -&gt; /rank)?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Nenhuma — são duas sintaxes para a mesma coisa</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Em linha, todos os comandos rodam sobre o mesmo insumo; no /chain, cada um recebe a saída do anterior</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">O /chain é mais rápido porque roda em paralelo</button>
+<div class="arckhe-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-arckhe-check-option="0" type="button">Nenhuma — são duas sintaxes para a mesma coisa</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-arckhe-check-option="1" type="button">Em linha, todos os comandos rodam sobre o mesmo insumo; no /chain, cada um recebe a saída do anterior</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-arckhe-check-option="2" type="button">O /chain é mais rápido porque roda em paralelo</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-arckhe-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO FINAL -->
 <section class="mb-12">
@@ -623,7 +624,7 @@ fallback:
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-rose-400 mb-2">Você concluiu o curso:</h3>
-<p class="text-neutral-300">Trilha 6 encerrada — e com ela as 6 trilhas e os 100 comandos da INEMA Command Language. Volte ao início para revisar o mapa completo ou abra "Minha jornada" para ver o que ficou marcado como dúvida.</p>
+<p class="text-neutral-300">Trilha 6 encerrada — e com ela as 6 trilhas e os 100 comandos da ARCKHÉ AI Command Language. Volte ao início para revisar o mapa completo ou abra "Minha jornada" para ver o que ficou marcado como dúvida.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Voltar para Trilha</a>
@@ -631,29 +632,29 @@ fallback:
 </div>
 </div>
 </section>
-<div aria-label="Progresso da trilha 6" aria-valuemax="100" aria-valuemin="0" class="inema-meter max-w-md mb-4" data-inema-meter="trilha:6" role="progressbar">
+<div aria-label="Progresso da trilha 6" aria-valuemax="100" aria-valuemin="0" class="arckhe-meter max-w-md mb-4" data-arckhe-meter="trilha:6" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Trilha 6:</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-inema-meter-pct="">0%</span>
+<div class="arckhe-bar flex-1"><div class="arckhe-bar__fill" data-arckhe-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-arckhe-meter-pct="">0%</span>
 </div>
 </div>
-<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="inema-meter max-w-md mb-8" data-inema-meter="curso" role="progressbar">
+<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="arckhe-meter max-w-md mb-8" data-arckhe-meter="curso" role="progressbar">
 <div class="flex items-center gap-2"><span class="text-xs text-neutral-500 w-24">Curso:</span>
-<div class="inema-bar flex-1"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
-<span class="text-xs text-neutral-400 w-14" data-inema-meter-pct="">0%</span>
+<div class="arckhe-bar flex-1"><div class="arckhe-bar__fill" data-arckhe-meter-fill=""></div></div>
+<span class="text-xs text-neutral-400 w-14" data-arckhe-meter-pct="">0%</span>
 </div>
 </div>
 </div><!-- /coluna principal -->
-<nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Seção <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">7</span></p>
+<nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start" data-arckhe-toc="">
+<p class="text-sm text-neutral-400 mb-2">Seção <span class="arckhe-toc-pos">1</span> de <span class="arckhe-toc-total">7</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-1">1. /mode</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-2">2. /chain</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-3">3. /preset</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-4">4. As 5 receitas</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-5">5. Estrutura YAML</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-6">6. Precedência</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-7">7. Roadmap v0.2</a></li>
+<li><a class="arckhe-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-1">1. /mode</a></li>
+<li><a class="arckhe-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-2">2. /chain</a></li>
+<li><a class="arckhe-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-3">3. /preset</a></li>
+<li><a class="arckhe-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-4">4. As 5 receitas</a></li>
+<li><a class="arckhe-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-5">5. Estrutura YAML</a></li>
+<li><a class="arckhe-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-6">6. Precedência</a></li>
+<li><a class="arckhe-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="#topico-7">7. Roadmap v0.2</a></li>
 </ul>
 </nav>
 </div>
@@ -662,8 +663,8 @@ fallback:
 </main>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
-  if (window.INEMA && INEMA.registerCheck) {
-    INEMA.registerCheck('modulo-6-2#q1', {
+  if (window.ARCKHÉ AI && ARCKHÉ AI.registerCheck) {
+    ARCKHÉ AI.registerCheck('modulo-6-2#q1', {
       answer: 1,
       explain: {
         0: "Há diferença de mecanismo: em linha não há passagem de saída.",
@@ -676,7 +677,7 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>🧭 INEMA Command Language · Curso interativo · 2026</p>
+<p>🧭 ARCKHÉ AI Command Language · Curso interativo · 2026</p>
 </div>
 </footer>
 <script>
@@ -716,7 +717,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') { window.ARCKHÉ AI.init(); }
   </script>
 </body>
 </html>

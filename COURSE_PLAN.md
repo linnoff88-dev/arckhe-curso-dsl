@@ -1,4 +1,4 @@
-# COURSE PLAN — INEMA Command Language (formato-curso-v2)
+# COURSE PLAN — ARCKHÉ AI Command Language (formato-curso-v2)
 
 Fonte-de-verdade ESTRUTURAL deste curso. Qualquer página gerada deve seguir este plano EXATAMENTE.
 Conteúdo didático vem de `ref/INEMA_Command_Language_DSL_v0.1.md` (ler antes de escrever qualquer módulo).
@@ -10,10 +10,10 @@ Página canônica de referência (copiar padrões de markup daqui): `index.html`
 
 | Campo | Valor |
 |---|---|
-| Nome do curso | INEMA Command Language |
-| Logo/nav | 🧭 + "INEMA DSL" (link para `../../index.html` nos internos; `index.html` na landing) |
+| Nome do curso | ARCKHÉ AI Command Language |
+| Logo/nav | 🧭 + "ARCKHÉ AI DSL" (link para `../../index.html` nos internos; `index.html` na landing) |
 | Emoji do curso | 🧭 |
-| courseId (`<meta name="inema-course">`) | `inema-dsl` |
+| courseId (`<meta name="arckhe-course">`) | `arckhe-dsl` |
 | Idioma | pt-BR, tom direto/concreto, brasileiro, sem coachzinho |
 | Tagline | "Uma linguagem operacional de 100 comandos para pesquisar, verificar, decidir e executar com IA." |
 
@@ -61,8 +61,8 @@ rose `#fb7185`/`#f43f5e`/`#2a0f16`. Secundária sempre ciano `#38bdf8` (fill `#0
 ## Módulos e tópicos (CONTAGENS FIXAS — manifesto depende delas)
 
 ### Trilha 1 — Fundamentos (Emerald)
-**1.1 ⌨️ A linguagem /inema** (~65 min, 7 tópicos) `modulo-1-1.html`
-1. O que é a INEMA Command Language · 2. A sintaxe-base: `/comando [parâmetros]` · 3. As 10 regras da linguagem ·
+**1.1 ⌨️ A linguagem /arckhe** (~65 min, 7 tópicos) `modulo-1-1.html`
+1. O que é a ARCKHÉ AI Command Language · 2. A sintaxe-base: `/comando [parâmetros]` · 3. As 10 regras da linguagem ·
 4. Composição em linha (`/truth /gaps /rank`) · 5. Encadear com `/chain` e controlar ordem ·
 6. `/mode` e `/preset`: modo global e macros · 7. Runtime: registro, confiança, aceitação e fallback
 
@@ -141,9 +141,9 @@ rose `#fb7185`/`#f43f5e`/`#2a0f16`. Secundária sempre ciano `#38bdf8` (fill `#0
 ## MANIFESTO (idêntico em TODAS as páginas, no `<head>`)
 
 ```html
-<script type="application/json" data-inema-manifest>
-{"course":"inema-dsl","tracks":[
-{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /inema","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificação","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
+<script type="application/json" data-arckhe-manifest>
+{"course":"arckhe-dsl","tracks":[
+{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"A linguagem /arckhe","topics":7,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Verdade e verificação","topics":8,"href":"curso/trilha1/modulo-1-2.html"}]},
 {"n":"2","title":"Pesquisa & Análise","modules":[{"id":"2-1","title":"Pesquisa e descoberta","topics":8,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Análise e síntese","topics":8,"href":"curso/trilha2/modulo-2-2.html"}]},
 {"n":"3","title":"Crítica & Decisão","modules":[{"id":"3-1","title":"Red team e robustez","topics":8,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Comparação e decisão","topics":8,"href":"curso/trilha3/modulo-3-2.html"}]},
 {"n":"4","title":"Plano & Execução","modules":[{"id":"4-1","title":"Planejamento e arquitetura","topics":8,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Execução e operações","topics":8,"href":"curso/trilha4/modulo-4-2.html"}]},
@@ -164,26 +164,26 @@ rose `#fb7185`/`#f43f5e`/`#2a0f16`. Secundária sempre ciano `#38bdf8` (fill `#0
 
 ## Contrato técnico de toda página (resumo — detalhes no MASTER)
 
-1. `<html lang="pt-BR" class="dark">`; `<head>`: charset, viewport, title, `<meta name="inema-course" content="inema-dsl">`,
+1. `<html lang="pt-BR" class="dark">`; `<head>`: charset, viewport, title, `<meta name="arckhe-course" content="arckhe-dsl">`,
    **anti-FOUC inline PRIMEIRO** (snippet da landing, trocar só nada — é idêntico em todas), Tailwind CDN + config,
    Inter, **manifesto**, `<link rel="stylesheet"> learn.css relativo`, `<style>` com: CSS base + `.topic-explanation`,
    bloco light-mode COMPLETO (Partes 1-4 + acento(s) da página + `html:not(.dark) svg[role="img"]{filter:saturate(.82) brightness(.96)}`),
    bordas suavizadas dark (`border-dark-600` E `divide-dark-600` → `#374151`), `scroll-margin-top:88px` em alvos,
    keyframes `wf-pulse` sob `prefers-reduced-motion: no-preference`.
-2. Body: `<a class="skip" href="#conteudo">` (classe .skip no CSS), nav sticky completo (logo | INEMA.CLUB sky - PRO amber/slate,
-   6 botões de trilha com ativa colorida, mobile T1..T6, botão "Minha jornada" `data-inema-journey-open` + badge,
-   trigger de aparência `data-inema-appearance-toggle="[data-inema-appearance]"` + painel `[data-inema-appearance]`
+2. Body: `<a class="skip" href="#conteudo">` (classe .skip no CSS), nav sticky completo (logo | ARCKHÉ AI sky - PRO amber/slate,
+   6 botões de trilha com ativa colorida, mobile T1..T6, botão "Minha jornada" `data-arckhe-journey-open` + badge,
+   trigger de aparência `data-arckhe-appearance-toggle="[data-arckhe-appearance]"` + painel `[data-arckhe-appearance]`
    (markup §3.7 do LEARN-LAYER), theme toggle sol/lua). `<main id="conteudo">`. Footer.
 3. Fim do body: JS-núcleo v1 (toggleTopic, theme-toggle, openModal/closeModal quando houver modal),
-   depois `<script src="…assets/learn.js"></script>`, depois `INEMA.init()`. NUNCA outra ordem.
-4. Módulos: cada seção `<section id="topico-N" data-inema-topic="modulo-X-Y#topico-N">` com círculo GRANDE w-12,
-   título h2 emoji, intro com parágrafos anotáveis (`data-inema-block="mXY-tN-pK"`), boxes variados,
-   glossário-inline "Novo aqui?" para TODO termo técnico novo, botão marcar-lido (`data-inema-read-toggle aria-pressed`,
-   `justify-start`, spans `.inema-ico-todo/.inema-ico-done/.inema-label-todo/.inema-label-done`),
-   dúvida (`data-inema-doubt-toggle`) no header do tópico, wrapper externo `<article id="modulo-X-Y"
-   data-inema-module="X-Y" data-inema-track="N">`, medidores (`data-inema-meter="modulo:X-Y"` barra + `trilha:N` + `curso`
-   compactos), TOC sticky `data-inema-toc` + contador, ≥1 SVG futurista, ≥1 checagem leve (`data-inema-check` +
-   `INEMA.registerCheck`), resumo final com checklist ✓ + próximo módulo + CTAs.
+   depois `<script src="…assets/learn.js"></script>`, depois `ARCKHÉ AI.init()`. NUNCA outra ordem.
+4. Módulos: cada seção `<section id="topico-N" data-arckhe-topic="modulo-X-Y#topico-N">` com círculo GRANDE w-12,
+   título h2 emoji, intro com parágrafos anotáveis (`data-arckhe-block="mXY-tN-pK"`), boxes variados,
+   glossário-inline "Novo aqui?" para TODO termo técnico novo, botão marcar-lido (`data-arckhe-read-toggle aria-pressed`,
+   `justify-start`, spans `.arckhe-ico-todo/.arckhe-ico-done/.arckhe-label-todo/.arckhe-label-done`),
+   dúvida (`data-arckhe-doubt-toggle`) no header do tópico, wrapper externo `<article id="modulo-X-Y"
+   data-arckhe-module="X-Y" data-arckhe-track="N">`, medidores (`data-arckhe-meter="modulo:X-Y"` barra + `trilha:N` + `curso`
+   compactos), TOC sticky `data-arckhe-toc` + contador, ≥1 SVG futurista, ≥1 checagem leve (`data-arckhe-check` +
+   `ARCKHÉ AI.registerCheck`), resumo final com checklist ✓ + próximo módulo + CTAs.
 5. Index de trilha: hero SVG, header gradiente + 4 stats, **Mapa da trilha** (grid âncoras `#modulo-X-Y`,
    `justify-between` X.Y+duração, emoji+punchy, SEM círculo extra), cartões simples clicáveis (grid 2 cols `<a>` sem botões),
    h2 simples "Conteúdo detalhado", cards completos `id="modulo-X-Y"` com tópicos expansíveis
@@ -191,6 +191,6 @@ rose `#fb7185`/`#f43f5e`/`#2a0f16`. Secundária sempre ciano `#38bdf8` (fill `#0
    painel com `id`), botões `justify-start` ("Ver em Modal" + "Ver Completo"), modais iframe por módulo
    (`role=dialog`-like padrão v1 + ESC), medidor `trilha:N`, navegação trilha anterior/próxima.
 6. Erros críticos #1-#31: zero exceção. Botões `justify-start`; nunca `▶`; 3 seções por tópico;
-   INEMA.CLUB `text-sky-400` + PRO ao lado; título de módulo `text-2xl`; profundidade 500-800 linhas/módulo com variedade
+   ARCKHÉ AI `text-sky-400` + PRO ao lado; título de módulo `text-2xl`; profundidade 500-800 linhas/módulo com variedade
    (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip boxes, code box copy-run com objetivo+bloco+verificação);
    ambar nunca texto em superfície clara; exemplos reais coláveis com `<isto você troca>` marcado.
