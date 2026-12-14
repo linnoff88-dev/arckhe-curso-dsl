@@ -20,7 +20,7 @@ Página canônica de referência (copiar padrões de markup daqui): `index.html`
 ## Raiz e arquivos
 
 ```
-curso-inema-dsl/               ← raiz (esta pasta)
+curso-arckhe-dsl/               ← raiz (esta pasta)
 ├── index.html                 ← landing (pronta, usar como template)
 ├── COURSE_PLAN.md             ← este arquivo
 ├── ref/INEMA_Command_Language_DSL_v0.1.md   ← CONTEÚDO-FONTE
